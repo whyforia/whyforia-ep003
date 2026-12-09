@@ -1,0 +1,213 @@
+[
+  {
+    "id": "a3",
+    "text": "We regret to inform you. Not a single human being read her name.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "We regret to inform you. Not a single human being read her name.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "text": "Because AI is only half the story. And the other half is the one you can't see.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "Because AI is only half the story, and the other half is the one you can't see.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "Nurses, electricians and cooks on the other.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Nurses, electricians and cooks on the other.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "b15",
+    "text": "And it's not just tech. MIT built a map of every job in America and the tasks inside it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "And it's not just tech.  MIT built a map of every job in America, and the tasks inside it.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "Now picture the other side of that inbox. Thousands of applications for one opening.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Now, picture the other side of that inbox.  Thousands of applications for one opening.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "text": "So the harder everyone applies, the stricter the filters get. And round it goes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "So the harder everyone applies, the stricter the filters get.  And round it goes.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "Their logic is simple. Why train a junior when a senior with AI does the junior's work?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "Their logic is simple. Why train a junior when a senior with AI does the junior's work?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "text": "So how is Gen Zee reacting? This is the number that answers the title.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.929,
+        "heard": "So how is Gen Z reacting?  This is the number that answers the title.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "And the ones who do get hired? Many end up somewhere their degree wasn't needed.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "And the ones who do get hired, many end up somewhere their degree wasn't needed.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "The whole job market has been frozen. Economists call it low hire, low fire.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "The whole job market has been frozen.  Economists call it low-hire, low-fire.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "text": "That's after two weak years. And unemployment for new graduates has dipped to five point two percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.47,
+        "words_heard": 0.824,
+        "heard": "That's after two weak years, and unemployment for new graduates has dipped to 5.2%.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.6,
+        "words_heard": 0.824,
+        "heard": "That's after two weak years, and unemployment for new graduates has dipped to 5.2%.",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.824,
+        "heard": "That's after two weak years, and unemployment for new graduates has dipped to 5.2%.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "g4b",
+    "text": "A machine can write a perfect email. It can't sit with an angry customer and calm them down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "A machine can write a perfect email. It can't sit with an angry customer and calm them down.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "He writes back the next morning. Not a job. Just a coffee.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "He writes back the next morning, not a job, just a coffee.",
+        "gen_s": 2.7
+      }
+    ]
+  }
+]
