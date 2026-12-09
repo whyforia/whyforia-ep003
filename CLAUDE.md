@@ -11,7 +11,7 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Research de subiect | `research/ep003-topic.md` (cerere, sugestii de căutare, 5 filtre, 20 de titluri, schițe de thumbnail) |
 | Confirmare | după citirea 2 (viteza) din `whyforia-core/research/topic-scan-2026-12-09.md` |
 | Thumbnail | **B „REJECTED BY AI”** (ales 9 dec 2026, 21:42), personajul cu părul vizibil, coadă castanie; test A/B doar B (fată) vs B2 (băiat); A (2017 vs 2027) respins (`thumbnails/make_ep003_sketch.py`) |
-| Script | `episodes/003-gen-z-cant-get-a-job.md` (v1 draft, 9 dec 2026; urmează rescrierea 2 și 3) |
+| Script | `episodes/003-gen-z-cant-get-a-job.md` (v3, 9 dec 2026: draft + claritate + retenție) |
 | Kit grafic | pornit din `kit02` (ep. 002, personaje cu gură) |
 
 ## Jurnal
@@ -24,3 +24,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-09 | Fișa de fapte, prima trecere: S1 Stanford „Canaries” (aug 2026: −19% relativ, mai puține angajări de tineri, nu concedieri), S2 NY Fed (T3 2026: șomaj 5,2%, subocupare 42,5%), S3 SignalFire, S4–S5 Handshake (23 de aplicări/job, dublu față de 2023), S6 NACE, S7–S8 AI care respinge CV-uri, S9 MIT Iceberg, S10 contra-argumente. Titlul se susține dacă spunem cinstit că AI nu e singura cauză |
 | 2026-12-09 | Fișa de fapte verificată la sursă (22:05): SignalFire 2026 −65% (Tech Majors) / −76% (startup-uri) vs 2019 confirmat; „23 de aplicări/job” nu e public la Handshake → în script „aproape dublu față de 2023” din rapoartele publice Handshake (+64%, apoi +24%); NACE final +5,6% (primăvara 2026), nu +1,6% |
 | 2026-12-09 | Script v1 (draft, ~1.300 de cuvinte, 8 părți): Zoe (fata din thumbnail) respinsă de AI în 1 minut, Leo (junior cu „3–5 ani experiență”), prima treaptă, robotul de la ușă, „aplică mai mult”, partea cinstită (nu doar AI), noua primă treaptă, final cu un om, nu un filtru |
+| 2026-12-09 | Script v3: claritate (fără jargon „exposed”, propoziții întregi pe replică, max 2–3 cifre pe secțiune: 16% → „una din șase”, 42,5% → „peste patru din zece”) + retenție (harta „next ten minutes”, cârlige la finalul secțiunilor 1, 3, 5, re-captare la jumătate „the number that answers the title”) |

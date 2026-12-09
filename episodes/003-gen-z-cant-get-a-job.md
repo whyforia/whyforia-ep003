@@ -1,8 +1,8 @@
 # Ep. 003 — Why Gen Z Can't Get a Job (It's Not Laziness)
 
-Script v1 (draft, 9 Dec 2026). Facts: `research/ep003-facts.md` (S1–S10). US data, said on screen once.
+Script v3 (9 Dec 2026): draft + clarity pass + retention pass. Facts: `research/ep003-facts.md` (S1–S10). US data, said on screen once.
 Spoken text; "Gen Zee" is written that way only so the voice says it right (captions show "Gen Z").
-Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend). Still to do: rewrite 2 (clarity), rewrite 3 (retention).
+Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend).
 
 ## Cold open (the thumbnail scene)
 
@@ -14,8 +14,8 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **a6** Roughly twice as many applications per job as students just three years ago.
 - **a7** So something else is going on. Something changed at the very bottom of the ladder.
 - **a8** The first rung, the job where you learn the job, is quietly disappearing.
-- **a9** In this video: who took it, who's now reading your résumé, and the part nobody tells you.
-- **a10** Because AI is only half the story. And the other half might be worse.
+- **a9** In the next ten minutes: who took it, who reads your application now, and the part nobody tells you.
+- **a10** Because AI is only half the story. And the other half is the one you can't see.
 
 ## 1. The first rung
 
@@ -23,37 +23,37 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **b2** Copy the data. Write the first draft. Fix the small bug. Answer the easy ticket.
 - **b3** You were slow and you were cheap, and that was the deal. You learned by doing it.
 - **b4** Now look at that list again. Every single item is something AI does in seconds.
-- **b5** Economists at Stanford went looking for the damage in real payroll data. Millions of workers.
-- **b6** They split jobs by how exposed they are to AI. Coders, customer service, on one side.
-- **b7** Nurses, electricians, cooks, on the other.
-- **b8** Since late twenty twenty-two, young workers in the most exposed jobs dropped about eleven percent.
-- **b9** In the least exposed jobs, young workers grew about ten percent.
-- **b10** Compared with their peers, the twenty-two to twenty-five year olds are about nineteen percent behind.
+- **b5** Economists at Stanford went looking for it in real payroll data. Millions of paychecks.
+- **b6** They sorted jobs by how much AI can do them. Coders and customer service on one side.
+- **b7** Nurses, electricians and cooks on the other.
+- **b8** Since ChatGPT came out, young workers in the AI-heavy jobs fell by about eleven percent.
+- **b9** In the jobs AI can't touch, young workers grew by about ten percent.
+- **b10** Put together, twenty-two to twenty-five year olds in the AI-heavy jobs are about nineteen percent behind.
 - **b11** And the older workers in those same exposed jobs? They're mostly fine.
 - **b12** Here's the detail that matters. The drop didn't come from people getting fired.
 - **b13** The companies simply stopped opening the door. Fewer young people hired. That's it.
-- **b14** No layoff headline. No angry protest. Just a door that doesn't open anymore.
+- **b14** No layoff headline. No protest. Just a door that doesn't open anymore. And someone new is guarding it.
 
 ## 2. The robot at the door
 
 - **c1** Back to Zoe. Who sent that rejection one minute after she applied?
-- **c2** Most likely, software. In one large survey, more than half of companies use AI to hire.
-- **c3** Most of them use it for the first job: reading your résumé.
+- **c2** Most likely, software. In one big survey, more than half of companies said they use AI to hire.
+- **c3** And most of them give it the first job: reading applications.
 - **c4** And three out of four let the AI reject people without any human checking.
 - **c5** Now picture the other side of that inbox. Thousands of applications for one opening.
 - **c6** Many of them written by AI too. So now it's robots writing to robots.
 - **c7** Zoe tailors every letter by hand. It takes her an hour.
 - **c8** The filter reads it in under a second, looking for the right twelve words.
-- **c9** Recruiters themselves aren't sure it works. Only one in five is very confident
-- **c10** these tools aren't throwing away good candidates.
+- **c9** Even recruiters aren't sure it works. Only one in five is very confident it keeps the good candidates.
+- **c10** The other four just hope.
 - **c11** So the harder everyone applies, the stricter the filters get. And round it goes.
 
 ## 3. Entry level, five years' experience
 
 - **d1** Meet Leo. Twenty-three. Computer science degree. Exactly what everyone said to study.
 - **d2** Leo opens a job called junior developer. It asks for three to five years of experience.
-- **d3** That isn't a joke he's making. It's the market.
-- **d4** A venture firm tracks hiring at the twelve biggest tech companies.
+- **d3** Entry level. Five years. That's not a typo. That's the market now.
+- **d4** A venture firm called SignalFire tracks hiring at the twelve biggest tech companies.
 - **d5** Compared with twenty nineteen, their hiring of new graduates is down about sixty-five percent.
 - **d6** At young startups, it's down about seventy-six percent.
 - **d7** But those same companies kept hiring people with a few years behind them.
@@ -61,23 +61,24 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **d9** It makes sense for one company. Now imagine every company thinks it at once.
 - **d10** Because where do seniors come from? They were juniors. Five years ago.
 - **d11** Cut the bottom of the ladder, and in five years, there's no middle.
+- **d12** So how is Gen Zee reacting? This is the number that answers the title.
 
 ## 4. "Just apply harder"
 
-- **e1** So what does Gen Zee do with a shrinking door? Exactly what they're told.
-- **e2** They apply more. Handshake, the biggest job site for students, counts every application.
+- **e1** They do exactly what everyone tells them. They try harder.
+- **e2** Handshake, the biggest job site for American students, counts every application.
 - **e3** The class of twenty twenty-four sent about sixty-four percent more applications per job.
 - **e4** The class after them, another twenty-four percent on top.
-- **e5** In two years, nearly double. Lazy people don't do that.
-- **e6** Meanwhile, job posts for beginners on that site fell sixteen percent in one year.
-- **e7** More hands, fewer doors. More than sixty percent of this class feel pessimistic.
+- **e5** In two years, almost double. Lazy people don't do that.
+- **e6** Meanwhile, the job posts on that site shrank. In one year, one in six disappeared.
+- **e7** More hands, fewer doors. No wonder most of this class say they feel pessimistic.
 - **e8** And the ones who do get hired? Many end up somewhere their degree wasn't needed.
-- **e9** The New York Fed counts them. Forty-two and a half percent of recent graduates.
+- **e9** The New York Fed counts them. More than four in ten recent graduates.
 - **e10** Working jobs that don't require a degree at all. The barista with a diploma.
 
 ## 5. The part nobody tells you
 
-- **f1** Now, I promised you the other half. Here it is. AI isn't the only thing that did this.
+- **f1** Now, the other half I promised. AI isn't the only thing that did this.
 - **f2** Even the Stanford team says their numbers show a pattern, not proof of cause.
 - **f3** The whole job market has been frozen. Economists call it low hire, low fire.
 - **f4** Companies stopped hiring almost everyone, and stopped firing almost everyone.
@@ -86,13 +87,14 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **f7** So junior jobs were already harder to give. Then AI arrived and made them easier to skip.
 - **f8** And to be fair, there's some good news, as of the date this video was made.
 - **f9** Employers told a national survey they plan to hire five point six percent more graduates.
-- **f10** After two weak years. And the unemployment rate for new grads has dipped to five point two.
+- **f10** That's after two weak years. And unemployment for new graduates has dipped to five point two percent.
 - **f11** Most employers even say they aren't replacing beginners with AI. Yet.
-- **f12** So the ladder isn't gone. It's narrower, steeper, and the first rung is very high.
+- **f12** So the ladder isn't gone. It's narrower and steeper, and the first rung is very high.
+- **f13** Which raises the real question. If the first rung moved, where did it go?
 
 ## 6. The new first rung
 
-- **g1** So what's the bottom rung now? The data gives some hints, not a recipe.
+- **g1** The data gives some hints. Not a recipe. Hints.
 - **g2** Employers now ask for AI skills in about a third of entry-level jobs.
 - **g3** Not as a replacement for you. As a tool they expect you to already hold.
 - **g4** The skills humans keep are the ones AI is worst at. Judgment. Trust. Showing up.
@@ -102,8 +104,8 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 
 ## Ending
 
-- **h1** Eleven forty-two, a few weeks later. Zoe sends application number one hundred and thirty.
-- **h2** This time she doesn't wait for the robot. She finds the hiring manager's name.
+- **h1** Eleven forty-two at night, a few weeks later. Zoe is about to send application number one hundred and thirty.
+- **h2** This time she stops. She looks up the name of the person who'd actually be her boss.
 - **h3** She writes him two lines. Not to the filter. To a person.
 - **h4** He writes back the next morning. Not a job. Just a coffee.
 - **h5** That's the first rung now. Not a door. A person.
