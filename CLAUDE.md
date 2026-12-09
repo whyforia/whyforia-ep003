@@ -8,10 +8,11 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Subiect (ales de proprietar, 9 dec 2026, 21:39) | **Gen Z și munca în era AI**: de ce tinerii nu-și mai găsesc primul job; AI a luat „prima treaptă” |
 | Research de subiect | `research/ep003-topic.md` (cerere, sugestii de căutare, 5 filtre, 20 de titluri, schițe de thumbnail) |
 | Confirmare | după citirea 2 (viteza) din `whyforia-core/research/topic-scan-2026-12-09.md` |
-| Thumbnail (schițe) | `thumbnails/make_ep003_sketch.py`: A 2017 vs 2027, B REJECTED BY AI, C scara fără prima treaptă |
+| Thumbnail | **B „REJECTED BY AI”** (ales 9 dec 2026, 21:42), personajul cu părul vizibil, coadă castanie; A 2017 vs 2027 pentru testul A/B (`thumbnails/make_ep003_sketch.py`) |
 | Kit grafic | pornit din `kit02` (ep. 002, personaje cu gură) |
 
 ## Jurnal
 | Data | Ce |
 |---|---|
 | 2026-12-09 | Repo pornit; research de subiect + 20 de titluri + 3 schițe de thumbnail (ambalajul înaintea scriptului) |
+| 2026-12-09 | **Thumbnail ales (proprietarul, 21:42): B „REJECTED BY AI”**, cu personajul fără nimic pe cap, părul vizibil (coadă castanie, `hair_style="pony"`); A (2017 vs 2027) rămâne a doua variantă pentru testul A/B |

@@ -17,7 +17,7 @@ W, H = 1920, 1080
 T = 1.7
 
 GRAD = Char("dan", seed=1, skin=hexc("D9A77F"), body=hexc("4D7CFE"), hair=hexc("2B1D2E"))
-ZOE = Char("maya", seed=2, skin=hexc("F1C9A5"), body=hexc("2A9D8F"), hair=hexc("6B3E26"))
+ZOE = Char("maya", seed=2, skin=hexc("F1C9A5"), body=hexc("2A9D8F"), hair=hexc("7A4528"), hair_style="pony")
 BOSS = Char("banker", seed=7, skin=hexc("EAC6A0"))
 
 
