@@ -1,16 +1,16 @@
 [
   {
-    "id": "b13",
-    "text": "Employers simply stopped opening the door. Fewer young people hired. That's it.",
+    "id": "a10b",
+    "text": "So let's start at the very bottom of the ladder.",
     "ok": true,
     "tries": [
       {
-        "seed": 31,
+        "seed": 11,
         "ok": true,
-        "dur_s": 5.0,
+        "dur_s": 2.33,
         "words_heard": 1.0,
-        "heard": "Employers simply stopped opening the door. Fewer young people hired. That's it.",
-        "gen_s": 5.7
+        "heard": "So let's start at the very bottom of the ladder.",
+        "gen_s": 3.1
       }
     ]
   }
