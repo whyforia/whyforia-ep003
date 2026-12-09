@@ -46,8 +46,7 @@ MOMENTS = [
     ("a1", "a3b", dict(hum=.45, pulse=.35)),     # 11:42 pm, the one-minute rejection
     ("b12", "b14", dict(hum=.4)),                # the door that doesn't open
     ("d8b", "d8e", dict(warm=.4)),               # Leo's interview, the question with no answer
-    ("h1", "h5", dict(warm=.45)),                # a person, not a filter
-    ("h7", "h8", dict(warm=.5)),                 # out
+    ("h1", "h8", dict(warm=.45)),                # a person, not a filter, and out
 ]
 BOOMS = ["a3", "d11"]                             # the verdict; the empty chairs
 WHOOSH = ["b1", "c1", "d1", "e1", "f1", "g1", "h1"]   # a soft air move under each chapter stamp
