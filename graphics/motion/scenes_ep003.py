@@ -2077,7 +2077,6 @@ def h8(ctx, t, d):
     ctx.fill()
     ladder(ctx, 1100, 40, 960, 280, 10, 3)
     k = k_(t, 0.2, d * 0.7)
-    LEO.draw(ctx, t, 1040, 970, 1, "arms_up", look=(0, -1), mouth="grit", brow="down")
     ZOE.draw(ctx, t, 1060, 760 - 60 * k, 1, "reach", look=(1, -1), mouth="grin", brow="up")
     for j in range(4):
         (ZOE_S if j % 2 else LEO_S).draw(ctx, t + j, 380 + j * 130, 980, 1, "cheer", look=(1, -0.4), mouth="grin")
