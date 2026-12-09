@@ -7,6 +7,7 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 |---|---|
 | Subiect (ales de proprietar, 9 dec 2026, 21:39) | **Gen Z și munca în era AI**: de ce tinerii nu-și mai găsesc primul job; AI a luat „prima treaptă” |
 | Titlu (ales de proprietar, 9 dec 2026, 21:51) | **Why Gen Z Can't Get a Job (It's Not Laziness)** — fișa de fapte trebuie să susțină „not laziness”; dacă nu, revenim la proprietar înainte de script |
+| Fapte și surse | `research/ep003-facts.md` (S1–S10, prima trecere 9 dec 2026; titlul „not laziness” se susține) |
 | Research de subiect | `research/ep003-topic.md` (cerere, sugestii de căutare, 5 filtre, 20 de titluri, schițe de thumbnail) |
 | Confirmare | după citirea 2 (viteza) din `whyforia-core/research/topic-scan-2026-12-09.md` |
 | Thumbnail | **B „REJECTED BY AI”** (ales 9 dec 2026, 21:42), personajul cu părul vizibil, coadă castanie; test A/B doar B (fată) vs B2 (băiat); A (2017 vs 2027) respins (`thumbnails/make_ep003_sketch.py`) |
@@ -19,3 +20,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-09 | **Thumbnail ales (proprietarul, 21:42): B „REJECTED BY AI”**, cu personajul fără nimic pe cap, părul vizibil (coadă castanie, `hair_style="pony"`); A (2017 vs 2027) rămâne a doua variantă pentru testul A/B |
 | 2026-12-09 | **A (2017 vs 2027) respins de proprietar (21:50).** Testul A/B: doar B (fată, coadă castanie) vs B2 (băiat, aceeași compoziție) |
 | 2026-12-09 | **Titlu ales (proprietarul, 21:51): „Why Gen Z Can't Get a Job (It's Not Laziness)”** — expresia căutată la început, pereche cu thumbnail-ul „REJECTED BY AI”, în serie cu titlul ep. 002 |
+| 2026-12-09 | Fișa de fapte, prima trecere: S1 Stanford „Canaries” (aug 2026: −19% relativ, mai puține angajări de tineri, nu concedieri), S2 NY Fed (T3 2026: șomaj 5,2%, subocupare 42,5%), S3 SignalFire, S4–S5 Handshake (23 de aplicări/job, dublu față de 2023), S6 NACE, S7–S8 AI care respinge CV-uri, S9 MIT Iceberg, S10 contra-argumente. Titlul se susține dacă spunem cinstit că AI nu e singura cauză |
