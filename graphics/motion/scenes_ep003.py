@@ -2082,3 +2082,15 @@ def h8(ctx, t, d):
     for j in range(4):
         (ZOE_S if j % 2 else LEO_S).draw(ctx, t + j, 380 + j * 130, 980, 1, "cheer", look=(1, -0.4), mouth="grin")
     label(ctx, "STILL CLIMBING", 520, 260, 110, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, d * 0.5))
+
+
+@shot("end")
+def end(ctx, t, d):
+    # end screen (YouTube end-screen elements sit on top): envelopes drift up, the name, the line
+    grad(ctx, hexc("2E2A5C"), hexc("14122A"))
+    for k in range(10):
+        ph = ((t * 0.22 + k / 10) % 1)
+        envelope(ctx, 150 + k * 180, 1120 - ph * 1260, 0.45, 0.3 * math.sin(k + t), WHITE, a=0.45 * (1 - ph))
+    g = k_(t, 0.3, 0.8)
+    label(ctx, "WHYFORIA", 960, 480, 220, WHITE, face="Bebas Neue", bold=False, a=g)
+    label(ctx, "why the world works the way it does", 960, 570, 54, AMBER, a=k_(t, 0.9))
