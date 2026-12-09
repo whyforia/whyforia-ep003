@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "g7b",
+    "text": "Hard, risky, and nobody's permission required.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Hard, risky and nobody's permission required.",
+        "gen_s": 2.9
+      }
+    ]
+  }
+]
