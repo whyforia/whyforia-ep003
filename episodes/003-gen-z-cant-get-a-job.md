@@ -126,7 +126,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **h2** This time she stops. She looks up the name of the person who'd actually be her boss.
 - **h3** She writes him two lines. Not to the filter. To a person.
 - **h4** He writes back the next morning. Not a job. Just a coffee.
-- **h5** That's the first rung now. Not a door. A person.
+- **h5** That's the first step on the ladder now. Not a door. A person.
 - **h6** So the next time someone tells you Gen Zee is lazy, show them the numbers.
 - **h7** They're not refusing to climb. Someone sawed off the bottom of the ladder.
 - **h8** And everyone is still climbing anyway.
