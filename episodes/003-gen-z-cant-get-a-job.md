@@ -9,6 +9,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **a1** Eleven forty-two at night. Zoe hits send on application number one hundred and twelve.
 - **a2** At eleven forty-three, the answer is already in her inbox.
 - **a3** We regret to inform you. Not a single human being read her name.
+- **a3b** She'd spent forty minutes on that cover letter. The robot spent less than one.
 - **a4** You've heard the explanation. Gen Zee is lazy. Gen Zee doesn't want to work.
 - **a5** The data says the opposite. They're applying more than any class before them.
 - **a6** Roughly twice as many applications per job as students just three years ago.
@@ -23,6 +24,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **b2** Copy the data. Write the first draft. Fix the small bug. Answer the easy ticket.
 - **b3** You were slow and you were cheap, and that was the deal. You learned by doing it.
 - **b4** Now look at that list again. Every single item is something AI does in seconds.
+- **b4b** Not perfectly. But cheaply enough that nobody needs a beginner to do it badly first.
 - **b5** Economists at Stanford went looking for it in real payroll data. Millions of paychecks.
 - **b6** They sorted jobs by how much AI can do them. Coders and customer service on one side.
 - **b7** Nurses, electricians and cooks on the other.
@@ -33,6 +35,10 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **b12** Here's the detail that matters. The drop didn't come from people getting fired.
 - **b13** The companies simply stopped opening the door. Fewer young people hired. That's it.
 - **b14** No layoff headline. No protest. Just a door that doesn't open anymore. And someone new is guarding it.
+- **b15** And it's not just tech. MIT built a map of every job in America and the tasks inside it.
+- **b16** They found AI can already do work worth about twelve percent of all American wages.
+- **b17** That's not a forecast of lost jobs. It's what's technically possible today.
+- **b18** And the tasks at the top of that list are exactly the ones we used to hand to beginners.
 
 ## 2. The robot at the door
 
@@ -44,6 +50,8 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **c6** Many of them written by AI too. So now it's robots writing to robots.
 - **c7** Zoe tailors every letter by hand. It takes her an hour.
 - **c8** The filter reads it in under a second, looking for the right twelve words.
+- **c8b** Wrong word, wrong format, a four-month gap in her history. Gone.
+- **c8c** It never asks why the gap is there. It doesn't ask anything.
 - **c9** Even recruiters aren't sure it works. Only one in five is very confident it keeps the good candidates.
 - **c10** The other four just hope.
 - **c11** So the harder everyone applies, the stricter the filters get. And round it goes.
@@ -58,6 +66,10 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **d6** At young startups, it's down about seventy-six percent.
 - **d7** But those same companies kept hiring people with a few years behind them.
 - **d8** Their logic is simple. Why train a junior when a senior with AI does the junior's work?
+- **d8b** Leo finally gets an interview. The manager is kind, and honest.
+- **d8c** We loved you, she says. But we went with someone who already knew the job.
+- **d8d** Leo asks the obvious question. How do I get experience, if nobody gives me the first job?
+- **d8e** She doesn't have an answer. Nobody does.
 - **d9** It makes sense for one company. Now imagine every company thinks it at once.
 - **d10** Because where do seniors come from? They were juniors. Five years ago.
 - **d11** Cut the bottom of the ladder, and in five years, there's no middle.
@@ -75,6 +87,9 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **e8** And the ones who do get hired? Many end up somewhere their degree wasn't needed.
 - **e9** The New York Fed counts them. More than four in ten recent graduates.
 - **e10** Working jobs that don't require a degree at all. The barista with a diploma.
+- **e11** Zoe knows that barista. It's her. Mornings at the café, applications at night.
+- **e12** Her parents found their first jobs with one letter and a handshake.
+- **e13** She's sent a hundred and twelve, and she's still being told to try harder.
 
 ## 5. The part nobody tells you
 
@@ -85,6 +100,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **f5** If you already have a seat, you keep it. If you don't, you wait outside.
 - **f6** Remote work shut another door. It's hard to learn by watching someone through a screen.
 - **f7** So junior jobs were already harder to give. Then AI arrived and made them easier to skip.
+- **f7b** It's like musical chairs. The music stopped years ago. AI just took away a few more chairs.
 - **f8** And to be fair, there's some good news, as of the date this video was made.
 - **f9** Employers told a national survey they plan to hire five point six percent more graduates.
 - **f10** That's after two weak years. And unemployment for new graduates has dipped to five point two percent.
@@ -98,6 +114,8 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **g2** Employers now ask for AI skills in about a third of entry-level jobs.
 - **g3** Not as a replacement for you. As a tool they expect you to already hold.
 - **g4** The skills humans keep are the ones AI is worst at. Judgment. Trust. Showing up.
+- **g4b** A machine can write a perfect email. It can't sit with an angry customer and calm them down.
+- **g4c** It can't be trusted with a decision when something goes wrong. People still can.
 - **g5** And some graduates stopped waiting for the door at all.
 - **g6** Students from top engineering schools are now twice as likely to start a company.
 - **g7** Not because it's easy. Because it's the only door that's always open.

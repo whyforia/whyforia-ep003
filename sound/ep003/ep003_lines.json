@@ -1,0 +1,414 @@
+[
+{
+"id": "a1",
+"text": "Eleven forty-two at night. Zoe hits send on application number one hundred and twelve."
+},
+{
+"id": "a2",
+"text": "At eleven forty-three, the answer is already in her inbox."
+},
+{
+"id": "a3",
+"text": "We regret to inform you. Not a single human being read her name."
+},
+{
+"id": "a3b",
+"text": "She'd spent forty minutes on that cover letter. The robot spent less than one."
+},
+{
+"id": "a4",
+"text": "You've heard the explanation. Gen Zee is lazy. Gen Zee doesn't want to work."
+},
+{
+"id": "a5",
+"text": "The data says the opposite. They're applying more than any class before them."
+},
+{
+"id": "a6",
+"text": "Roughly twice as many applications per job as students just three years ago."
+},
+{
+"id": "a7",
+"text": "So something else is going on. Something changed at the very bottom of the ladder."
+},
+{
+"id": "a8",
+"text": "The first rung, the job where you learn the job, is quietly disappearing."
+},
+{
+"id": "a9",
+"text": "In the next ten minutes: who took it, who reads your application now, and the part nobody tells you."
+},
+{
+"id": "a10",
+"text": "Because AI is only half the story. And the other half is the one you can't see."
+},
+{
+"id": "b1",
+"text": "Every career used to start the same way. Someone hired you to do the boring part."
+},
+{
+"id": "b2",
+"text": "Copy the data. Write the first draft. Fix the small bug. Answer the easy ticket."
+},
+{
+"id": "b3",
+"text": "You were slow and you were cheap, and that was the deal. You learned by doing it."
+},
+{
+"id": "b4",
+"text": "Now look at that list again. Every single item is something AI does in seconds."
+},
+{
+"id": "b4b",
+"text": "Not perfectly. But cheaply enough that nobody needs a beginner to do it badly first."
+},
+{
+"id": "b5",
+"text": "Economists at Stanford went looking for it in real payroll data. Millions of paychecks."
+},
+{
+"id": "b6",
+"text": "They sorted jobs by how much AI can do them. Coders and customer service on one side."
+},
+{
+"id": "b7",
+"text": "Nurses, electricians and cooks on the other."
+},
+{
+"id": "b8",
+"text": "Since ChatGPT came out, young workers in the AI-heavy jobs fell by about eleven percent."
+},
+{
+"id": "b9",
+"text": "In the jobs AI can't touch, young workers grew by about ten percent."
+},
+{
+"id": "b10",
+"text": "Put together, twenty-two to twenty-five year olds in the AI-heavy jobs are about nineteen percent behind."
+},
+{
+"id": "b11",
+"text": "And the older workers in those same exposed jobs? They're mostly fine."
+},
+{
+"id": "b12",
+"text": "Here's the detail that matters. The drop didn't come from people getting fired."
+},
+{
+"id": "b13",
+"text": "The companies simply stopped opening the door. Fewer young people hired. That's it."
+},
+{
+"id": "b14",
+"text": "No layoff headline. No protest. Just a door that doesn't open anymore. And someone new is guarding it."
+},
+{
+"id": "b15",
+"text": "And it's not just tech. MIT built a map of every job in America and the tasks inside it."
+},
+{
+"id": "b16",
+"text": "They found AI can already do work worth about twelve percent of all American wages."
+},
+{
+"id": "b17",
+"text": "That's not a forecast of lost jobs. It's what's technically possible today."
+},
+{
+"id": "b18",
+"text": "And the tasks at the top of that list are exactly the ones we used to hand to beginners."
+},
+{
+"id": "c1",
+"text": "Back to Zoe. Who sent that rejection one minute after she applied?"
+},
+{
+"id": "c2",
+"text": "Most likely, software. In one big survey, more than half of companies said they use AI to hire."
+},
+{
+"id": "c3",
+"text": "And most of them give it the first job: reading applications."
+},
+{
+"id": "c4",
+"text": "And three out of four let the AI reject people without any human checking."
+},
+{
+"id": "c5",
+"text": "Now picture the other side of that inbox. Thousands of applications for one opening."
+},
+{
+"id": "c6",
+"text": "Many of them written by AI too. So now it's robots writing to robots."
+},
+{
+"id": "c7",
+"text": "Zoe tailors every letter by hand. It takes her an hour."
+},
+{
+"id": "c8",
+"text": "The filter reads it in under a second, looking for the right twelve words."
+},
+{
+"id": "c8b",
+"text": "Wrong word, wrong format, a four-month gap in her history. Gone."
+},
+{
+"id": "c8c",
+"text": "It never asks why the gap is there. It doesn't ask anything."
+},
+{
+"id": "c9",
+"text": "Even recruiters aren't sure it works. Only one in five is very confident it keeps the good candidates."
+},
+{
+"id": "c10",
+"text": "The other four just hope."
+},
+{
+"id": "c11",
+"text": "So the harder everyone applies, the stricter the filters get. And round it goes."
+},
+{
+"id": "d1",
+"text": "Meet Leo. Twenty-three. Computer science degree. Exactly what everyone said to study."
+},
+{
+"id": "d2",
+"text": "Leo opens a job called junior developer. It asks for three to five years of experience."
+},
+{
+"id": "d3",
+"text": "Entry level. Five years. That's not a typo. That's the market now."
+},
+{
+"id": "d4",
+"text": "A venture firm called SignalFire tracks hiring at the twelve biggest tech companies."
+},
+{
+"id": "d5",
+"text": "Compared with twenty nineteen, their hiring of new graduates is down about sixty-five percent."
+},
+{
+"id": "d6",
+"text": "At young startups, it's down about seventy-six percent."
+},
+{
+"id": "d7",
+"text": "But those same companies kept hiring people with a few years behind them."
+},
+{
+"id": "d8",
+"text": "Their logic is simple. Why train a junior when a senior with AI does the junior's work?"
+},
+{
+"id": "d8b",
+"text": "Leo finally gets an interview. The manager is kind, and honest."
+},
+{
+"id": "d8c",
+"text": "We loved you, she says. But we went with someone who already knew the job."
+},
+{
+"id": "d8d",
+"text": "Leo asks the obvious question. How do I get experience, if nobody gives me the first job?"
+},
+{
+"id": "d8e",
+"text": "She doesn't have an answer. Nobody does."
+},
+{
+"id": "d9",
+"text": "It makes sense for one company. Now imagine every company thinks it at once."
+},
+{
+"id": "d10",
+"text": "Because where do seniors come from? They were juniors. Five years ago."
+},
+{
+"id": "d11",
+"text": "Cut the bottom of the ladder, and in five years, there's no middle."
+},
+{
+"id": "d12",
+"text": "So how is Gen Zee reacting? This is the number that answers the title."
+},
+{
+"id": "e1",
+"text": "They do exactly what everyone tells them. They try harder."
+},
+{
+"id": "e2",
+"text": "Handshake, the biggest job site for American students, counts every application."
+},
+{
+"id": "e3",
+"text": "The class of twenty twenty-four sent about sixty-four percent more applications per job."
+},
+{
+"id": "e4",
+"text": "The class after them, another twenty-four percent on top."
+},
+{
+"id": "e5",
+"text": "In two years, almost double. Lazy people don't do that."
+},
+{
+"id": "e6",
+"text": "Meanwhile, the job posts on that site shrank. In one year, one in six disappeared."
+},
+{
+"id": "e7",
+"text": "More hands, fewer doors. No wonder most of this class say they feel pessimistic."
+},
+{
+"id": "e8",
+"text": "And the ones who do get hired? Many end up somewhere their degree wasn't needed."
+},
+{
+"id": "e9",
+"text": "The New York Fed counts them. More than four in ten recent graduates."
+},
+{
+"id": "e10",
+"text": "Working jobs that don't require a degree at all. The barista with a diploma."
+},
+{
+"id": "e11",
+"text": "Zoe knows that barista. It's her. Mornings at the café, applications at night."
+},
+{
+"id": "e12",
+"text": "Her parents found their first jobs with one letter and a handshake."
+},
+{
+"id": "e13",
+"text": "She's sent a hundred and twelve, and she's still being told to try harder."
+},
+{
+"id": "f1",
+"text": "Now, the other half I promised. AI isn't the only thing that did this."
+},
+{
+"id": "f2",
+"text": "Even the Stanford team says their numbers show a pattern, not proof of cause."
+},
+{
+"id": "f3",
+"text": "The whole job market has been frozen. Economists call it low hire, low fire."
+},
+{
+"id": "f4",
+"text": "Companies stopped hiring almost everyone, and stopped firing almost everyone."
+},
+{
+"id": "f5",
+"text": "If you already have a seat, you keep it. If you don't, you wait outside."
+},
+{
+"id": "f6",
+"text": "Remote work shut another door. It's hard to learn by watching someone through a screen."
+},
+{
+"id": "f7",
+"text": "So junior jobs were already harder to give. Then AI arrived and made them easier to skip."
+},
+{
+"id": "f7b",
+"text": "It's like musical chairs. The music stopped years ago. AI just took away a few more chairs."
+},
+{
+"id": "f8",
+"text": "And to be fair, there's some good news, as of the date this video was made."
+},
+{
+"id": "f9",
+"text": "Employers told a national survey they plan to hire five point six percent more graduates."
+},
+{
+"id": "f10",
+"text": "That's after two weak years. And unemployment for new graduates has dipped to five point two percent."
+},
+{
+"id": "f11",
+"text": "Most employers even say they aren't replacing beginners with AI. Yet."
+},
+{
+"id": "f12",
+"text": "So the ladder isn't gone. It's narrower and steeper, and the first rung is very high."
+},
+{
+"id": "f13",
+"text": "Which raises the real question. If the first rung moved, where did it go?"
+},
+{
+"id": "g1",
+"text": "The data gives some hints. Not a recipe. Hints."
+},
+{
+"id": "g2",
+"text": "Employers now ask for AI skills in about a third of entry-level jobs."
+},
+{
+"id": "g3",
+"text": "Not as a replacement for you. As a tool they expect you to already hold."
+},
+{
+"id": "g4",
+"text": "The skills humans keep are the ones AI is worst at. Judgment. Trust. Showing up."
+},
+{
+"id": "g4b",
+"text": "A machine can write a perfect email. It can't sit with an angry customer and calm them down."
+},
+{
+"id": "g4c",
+"text": "It can't be trusted with a decision when something goes wrong. People still can."
+},
+{
+"id": "g5",
+"text": "And some graduates stopped waiting for the door at all."
+},
+{
+"id": "g6",
+"text": "Students from top engineering schools are now twice as likely to start a company."
+},
+{
+"id": "g7",
+"text": "Not because it's easy. Because it's the only door that's always open."
+},
+{
+"id": "h1",
+"text": "Eleven forty-two at night, a few weeks later. Zoe is about to send application number one hundred and thirty."
+},
+{
+"id": "h2",
+"text": "This time she stops. She looks up the name of the person who'd actually be her boss."
+},
+{
+"id": "h3",
+"text": "She writes him two lines. Not to the filter. To a person."
+},
+{
+"id": "h4",
+"text": "He writes back the next morning. Not a job. Just a coffee."
+},
+{
+"id": "h5",
+"text": "That's the first rung now. Not a door. A person."
+},
+{
+"id": "h6",
+"text": "So the next time someone tells you Gen Zee is lazy, show them the numbers."
+},
+{
+"id": "h7",
+"text": "They're not refusing to climb. Someone sawed off the bottom of the ladder."
+},
+{
+"id": "h8",
+"text": "And everyone is still climbing anyway."
+}
+]
