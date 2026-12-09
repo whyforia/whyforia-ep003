@@ -18,6 +18,9 @@ video). Unde cifra se poate schimba: „as of the date this video was made”. N
 | S9 | MIT + Oak Ridge National Laboratory, „Iceberg Index” (nov 2025) | AI poate deja, tehnic, face sarcini echivalente cu **11,7%** din valoarea salariilor din SUA (~1,2 trilioane $). **Nu e o prognoză de joburi pierdute**, ci capacitate tehnică. Raportul notează că AI face deja o parte din munca de început rezervată absolvenților. |
 | S10 | Contra-argumente (obligatoriu de spus, ca să fim cinstiți): (a) S1 însuși: „descriptiv, nu cauzal”; (b) piața „low hire, low fire” — puține angajări pentru toți, nu doar din cauza AI (NY Fed / analiști citați de ABC News, CU Boulder); (c) studiu citat de CBS: munca la distanță ar explica o mare parte din creșterea șomajului tinerilor, care a început înainte de AI; (d) The Atlantic, apr 2026: „Young People Are Falling Behind, but Not Because of AI” | Unghiul corect al episodului: **nu „AI ți-a furat jobul”**, ci „prima treaptă s-a îngustat din mai multe cauze, iar AI e cea mai nouă și cea care crește cel mai repede”. |
 
+| S11 | NACE Job Outlook 2026 Spring Update (citat de CNBC Select) | ~35% din joburile de început cer competențe AI (scena g2) |
+| S12 | SignalFire 2026 (citat de Channel Dive) | absolvenții din top 20 școli de inginerie din SUA au de 2× mai multe șanse să fie „founder” decât în 2022 (scena g6) |
+
 ## Ce susține titlul „It's Not Laziness”
 - Aplică **de două ori mai mult** decât promoția 2023 (S5), anunțurile sunt cu 16% mai puține și pe fiecare se înghesuie cu 26% mai mulți (S4).
 - Mecanismul din S1: firmele **nu mai angajează** tineri în meseriile automatizabile, nu îi concediază pe cei leneși.
