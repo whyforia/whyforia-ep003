@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "c4b",
+    "text": "No explanation. No appeal. Just a closed tab.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "No explanation, no appeal, just a closed tab.",
+        "gen_s": 2.5
+      }
+    ]
+  }
+]
