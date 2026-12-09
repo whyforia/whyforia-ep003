@@ -17,6 +17,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **a8** The first rung, the job where you learn the job, is quietly disappearing.
 - **a9** In the next ten minutes: who took it, who reads your application now, and the part nobody tells you.
 - **a10** Because AI is only half the story. And the other half is the one you can't see.
+- **a10b** So let's start at the very bottom of the ladder.
 
 ## 1. The first rung
 
@@ -46,6 +47,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **c2** Most likely, software. In one big survey, more than half of companies said they use AI to hire.
 - **c3** And most of them give it the first job: reading applications.
 - **c4** And three out of four let the AI reject people without any human checking.
+- **c4b** No explanation. No appeal. Just a closed tab.
 - **c5** Now picture the other side of that inbox. Thousands of applications for one opening.
 - **c6** Many of them written by AI too. So now it's robots writing to robots.
 - **c7** Zoe tailors every letter by hand. It takes her an hour.
@@ -82,6 +84,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **e3** The class of twenty twenty-four sent about sixty-four percent more applications per job.
 - **e4** The class after them, another twenty-four percent on top.
 - **e5** In two years, almost double. Lazy people don't do that.
+- **e5b** Lazy people don't send a hundred letters into silence.
 - **e6** Meanwhile, the job posts on that site shrank. In one year, one in six disappeared.
 - **e7** More hands, fewer doors. No wonder most of this class say they feel pessimistic.
 - **e8** And the ones who do get hired? Many end up somewhere their degree wasn't needed.
@@ -98,6 +101,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **f3** The whole job market has been frozen. Economists call it low hire, low fire.
 - **f4** Companies stopped hiring almost everyone, and stopped firing almost everyone.
 - **f5** If you already have a seat, you keep it. If you don't, you wait outside.
+- **f5b** And who's usually waiting outside? The young, trying to get in for the first time.
 - **f6** Remote work shut another door. It's hard to learn by watching someone through a screen.
 - **f7** So junior jobs were already harder to give. Then AI arrived and made them easier to skip.
 - **f7b** It's like musical chairs. The music stopped years ago. AI just took away a few more chairs.
@@ -119,6 +123,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **g5** And some graduates stopped waiting for the door at all.
 - **g6** Students from top engineering schools are now twice as likely to start a company.
 - **g7** Not because it's easy. Because it's the only door that's always open.
+- **g7b** Hard, risky, and nobody's permission required.
 
 ## Ending
 
