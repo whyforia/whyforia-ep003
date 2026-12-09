@@ -1,0 +1,230 @@
+[
+  {
+    "id": "a7",
+    "text": "So something else is going on. Something changed at the very bottom of the ladder.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "So something else is going on.  Something changed at the very bottom of the ladder.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "b4b",
+    "text": "Not perfectly. But cheaply enough that nobody needs a beginner to do it badly first.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "Not perfectly, but cheaply enough that nobody needs a beginner to do it badly first.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "text": "Here's the detail that matters. The drop didn't come from people getting fired.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Here's the detail that matters.  The drop didn't come from people getting fired.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "Most likely, software. In one big survey, more than half of companies said they use AI to hire.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "Most likely, software.  In one big survey, more than half of companies said they use AI to hire.",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "c8c",
+    "text": "It never asks why the gap is there. It doesn't ask anything.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "It never asks why the gap is there. It doesn't ask anything.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "Compared with twenty nineteen, their hiring of new graduates is down about sixty-five percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.667,
+        "heard": "Compared with 2019, their hiring of new graduates is down about 65%.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.4,
+        "words_heard": 0.667,
+        "heard": "Compared with 2019, their hiring of new graduates is down about 65%.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.667,
+        "heard": "Compared with 2019, their hiring of new graduates is down about 65%.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "text": "It makes sense for one company. Now imagine every company thinks it at once.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "It makes sense for one company.  Now imagine every company thinks it at once.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "In two years, almost double. Lazy people don't do that.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "In two years almost double. Lazy people don't do that.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "e13",
+    "text": "She's sent a hundred and twelve, and she's still being told to try harder.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.786,
+        "heard": "She sent 112, and she's still being told to try harder.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.786,
+        "heard": "She's sent 112, and she's still being told to try harder.",
+        "gen_s": 4.1
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.8,
+        "words_heard": 0.786,
+        "heard": "She sent 112, and she's still being told to try harder.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "f7b",
+    "text": "It's like musical chairs. The music stopped years ago. AI just took away a few more chairs.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 1.0,
+        "heard": "It's like musical chairs. The music stopped years ago. AI just took away a few more chairs.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "Employers now ask for AI skills in about a third of entry-level jobs.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Employers now ask for AI skills in about a third of entry-level jobs.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "Eleven forty-two at night, a few weeks later. Zoe is about to send application number one hundred and thirty.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.27,
+        "words_heard": 0.65,
+        "heard": "11.42 at night, a few weeks later.  Zoe is about to send application number 130.",
+        "gen_s": 5.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 0.65,
+        "heard": "11.42 at night, a few weeks later, Zoe is about to send application number 130.",
+        "gen_s": 5.7
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 7.07,
+        "words_heard": 0.65,
+        "heard": "11.42 at night, a few weeks later.  Zoe is about to send application number 130.",
+        "gen_s": 6.0
+      }
+    ]
+  }
+]
