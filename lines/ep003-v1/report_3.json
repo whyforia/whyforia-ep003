@@ -1,17 +1,1 @@
-[
-  {
-    "id": "f5b",
-    "text": "And who's usually waiting outside? The young, trying to get in for the first time.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.93,
-        "words_heard": 1.0,
-        "heard": "And who's usually waiting outside?  The young, trying to get in for the first time.",
-        "gen_s": 3.9
-      }
-    ]
-  }
-]
+[]
