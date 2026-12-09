@@ -1,0 +1,229 @@
+[
+  {
+    "id": "a5",
+    "text": "The data says the opposite. They're applying more than any class before them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "The data says the opposite. They're applying more than any class before them.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "You were slow and you were cheap, and that was the deal. You learned by doing it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "You were slow and you were cheap, and that was the deal.  You learned by doing it.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "Put together, twenty-two to twenty-five year olds in the AI-heavy jobs are about nineteen percent behind.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.684,
+        "heard": "Put together, 22 to 25-year-olds in the AI-heavy jobs are about 19% behind.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.73,
+        "words_heard": 0.684,
+        "heard": "Put together, 22 to 25-year-olds in the AI-heavy jobs are about 19% behind.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.33,
+        "words_heard": 0.684,
+        "heard": "Put together, 22 to 25-year-olds in the AI-heavy jobs are about 19% behind.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b18",
+    "text": "And the tasks at the top of that list are exactly the ones we used to hand to beginners.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "And the tasks at the top of that list are exactly the ones we used to hand to beginners.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "The filter reads it in under a second, looking for the right twelve words.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 0.929,
+        "heard": "The filter reads it in under a second, looking for the right 12 words.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "Entry level. Five years. That's not a typo. That's the market now.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "entry level five years that's not a typo that's the market now",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "d8d",
+    "text": "Leo asks the obvious question. How do I get experience, if nobody gives me the first job?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "Leo asks the obvious question, how do I get experience if nobody gives me the first job?",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "The class of twenty twenty-four sent about sixty-four percent more applications per job.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.6,
+        "heard": "The Class of 2024 sent about 64% more applications per job.",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.6,
+        "heard": "The class of 2024 sent about 64% more applications per job.",
+        "gen_s": 3.1
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.4,
+        "words_heard": 0.6,
+        "heard": "The Class of 2024 sent about 64% more applications per job.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "e11",
+    "text": "Zoe knows that barista. It's her. Mornings at the caf\u00e9, applications at night.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 0.923,
+        "heard": "Zoe knows that barista. It's her. Mornings at the cafe. Applications at night.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "Remote work shut another door. It's hard to learn by watching someone through a screen.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "Remote work shut another door. It's hard to learn by watching someone through a screen.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "f13",
+    "text": "Which raises the real question. If the first rung moved, where did it go?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "Which raises the real question.  If the first rung moved, where did it go?",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Students from top engineering schools are now twice as likely to start a company.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Students from top engineering schools are now twice as likely to start a company.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "They're not refusing to climb. Someone sawed off the bottom of the ladder.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 0.923,
+        "heard": "They're not refusing to climb.  Someone soared off the bottom of the ladder.",
+        "gen_s": 2.7
+      }
+    ]
+  }
+]
