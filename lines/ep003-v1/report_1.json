@@ -1,17 +1,1 @@
-[
-  {
-    "id": "h5",
-    "text": "That's the first step on the ladder now. Not a door. A person.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 23,
-        "ok": true,
-        "dur_s": 4.07,
-        "words_heard": 1.0,
-        "heard": "That's the first step on the ladder now, not a door, a person.",
-        "gen_s": 3.4
-      }
-    ]
-  }
-]
+[]
