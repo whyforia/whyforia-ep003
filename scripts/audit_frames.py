@@ -25,6 +25,13 @@ def card(ctx,x,y,w,h,col=kit02.WHITE,r=24,a=1.0,lw=7,rot=0.0):
         pts=[ctx.user_to_device(px,py) for px,py in ((x-w/2,y-h/2),(x+w/2,y-h/2),(x-w/2,y+h/2),(x+w/2,y+h/2))]
         EV.append(("card","",pts))
 for m in (kit02,S): m.card=card
+real_bubble=kit02.bubble
+def bubble(ctx,x,y,w,h,col=kit02.WHITE,tail=-1,a=1.0,lw=6):
+    real_bubble(ctx,x,y,w,h,col,tail,a,lw)
+    if a>0.15:
+        pts=[ctx.user_to_device(px,py) for px,py in ((x-w/2,y-h/2),(x+w/2,y-h/2),(x-w/2,y+h/2),(x+w/2,y+h/2))]
+        EV.append(("bubble","",pts))
+for m in (kit02,S): m.bubble=bubble
 real_draw=kit02.Char.draw
 def draw(self,ctx,t,x,y,facing=1,action="idle",**kw):
     if kw.get("alpha",1.0)>0.15:
@@ -62,7 +69,7 @@ for k,fn in S.SHOTS.items():
             if (cy-r< -0.2*r or cx<0.3*r or cx>1920-0.3*r) and -2*r<cy and -2*r<cx<1920+2*r and cy<1080:
                 bad.append((k,round(t,2),"EDGE","head cut by frame",f"{cx:.0f},{cy:.0f},r{r:.0f}"))
         for i,e in enumerate(EV):
-            if e[0] in("text","card"):
+            if e[0] in("text","card","bubble"):
                 for j,h in heads:
                     if ov(e[2],h[2]): bad.append((k,round(t,2),e[0],e[1],"over" if i>j else "under"))
 print("ERRORS",len(errs))

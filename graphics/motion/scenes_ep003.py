@@ -1157,8 +1157,8 @@ def d7(ctx, t, d):
     ctx.fill()
     door(ctx, 1500, 880, 260, 460, 0.8 + 0.1 * math.sin(t * 2), sign="WELCOME", sign_col=MINT)
     walk(SEN, ctx, t, d, 420, 1180, 885, mouth="smile")
-    card(ctx, 640, 260, 420, 110, INK, 22)
-    label(ctx, "2-5 YEARS: YES", 640, 284, 64, MINT, face="Bebas Neue", bold=False, shadow=False)
+    card(ctx, 960, 110, 420, 110, INK, 22)
+    label(ctx, "2-5 YEARS: YES", 960, 134, 64, MINT, face="Bebas Neue", bold=False, shadow=False)
 
 
 @shot("d8")
@@ -1328,8 +1328,8 @@ def e1(ctx, t, d):
     for j, ch in enumerate((BOSS, SEN, MGR)):
         ch.draw(ctx, t + j, 1180 + j * 230, 920, -1, "point", look=(-1, -0.2), mouth="talk", talk=0.7)
     ZOE.draw(ctx, t, 520, 920, 1, "idle", look=(1, -0.2), mouth="flat", brow="sad")
-    bubble(ctx, 1380, 280, 560, 200, WHITE, tail=1)
-    text(ctx, "TRY HARDER!", 1380, 305, CORAL, align="center", face="Bebas Neue", size=90, bold=False)
+    bubble(ctx, 1400, 120, 560, 170, WHITE, tail=1)
+    text(ctx, "TRY HARDER!", 1400, 150, CORAL, align="center", face="Bebas Neue", size=90, bold=False)
     chapter(ctx, t, d, 4, "JUST APPLY HARDER", SKYB)
 
 
@@ -2099,6 +2099,7 @@ def end(ctx, t, d):
 @shot("a10b")
 def a10b(ctx, t, d):
     # the camera tilts down the ladder to the ground
+    grad(ctx, hexc("FFD9A8"), hexc("C9A77F"))
     with cam(ctx, t, d, 1.0, 1.25, (960, 300), (960, 820)):
         day_sky(ctx, t, top=hexc("FFD9A8"), bot=hexc("FFF0D6"))
         ctx.rectangle(-200, 960, W + 400, 300)
@@ -2186,3 +2187,824 @@ def g7b(ctx, t, d):
     card(ctx, 1320, 400, 440, 90, INK, 18)
     label(ctx, "NO PERMISSION NEEDED", 1320, 418, 48, GOLD, face="Bebas Neue", bold=False, shadow=False)
     walk(LEO, ctx, t, d, 420, 960, 905, mouth="grin")
+
+
+# ======================================================================== second designs (owner, 10 Dec 2026)
+# Every cut is a new drawing: a line longer than one shot gets a second design, never a zoomed repeat.
+def part0(lid):
+    """Register fn as the FIRST piece of a line; the existing design moves to the second piece."""
+    def deco(fn):
+        old = SHOTS[(lid, 0)]
+        SHOTS[(lid, 0)] = fn
+        SHOTS[(lid, 1)] = old
+        return fn
+    return deco
+
+
+def part1(lid):
+    def deco(fn):
+        SHOTS[(lid, 1)] = fn
+        return fn
+    return deco
+
+
+@part1("a9")
+def a9b(ctx, t, d):
+    # the part nobody tells you: an eye at a lit keyhole
+    grad(ctx, hexc("2B2440"), hexc("1A1530"))
+    rrect(ctx, 560, 80, 800, 1000, 20)
+    fillstroke(ctx, hexc("8A5632"), 10)
+    glowc(ctx, 960, 520, 240, GOLD, 0.4 + 0.1 * math.sin(t * 3))
+    circle(ctx, 960, 430, 80)
+    rgba(ctx, hexc("FFE6A8"))
+    ctx.fill()
+    ctx.new_path()
+    ctx.move_to(920, 470)
+    ctx.line_to(1000, 470)
+    ctx.line_to(1030, 680)
+    ctx.line_to(890, 680)
+    ctx.close_path()
+    rgba(ctx, hexc("FFE6A8"))
+    ctx.fill()
+    ex = 960 + 14 * math.sin(t * 1.5)
+    ellipse(ctx, ex, 430, 46, 30)
+    fillstroke(ctx, WHITE, 5)
+    circle(ctx, ex + 6 * math.sin(t * 2.3), 432, 16)
+    rgba(ctx, INK)
+    ctx.fill()
+    label(ctx, "WHAT NOBODY SAYS", 960, 900, 70, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
+
+
+@part1("a10")
+def a10c(ctx, t, d):
+    # the half you can't see: a stage curtain, a shadow moving behind it
+    grad(ctx, hexc("3A1E2E"), hexc("1E1020"))
+    ctx.rectangle(0, 880, W, 200)
+    rgba(ctx, hexc("2B1A22"))
+    ctx.fill()
+    spotlight(ctx, 960, 880, 500, col=CREAM, a=0.18)
+    sx = 960 + 260 * math.sin(t * 0.9)
+    ctx.save()
+    ctx.translate(sx, 880)
+    rrect(ctx, -60, -420, 120, 300, 60)
+    rgba(ctx, hexc("000000"), 0.45)
+    ctx.fill()
+    circle(ctx, 0, -470, 70)
+    ctx.fill()
+    ctx.restore()
+    for side in (-1, 1):
+        for k in range(6):
+            x = 960 + side * (120 + k * 140) + 10 * math.sin(t * 2 + k)
+            rrect(ctx, x - 70, -20, 140, 920, 40)
+            fillstroke(ctx, hexc("A0283C") if k % 2 else hexc("8A1E30"), 6)
+    label(ctx, "THE HALF YOU CAN'T SEE", 960, 1000, 64, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.4))
+
+
+@part1("b2")
+def b2b(ctx, t, d):
+    # fix the small bug: a bug crawls across Leo's screen, a ticket pops up
+    with cam(ctx, t, d, 1.0, 1.06, (960, 560), (960, 540)):
+        grad(ctx, hexc("EAF4FF"), hexc("D2E6FA"))
+        rrect(ctx, 520, 180, 880, 560, 30)
+        fillstroke(ctx, hexc("2B2F45"), 10)
+        rrect(ctx, 550, 210, 820, 500, 18)
+        rgba(ctx, hexc("10202A"))
+        ctx.fill()
+        for j in range(8):
+            line(ctx, [(600, 260 + j * 52), (600 + 120 + (j * 97) % 400, 260 + j * 52)], 10,
+                 (MINT, SKYB, GOLD, CORAL)[j % 4])
+        bx, by = 700 + 420 * clamp(t / d), 520 + 30 * math.sin(t * 6)
+        ellipse(ctx, bx, by, 26, 18)
+        fillstroke(ctx, CORAL, 4)
+        for k in (-1, 1):
+            for j in range(3):
+                line(ctx, [(bx - 12 + j * 12, by + k * 14), (bx - 18 + j * 14, by + k * 30)], 4, INK)
+        k = k_(t, d * 0.5, 0.4)
+        card(ctx, 1240, 300, 300, 110, GOLD, 18, k)
+        text(ctx, "TICKET #1", 1240, 322, INK, a=k, align="center", face="Bebas Neue", size=56, bold=False)
+    LEO_S.draw(ctx, t, 300, 1060, 1, "type", look=(1, -0.2), mouth="grit", brow="down")
+
+
+@part1("b3")
+def b3b(ctx, t, d):
+    # you learned by doing it: a mentor shows Leo at a whiteboard
+    grad(ctx, hexc("FFF0D6"), hexc("F4D9B0"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, WOOD2)
+    ctx.fill()
+    rrect(ctx, 620, 200, 700, 440, 16)
+    fillstroke(ctx, WHITE, 10)
+    k = clamp(t / (d * 0.8))
+    pts = [(680 + 560 * u, 560 - 280 * u * u) for u in [i / 20 * k for i in range(21)]]
+    line(ctx, pts, 10, SKYB)
+    SEN.draw(ctx, t, 1480, 920, -1, "point", look=(-1, -0.2), mouth="talk", talk=0.6)
+    LEO.draw(ctx, t, 400, 920, 1, "think", look=(1, -0.3), mouth="oh", brow="up")
+    label(ctx, "LEARN BY DOING", 960, 120, 70, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
+
+
+@part1("b4")
+def b4c(ctx, t, d):
+    # a race: the robot crosses the finish line with all four papers before the clock moves
+    grad(ctx, hexc("1E2247"), hexc("2B2F45"))
+    ctx.rectangle(0, 820, W, 260)
+    rgba(ctx, hexc("3A4A7A"))
+    ctx.fill()
+    for k in range(12):
+        rrect(ctx, 1600, 820 + k * 22, 40, 22, 0)
+        rgba(ctx, WHITE if k % 2 else INK)
+        ctx.fill()
+    u = k_(t, 0.2, d * 0.4)
+    bot(ctx, t, 300 + 1380 * u, 800, 0.6, look=(1, 0), arm=0.6)
+    for j in range(4):
+        paper(ctx, 260 + 1380 * u + j * 30, 470 - j * 20, 90, 110, 0.1 * j, 3)
+    big(ctx, t, "0.8 SEC", 960, 300, 150, MINT, at=d * 0.55)
+
+
+@part1("b4b")
+def b4c2(ctx, t, d):
+    # nobody needs a beginner: an empty trainee desk gathering dust
+    grad(ctx, hexc("D9CDB8"), hexc("BFB09A"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("8A7A60"))
+    ctx.fill()
+    desk(ctx, 960, 660, 600, hexc("8A7A60"))
+    chair(ctx, 960, 900, 1, hexc("6A5A44"))
+    card(ctx, 960, 620, 260, 60, PAPER, 10)
+    text(ctx, "TRAINEE", 960, 636, INK, align="center", face="Bebas Neue", size=40, bold=False)
+    for k in range(30):
+        x = (k * 61 + t * 15) % 900 + 510
+        y = (k * 43 + t * 40) % 600 + 200
+        circle(ctx, x, y, 3)
+        rgba(ctx, WHITE, 0.5)
+        ctx.fill()
+    for j in range(5):
+        line(ctx, [(660, 660), (660 + 60 * math.cos(j * 0.35), 660 - 60 * math.sin(j * 0.35 + 0.2))], 2, GREY)
+    label(ctx, "EMPTY", 960, 300, 110, hexc("5A4A3A"), face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.4))
+
+
+@part1("b5")
+def b5b(ctx, t, d):
+    # millions of paychecks: towers of paycheck stubs rising with a counter
+    grad(ctx, hexc("1E2247"), hexc("2B2F45"))
+    n = count(t, 0.1, d * 0.7, 0, 1)
+    for j in range(7):
+        h = (180 + 60 * ((j * 3) % 5)) * n
+        x = 300 + j * 220
+        for k in range(int(h // 34)):
+            rrect(ctx, x - 70, 900 - k * 34, 140, 28, 6)
+            fillstroke(ctx, WHITE if k % 2 else hexc("D8F5E8"), 4)
+    big(ctx, t, "MILLIONS", 960, 240, 160, MINT, at=d * 0.3)
+
+
+@part1("b6")
+def b6b(ctx, t, d):
+    # coders and customer service, together on the AI side of a seesaw-like stage
+    grad(ctx, hexc("2E2A5C"), hexc("1E2247"))
+    rrect(ctx, 260, 820, 1400, 60, 20)
+    fillstroke(ctx, MINT, 8)
+    coder = Char("man", seed=61, skin=hexc("EAC6A0"), body=hexc("34495E"), hair=hexc("2A2A33"))
+    agent = Char("woman", seed=62, skin=hexc("8A5A3C"), body=CORAL, hair=hexc("1F1B2E"))
+    desk(ctx, 680, 600, 300)
+    laptop(ctx, t, 690, 600, 0.8, facing=-1)
+    coder.draw(ctx, t, 520, 820, 1, "type", look=(1, 0.3), mouth="flat", seat=True)
+    agent.draw(ctx, t, 1280, 820, -1, "talk", look=(-1, 0), mouth="talk", talk=0.8, hp=True)
+    label(ctx, "CODERS", 600, 960, 60, WHITE, face="Bebas Neue", bold=False)
+    label(ctx, "CUSTOMER SERVICE", 1280, 960, 60, WHITE, face="Bebas Neue", bold=False)
+    bot(ctx, t, 960, 360, 0.5, look=(0, 0.6))
+
+
+@part0("b8")
+def b8a(ctx, t, d):
+    # since ChatGPT came out: a calendar page tears to NOV 2022, a chat bubble pops out of it
+    grad(ctx, hexc("EAF4FF"), hexc("D2E6FA"))
+    card(ctx, 760, 520, 520, 600, WHITE, 26)
+    rrect(ctx, 500, 220, 520, 120, 26)
+    rgba(ctx, CORAL)
+    ctx.fill()
+    text(ctx, "NOV", 760, 310, WHITE, align="center", face="Bebas Neue", size=90, bold=False)
+    text(ctx, "2022", 760, 620, INK, align="center", face="Bebas Neue", size=200, bold=False)
+    k = k_(t, d * 0.35, 0.5)
+    if k > 0:
+        ctx.save()
+        ctx.translate(1340, 420)
+        ctx.scale(max(0.02, k), max(0.02, k))
+        bubble(ctx, 0, 0, 380, 220, MINT, tail=-1)
+        for j in range(3):
+            circle(ctx, -80 + j * 80, 0, 18 + 6 * math.sin(t * 6 + j))
+            rgba(ctx, INK)
+            ctx.fill()
+        ctx.restore()
+
+
+@part0("b10")
+def b10a(ctx, t, d):
+    # put together: two crowds slide into one group
+    grad(ctx, hexc("1E2247"), hexc("2E2A5C"))
+    k = k_(t, 0.2, d * 0.6)
+    for side in (-1, 1):
+        for j in range(9):
+            x = 960 + side * (520 - 360 * k) + (j % 3 - 1) * 90
+            y = 460 + (j // 3) * 150
+            mini(ctx, x, y + 80, 1.1, SKYB if side < 0 else GOLD, t=t, seed=j + side)
+    label(ctx, "PUT TOGETHER", 960, 180, 90, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
+
+
+@part1("b13")
+def b13b(ctx, t, d):
+    # fewer young people hired: a hiring funnel lets only two through
+    grad(ctx, hexc("FFF0D6"), hexc("F4D9B0"))
+    ctx.new_path()
+    ctx.move_to(560, 200)
+    ctx.line_to(1360, 200)
+    ctx.line_to(1020, 640)
+    ctx.line_to(1020, 760)
+    ctx.line_to(900, 760)
+    ctx.line_to(900, 640)
+    ctx.close_path()
+    fillstroke(ctx, hexc("BFE3FF"), 9)
+    rnd = random.Random(13)
+    for j in range(16):
+        x = 640 + rnd.random() * 640
+        y = 260 + rnd.random() * 120 + 6 * math.sin(t * 3 + j)
+        mini(ctx, x, y + 60, 0.7, SKYB, t=t, seed=j)
+    for j in range(2):
+        u = ((t * 0.5 + j * 0.5) % 1)
+        mini(ctx, 960, 780 + 220 * u, 0.9, MINT, t=t, seed=40 + j, mouth=1)
+    label(ctx, "THAT'S IT", 1520, 860, 90, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, d * 0.5))
+
+
+@part0("b14")
+def b14a(ctx, t, d):
+    # no layoff headline, no protest: a blank front page and an empty protest sign
+    grad(ctx, hexc("3A3560"), hexc("26233A"))
+    ctx.save()
+    ctx.translate(660, 520)
+    ctx.rotate(-0.06 + 0.02 * math.sin(t))
+    card(ctx, 0, 0, 620, 720, PAPER, 14)
+    text(ctx, "THE DAILY", 0, -260, INK, align="center", face="Bebas Neue", size=80, bold=False)
+    line(ctx, [(-260, -210), (260, -210)], 6, INK)
+    rrect(ctx, -250, -170, 500, 90, 8)
+    ctx.set_line_width(4)
+    ctx.set_dash([18, 12])
+    rgba(ctx, GREY)
+    ctx.stroke()
+    ctx.set_dash([])
+    for j in range(7):
+        line(ctx, [(-250, -30 + j * 50), (250 - (j % 3) * 60, -30 + j * 50)], 8, hexc("CFC8B8"))
+    ctx.restore()
+    sw = 0.08 * math.sin(t * 2)
+    ctx.save()
+    ctx.translate(1420, 880)
+    ctx.rotate(sw)
+    line(ctx, [(0, 0), (0, -560)], 16, hexc("8A5632"))
+    card(ctx, 0, -620, 360, 220, WHITE, 14)
+    ctx.restore()
+    label(ctx, "NO HEADLINE. NO PROTEST.", 960, 1010, 60, WHITE, face="Bebas Neue", bold=False, a=k_(t, d * 0.5))
+
+
+@part0("b15")
+def b15a(ctx, t, d):
+    # not just tech: a hospital, a shop, a bank, a factory light up one by one
+    day_sky(ctx, t)
+    ctx.rectangle(0, 880, W, 200)
+    rgba(ctx, hexc("C9A77F"))
+    ctx.fill()
+    for j, (lab, col) in enumerate((("HOSPITAL", WHITE), ("SHOP", CORAL), ("BANK", hexc("C8CDD8")), ("FACTORY", GOLD))):
+        x = 330 + j * 420
+        h = 360 + 50 * (j % 2)
+        rrect(ctx, x - 150, 880 - h, 300, h, 10)
+        fillstroke(ctx, col, 8)
+        lit = t > 0.3 + j * d * 0.18
+        for r in range(3):
+            for c_ in range(3):
+                ctx.rectangle(x - 110 + c_ * 80, 880 - h + 40 + r * 90, 50, 50)
+                rgba(ctx, GOLD if lit else hexc("5A6A9A"))
+                ctx.fill()
+        label(ctx, lab, x, 860 - h - 20, 48, INK, face="Bebas Neue", bold=False, shadow=False)
+
+
+@part1("b18")
+def b18b(ctx, t, d):
+    # handed to beginners: the to-do cards slide off the iceberg into a robot's arms
+    grad(ctx, hexc("1B2A4A"), hexc("0E1A30"))
+    ctx.rectangle(0, 700, W, 380)
+    rgba(ctx, hexc("12325A"))
+    ctx.fill()
+    bot(ctx, t, 1400, 840, 0.9, look=(-1, -0.4), arm=0.8)
+    u = clamp(t / (d * 0.8))
+    for j, s in enumerate(("COPY", "DRAFT", "BUG", "TICKET")):
+        uu = clamp(u * 1.4 - j * 0.12)
+        x = 500 + 860 * uu
+        y = 380 + 240 * math.sin(math.pi * uu * 0.5) - 120 * math.sin(math.pi * uu)
+        card(ctx, x, y, 170, 80, MINT, 14)
+        text(ctx, s, x, y + 24, INK, align="center", face="Bebas Neue", size=48, bold=False)
+    label(ctx, "WHAT BEGINNERS USED TO DO", 760, 160, 70, WHITE, face="Bebas Neue", bold=False)
+
+
+@part0("c2")
+def c2a(ctx, t, d):
+    # most likely, software: the rejection traced back to a gear spinning inside a laptop
+    grad(ctx, hexc("2B2F45"), hexc("1E2247"))
+    laptop(ctx, t, 960, 760, 2.6, facing=1, screen=hexc("10202A"))
+    ctx.save()
+    ctx.translate(960, 520)
+    ctx.rotate(t * 1.5)
+    for k in range(8):
+        ctx.save()
+        ctx.rotate(k * TAU / 8)
+        rrect(ctx, -22, -150, 44, 50, 8)
+        fillstroke(ctx, MINT, 5)
+        ctx.restore()
+    circle(ctx, 0, 0, 110)
+    fillstroke(ctx, MINT, 8)
+    circle(ctx, 0, 0, 40)
+    fillstroke(ctx, hexc("10202A"), 6)
+    ctx.restore()
+    label(ctx, "SOFTWARE", 960, 180, 110, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
+
+
+@part0("c5")
+def c5a(ctx, t, d):
+    # the recruiter's inbox: the unread counter races up
+    grad(ctx, hexc("EAF4FF"), hexc("D2E6FA"))
+    rrect(ctx, 260, 160, 1100, 700, 30)
+    fillstroke(ctx, hexc("2B2F45"), 10)
+    rrect(ctx, 290, 190, 1040, 640, 18)
+    rgba(ctx, WHITE)
+    ctx.fill()
+    n = int(count(t, 0.2, d * 0.8, 120, 4812))
+    text(ctx, "UNREAD", 810, 300, GREY, align="center", face="Bebas Neue", size=60, bold=False)
+    text(ctx, f"{n:,}", 810, 520, CORAL, align="center", face="Bebas Neue", size=220, bold=False)
+    for j in range(4):
+        y = 600 + j * 50 - (t * 120) % 50
+        line(ctx, [(360, y), (1260, y)], 12, hexc("E6EEF8"))
+    MGR.draw(ctx, t, 1600, 1000, -1, "head_hands", look=(-1, 0), mouth="oh", brow="up")
+
+
+@part0("c9")
+def c9a(ctx, t, d):
+    # even recruiters aren't sure: a recruiter eyes the robot sideways
+    grad(ctx, hexc("FFF6E5"), hexc("FFE4C2"))
+    ctx.rectangle(0, 920, W, 160)
+    rgba(ctx, hexc("C9A77F"))
+    ctx.fill()
+    MGR.draw(ctx, t, 640, 940, 1, "chin", look=(1, -0.1), mouth="smirk", brow="down")
+    bot(ctx, t, 1280, 820, 0.9, look=(-1, 0.2), talk=0.6)
+    for j in range(3):
+        label(ctx, "?", 900 + j * 70, 330 - j * 40 + 8 * math.sin(t * 3 + j), 90 - j * 10, CORAL,
+              face="Bebas Neue", bold=False, shadow=False)
+
+
+@part1("c11")
+def c11b(ctx, t, d):
+    # and round it goes: an envelope stuck in a hamster wheel
+    grad(ctx, hexc("2E2A5C"), hexc("1E2247"))
+    cx, cy, r = 960, 540, 320
+    ctx.save()
+    ctx.translate(cx, cy)
+    ctx.rotate(t * 2.4)
+    circle(ctx, 0, 0, r)
+    ctx.set_line_width(16)
+    rgba(ctx, GREY)
+    ctx.stroke()
+    for k in range(16):
+        an = k * TAU / 16
+        line(ctx, [(0, 0), (r * math.cos(an), r * math.sin(an))], 4, hexc("5A6A9A"))
+    ctx.restore()
+    line(ctx, [(cx, cy), (cx - 200, 1000)], 16, INK)
+    line(ctx, [(cx, cy), (cx + 200, 1000)], 16, INK)
+    envelope(ctx, cx, cy + r - 70, 1.0, 0.25 * math.sin(t * 6), WHITE)
+    label(ctx, "ROUND AND ROUND", 960, 140, 80, WHITE, face="Bebas Neue", bold=False)
+
+
+@part0("d1")
+def d1a(ctx, t, d):
+    # meet Leo: he walks in and waves
+    day_sky(ctx, t, top=hexc("A6D8F5"), bot=hexc("FFF0D6"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("C9A77F"))
+    ctx.fill()
+    walk(LEO, ctx, t, d * 0.6, 1500, 1000, 905, mouth="grin") if t < d * 0.6 else \
+        LEO.draw(ctx, t, 1000, 905, -1, "wave", look=(-1, -0.1), mouth="grin")
+    label(ctx, "LEO", 560, 380, 160, CORAL, face="Bebas Neue", bold=False, a=k_(t, 0.3))
+    label(ctx, "23", 560, 520, 110, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, d * 0.4))
+
+
+@part0("d2")
+def d2a(ctx, t, d):
+    # Leo opens the job listing on his phone; JUNIOR DEVELOPER glows
+    grad(ctx, hexc("1E2247"), hexc("2B2F45"))
+    LEO.draw(ctx, t, 560, 1040, 1, "phone", look=(1, 0.3), mouth="smile", prop="phone", glow=SKYB)
+    rrect(ctx, 1000, 140, 520, 860, 50)
+    fillstroke(ctx, INK, 10)
+    rrect(ctx, 1030, 190, 460, 760, 24)
+    rgba(ctx, SCREEN)
+    ctx.fill()
+    for j in range(4):
+        y = 260 + j * 170
+        hl = j == 1
+        card(ctx, 1260, y, 400, 130, MINT if hl else WHITE, 18)
+        text(ctx, "JUNIOR DEVELOPER" if hl else "SENIOR ROLE", 1260, y + 16, INK, align="center",
+             face="Bebas Neue", size=44, bold=False)
+    circle(ctx, 1260, 430 + 6 * math.sin(t * 5), 26)
+    ctx.set_line_width(6)
+    rgba(ctx, CORAL, 0.7)
+    ctx.stroke()
+
+
+@part0("d5")
+def d5a(ctx, t, d):
+    # compared with 2019: calendar pages fly back to 2019
+    grad(ctx, hexc("FFF0D6"), hexc("F4D9B0"))
+    yr = 2026 - int(count(t, 0.2, d * 0.7, 0, 7))
+    for j in range(3):
+        a = 1 - 0.3 * j
+        card(ctx, 960 + j * 30, 540 - j * 30, 560, 520, WHITE, 26, a)
+    rrect(ctx, 680, 280, 560, 110, 26)
+    rgba(ctx, SKYB)
+    ctx.fill()
+    text(ctx, "YEAR", 960, 360, WHITE, align="center", face="Bebas Neue", size=80, bold=False)
+    text(ctx, str(yr), 960, 660, INK, align="center", face="Bebas Neue", size=220, bold=False)
+    u = (t * 3) % 1
+    ctx.save()
+    ctx.translate(1260 + 300 * u, 400 - 200 * u)
+    ctx.rotate(u * 2)
+    card(ctx, 0, 0, 200, 180, WHITE, 14, 1 - u)
+    ctx.restore()
+
+
+@part0("d8d")
+def d8d0(ctx, t, d):
+    # Leo raises his hand to ask
+    grad(ctx, hexc("F6E7D2"), hexc("EAD2B0"))
+    with cam(ctx, t, d, 1.06, 1.0, (700, 560), (760, 560)):
+        interview_room(ctx, t)
+        chair(ctx, 600, 890, 1)
+        LEO.draw(ctx, t, 640, 890, 1, "wave", look=(1, -0.2), mouth="talk", talk=0.6, seat=True, brow="up")
+    card(ctx, 1500, 160, 520, 110, INK, 22)
+    label(ctx, "THE OBVIOUS QUESTION", 1500, 184, 60, GOLD, face="Bebas Neue", bold=False, shadow=False)
+
+
+@part0("d9")
+def d9a(ctx, t, d):
+    # one company: a single office tower switches off its junior floor
+    day_sky(ctx, t, top=hexc("8FC8F0"), bot=hexc("E8F2FA"))
+    ctx.rectangle(0, 920, W, 160)
+    rgba(ctx, hexc("9AA8B8"))
+    ctx.fill()
+    rrect(ctx, 760, 160, 400, 760, 12)
+    fillstroke(ctx, hexc("5C6A8A"), 9)
+    off = t > d * 0.45
+    for r in range(8):
+        for c_ in range(3):
+            y = 200 + r * 86
+            junior = r >= 6
+            ctx.rectangle(800 + c_ * 120, y, 80, 54)
+            rgba(ctx, hexc("2B2F45") if (junior and off) else GOLD)
+            ctx.fill()
+    counter(ctx, "JUNIOR FLOORS: OFF" if off else "JUNIOR FLOORS", 1500, 760, WHITE, 52, CORAL if off else INK)
+    label(ctx, "ONE COMPANY", 400, 300, 90, INK, face="Bebas Neue", bold=False, shadow=False)
+
+
+@part0("d12")
+def d12a(ctx, t, d):
+    # so how is Gen Z reacting? Zoe and Leo at a crossroads sign
+    day_sky(ctx, t, top=hexc("FFD9A8"), bot=hexc("FFF0D6"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("C9A77F"))
+    ctx.fill()
+    line(ctx, [(960, 900), (960, 330)], 20, hexc("8A5632"))
+    for j, (s, dx, rot) in enumerate((("GIVE UP?", -1, -0.08), ("TRY HARDER?", 1, 0.06))):
+        ctx.save()
+        ctx.translate(960 + dx * 170, 380 + j * 120)
+        ctx.rotate(rot + 0.02 * math.sin(t * 2 + j))
+        card(ctx, 0, 0, 320, 90, PAPER, 10)
+        text(ctx, s, 0, 18, INK, align="center", face="Bebas Neue", size=52, bold=False)
+        ctx.restore()
+    ZOE.draw(ctx, t, 420, 910, 1, "think", look=(1, -0.5), mouth="flat")
+    LEO.draw(ctx, t, 1520, 910, -1, "chin", look=(-1, -0.5), mouth="flat")
+
+
+@part0("e2")
+def e2a(ctx, t, d):
+    # the biggest job site for students: a campus building with a giant job board on its wall
+    day_sky(ctx, t)
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("7FB685"))
+    ctx.fill()
+    rrect(ctx, 460, 340, 1000, 560, 10)
+    fillstroke(ctx, hexc("E8D3A8"), 9)
+    ctx.new_path()
+    ctx.move_to(420, 350)
+    ctx.line_to(960, 140)
+    ctx.line_to(1500, 350)
+    ctx.close_path()
+    fillstroke(ctx, hexc("C0392B"), 9)
+    for j in range(5):
+        rrect(ctx, 540 + j * 180, 460, 60, 380, 10)
+        fillstroke(ctx, WHITE, 6)
+    card(ctx, 960, 270, 360, 70, INK, 12)
+    label(ctx, "JOB SITE FOR STUDENTS", 960, 285, 40, GOLD, face="Bebas Neue", bold=False, shadow=False)
+    for j in range(4):
+        walk((ZOE_S, LEO_S)[j % 2], ctx, t + j, d, 160 - j * 150, 400 - j * 150 + 300, 980, mouth="smile")
+
+
+@part0("e6")
+def e6a(ctx, t, d):
+    # the job board shrinks: notes fall off a corkboard
+    grad(ctx, hexc("FFF0D6"), hexc("F4D9B0"))
+    rrect(ctx, 400, 160, 1120, 700, 20)
+    fillstroke(ctx, hexc("C9A06A"), 12)
+    for j in range(12):
+        x, y = 520 + (j % 4) * 260, 280 + (j // 4) * 200
+        falling = j in (2, 7)
+        dy = 700 * clamp((t - d * 0.3 - j * 0.03) / 0.9) if falling else 0
+        rot = 0.08 * math.sin(j) + (1.2 * dy / 700 if falling else 0)
+        ctx.save()
+        ctx.translate(x, y + dy)
+        ctx.rotate(rot)
+        card(ctx, 0, 0, 180, 140, (WHITE, GOLD, MINT, ROSE)[j % 4], 8)
+        circle(ctx, 0, -60, 10)
+        fillstroke(ctx, CORAL, 3)
+        ctx.restore()
+    label(ctx, "JOB POSTS", 960, 120, 70, INK, face="Bebas Neue", bold=False, shadow=False)
+
+
+@part0("e11")
+def e11a(ctx, t, d):
+    # it's her: Zoe behind the counter, name tag on the apron
+    with cam(ctx, t, d, 1.0, 1.08, (960, 560), (960, 520)):
+        cafe(ctx, t, day=True)
+        ZOE_BAR.draw(ctx, t, 1060, 880, -1, "wave", look=(-1, 0), mouth="grin")
+        card(ctx, 1060, 640, 120, 50, WHITE, 8)
+        text(ctx, "ZOE", 1060, 656, INK, align="center", face="Bebas Neue", size=36, bold=False)
+    label(ctx, "IT'S HER", 520, 200, 110, WHITE, face="Bebas Neue", bold=False, a=k_(t, d * 0.4))
+
+
+@part0("f3")
+def f3a(ctx, t, d):
+    # the whole market frozen: a city skyline under snow, a thermometer dropping
+    grad(ctx, hexc("BFD8EE"), hexc("E6F0FA"))
+    skyline(ctx, t, 880, 5, col=hexc("8AA0B8"), lit=0.1)
+    ctx.rectangle(0, 880, W, 200)
+    rgba(ctx, WHITE)
+    ctx.fill()
+    for k in range(40):
+        x = (k * 53 + t * 25) % W
+        y = (k * 97 + t * 70) % 880
+        circle(ctx, x, y, 5)
+        rgba(ctx, WHITE)
+        ctx.fill()
+    lv = 0.7 - 0.55 * k_(t, 0.2, d * 0.7)
+    rrect(ctx, 1620, 180, 80, 520, 40)
+    fillstroke(ctx, WHITE, 8)
+    rrect(ctx, 1640, 200 + 480 * (1 - lv), 40, 480 * lv, 20)
+    rgba(ctx, SKYB)
+    ctx.fill()
+    circle(ctx, 1660, 740, 70)
+    fillstroke(ctx, SKYB, 8)
+    label(ctx, "FROZEN", 760, 240, 160, hexc("1E3A5A"), face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
+
+
+@part0("f5b")
+def f5ba(ctx, t, d):
+    # who's waiting outside? a lit office window seen from the dark street, a ? on the glass
+    grad(ctx, hexc("1E2247"), hexc("101330"))
+    rrect(ctx, 560, 200, 800, 520, 20)
+    fillstroke(ctx, hexc("FFE6A8"), 12)
+    for j in range(3):
+        x = 700 + j * 260
+        rrect(ctx, x - 60, 480, 120, 160, 40)
+        rgba(ctx, hexc("C8A870"))
+        ctx.fill()
+        circle(ctx, x, 440, 50)
+        rgba(ctx, hexc("C8A870"))
+        ctx.fill()
+    line(ctx, [(960, 200), (960, 720)], 10, INK)
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("2B2F45"))
+    ctx.fill()
+    label(ctx, "?", 960, 1000, 180, WHITE, face="Bebas Neue", bold=False, a=0.5 + 0.5 * abs(math.sin(t * 2)))
+    for k in range(20):
+        x = (k * 97 + t * 30) % W
+        y = (k * 41 + t * 80) % 1080
+        circle(ctx, x, y, 4)
+        rgba(ctx, WHITE, 0.7)
+        ctx.fill()
+
+
+@part0("f6")
+def f6a(ctx, t, d):
+    # remote work shut another door: Leo at his kitchen table, the office door closing far away
+    grad(ctx, hexc("FFF0D6"), hexc("F4D9B0"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, WOOD2)
+    ctx.fill()
+    table(ctx, 620, 760, 360)
+    laptop(ctx, t, 640, 700, 0.9, facing=-1)
+    LEO.draw(ctx, t, 420, 900, 1, "type", look=(1, 0.2), mouth="flat", seat=True)
+    chair(ctx, 400, 900, 1)
+    k = k_(t, d * 0.3, d * 0.5)
+    rrect(ctx, 1220, 240, 460, 460, 20)
+    fillstroke(ctx, hexc("D6ECFF"), 8)
+    door(ctx, 1450, 640, 160, 300, 0.9 * (1 - k), sign="OFFICE", sign_col=GOLD)
+    label(ctx, "REMOTE", 1450, 800, 70, INK, face="Bebas Neue", bold=False, shadow=False)
+
+
+@part0("f7")
+def f7a(ctx, t, d):
+    # harder to give: a boss struggling to lift a heavy gift box labelled JUNIOR JOB
+    grad(ctx, hexc("FFF0D6"), hexc("F4D9B0"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, WOOD2)
+    ctx.fill()
+    BOSS.draw(ctx, t, 760, 910, 1, "hold", look=(1, 0.3), mouth="grit", brow="down")
+    lift = 12 * abs(math.sin(t * 3))
+    rrect(ctx, 900, 640 - lift, 360, 270, 14)
+    fillstroke(ctx, CORAL, 9)
+    line(ctx, [(1080, 640 - lift), (1080, 910 - lift)], 22, GOLD)
+    line(ctx, [(900, 775 - lift), (1260, 775 - lift)], 22, GOLD)
+    card(ctx, 1080, 560 - lift, 300, 70, WHITE, 12)
+    text(ctx, "JUNIOR JOB", 1080, 576 - lift, INK, align="center", face="Bebas Neue", size=44, bold=False)
+    label(ctx, "HARD TO GIVE", 1500, 260, 90, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, d * 0.4))
+
+
+@part0("f7b")
+def f7ba(ctx, t, d):
+    # musical chairs: a gramophone plays, notes drift over a ring of chairs
+    grad(ctx, hexc("3A2E5C"), hexc("26233A"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("2B2440"))
+    ctx.fill()
+    rrect(ctx, 220, 760, 260, 140, 14)
+    fillstroke(ctx, hexc("8A5632"), 8)
+    ctx.save()
+    ctx.translate(380, 680)
+    ctx.rotate(-0.4)
+    ctx.new_path()
+    ctx.move_to(0, 0)
+    ctx.line_to(220, -120)
+    ctx.line_to(220, 120)
+    ctx.close_path()
+    fillstroke(ctx, GOLD, 8)
+    ctx.restore()
+    for k in range(5):
+        u = (t * 0.35 + k / 5) % 1
+        x, y = 620 + 900 * u, 520 - 200 * math.sin(u * 6 + k)
+        ellipse(ctx, x, y, 26, 20)
+        rgba(ctx, WHITE, 1 - u)
+        ctx.fill()
+        line(ctx, [(x + 24, y), (x + 24, y - 80)], 8, WHITE)
+    for j in range(5):
+        an = j * TAU / 5 + t * 0.3
+        chair(ctx, 1200 + 260 * math.cos(an), 900 + 40 * math.sin(an), 1 if math.cos(an) < 0 else -1, MINT)
+    label(ctx, "MUSICAL CHAIRS", 960, 160, 90, WHITE, face="Bebas Neue", bold=False)
+
+
+@part0("f10")
+def f10a(ctx, t, d):
+    # two weak years: two calendar blocks with drooping arrows
+    grad(ctx, hexc("1E2247"), hexc("2B2F45"))
+    for j, yr in enumerate(("2024", "2025")):
+        x = 640 + j * 640
+        k = k_(t, 0.2 + j * 0.5, 0.4)
+        card(ctx, x, 520, 440, 440, WHITE, 26, k)
+        text(ctx, yr, x, 520, INK, a=k, align="center", face="Bebas Neue", size=150, bold=False)
+        if k > 0.9:
+            pts = [(x - 160 + 320 * u, 640 + 90 * u * u + 6 * math.sin(t * 3)) for u in [i / 10 for i in range(11)]]
+            line(ctx, pts, 12, CORAL)
+    label(ctx, "TWO WEAK YEARS", 960, 920, 80, WHITE, face="Bebas Neue", bold=False, a=k_(t, d * 0.5))
+
+
+@part0("f11")
+def f11a(ctx, t, d):
+    # the survey says no: a clipboard with a ticked NO
+    grad(ctx, hexc("EAF7EE"), hexc("CDEBD6"))
+    ctx.save()
+    ctx.translate(960, 560)
+    ctx.rotate(0.04 * math.sin(t))
+    card(ctx, 0, 0, 640, 780, WHITE, 24)
+    rrect(ctx, -110, -420, 220, 70, 14)
+    fillstroke(ctx, hexc("8A5632"), 6)
+    text(ctx, "REPLACING BEGINNERS", 0, -270, INK, align="center", face="Bebas Neue", size=56, bold=False)
+    text(ctx, "WITH AI?", 0, -200, INK, align="center", face="Bebas Neue", size=56, bold=False)
+    for j, s in enumerate(("YES", "NO", "NOT SURE")):
+        y = -80 + j * 130
+        rrect(ctx, -230, y - 40, 80, 80, 12)
+        fillstroke(ctx, WHITE, 6)
+        text(ctx, s, -110, y + 24, INK, face="Bebas Neue", size=64, bold=False)
+        if s == "NO" and t > d * 0.35:
+            line(ctx, [(-218, y), (-196, y + 26), (-160, y - 34)], 12, MINT)
+    ctx.restore()
+
+
+@part0("f12")
+def f12a(ctx, t, d):
+    # the ladder isn't gone: it still stands in the field, a check mark glowing
+    day_sky(ctx, t, top=hexc("8FD3FF"), bot=hexc("FFF6E5"))
+    ctx.rectangle(0, 940, W, 140)
+    rgba(ctx, hexc("7FB685"))
+    ctx.fill()
+    ladder(ctx, 760, 120, 940, 260, 9, 0)
+    k = k_(t, d * 0.3, 0.5)
+    circle(ctx, 1360, 480, 150 * max(0.02, k))
+    fillstroke(ctx, MINT, 10)
+    if k > 0.5:
+        line(ctx, [(1290, 480), (1340, 540), (1440, 410)], 20, WHITE)
+    label(ctx, "STILL HERE", 1360, 760, 90, INK, face="Bebas Neue", bold=False, shadow=False, a=k)
+
+
+@part0("f13")
+def f13a(ctx, t, d):
+    # the real question: Zoe looks up at a huge question mark in a spotlight
+    grad(ctx, hexc("1E2247"), hexc("101330"))
+    spotlight(ctx, 1200, 900, 420)
+    label(ctx, "?", 1200, 700, 520, GOLD, face="Bebas Neue", bold=False, a=0.6 + 0.4 * math.sin(t * 2))
+    ZOE.draw(ctx, t, 540, 1000, 1, "think", look=(1, -0.7), mouth="oh", brow="up")
+    label(ctx, "THE REAL QUESTION", 600, 180, 80, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
+
+
+@part0("g4")
+def g4a(ctx, t, d):
+    # a scoreboard: AI vs HUMAN on the skills AI is worst at
+    grad(ctx, hexc("1E2247"), hexc("2B2F45"))
+    rrect(ctx, 460, 220, 1000, 600, 30)
+    fillstroke(ctx, INK, 10)
+    text(ctx, "AI", 780, 330, MINT, align="center", face="Bebas Neue", size=90, bold=False)
+    text(ctx, "HUMAN", 1180, 330, GOLD, align="center", face="Bebas Neue", size=90, bold=False)
+    line(ctx, [(980, 250), (980, 790)], 6, GREY)
+    sc = int(count(t, 0.3, d * 0.6, 0, 3))
+    text(ctx, "0", 780, 640, MINT, align="center", face="Bebas Neue", size=220, bold=False)
+    text(ctx, str(sc), 1180, 640, GOLD, align="center", face="Bebas Neue", size=220, bold=False)
+    bot(ctx, t, 300, 960, 0.45, look=(1, -0.4))
+    ZOE_S.draw(ctx, t, 1640, 1040, -1, "cheer", look=(-1, -0.4), mouth="grin")
+
+
+@part0("g4b")
+def g4ba(ctx, t, d):
+    # a perfect email: the robot types, a gold star pops
+    grad(ctx, hexc("EAF4FF"), hexc("D2E6FA"))
+    card(ctx, 700, 520, 760, 560, WHITE, 24)
+    text(ctx, "Dear customer,", 400, 340, INK, face="Fredoka", size=44)
+    n = int(count(t, 0.1, d * 0.6, 0, 5))
+    for j in range(n):
+        line(ctx, [(400, 410 + j * 60), (980 - (j % 2) * 120, 410 + j * 60)], 10, hexc("B9C6D8"))
+    bot(ctx, t, 1420, 860, 0.9, look=(-1, 0.3), arm=0.4 + 0.3 * math.sin(t * 12))
+    if t > d * 0.65:
+        k = k_(t, d * 0.65, 0.3)
+        ctx.save()
+        ctx.translate(1060, 300)
+        ctx.scale(max(0.02, k), max(0.02, k))
+        ctx.new_path()
+        for i in range(10):
+            an = -math.pi / 2 + i * math.pi / 5
+            rr = 90 if i % 2 == 0 else 38
+            ctx.line_to(rr * math.cos(an), rr * math.sin(an))
+        ctx.close_path()
+        fillstroke(ctx, GOLD, 6)
+        ctx.restore()
+        label(ctx, "PERFECT", 1060, 460, 60, INK, face="Bebas Neue", bold=False, shadow=False)
+
+
+@part1("g4c")
+def g4cb(ctx, t, d):
+    # people still can: three people around a table, one decides, the others nod
+    with cam(ctx, t, d, 1.0, 1.06, (960, 560), (960, 540)):
+        interview_room(ctx, t)
+        for x, ch, f, act in ((560, LEO, 1, "talk"), (1380, MGR, -1, "point"), (960, ZOE, 1, "idle")):
+            if ch is ZOE:
+                ch.draw(ctx, t, 960, 900, 1, "think", look=(0, -0.1), mouth="smile")
+                continue
+            chair(ctx, x, 890, f)
+            ch.draw(ctx, t, x + 20 * f, 890, f, act, look=(f, 0), mouth="talk" if act == "talk" else "smile",
+                    talk=0.5, seat=True)
+    label(ctx, "PEOPLE STILL CAN", 960, 1010, 70, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, d * 0.4))
+
+
+@part0("h1")
+def h1a(ctx, t, d):
+    # a few weeks later: calendar pages flutter away
+    grad(ctx, hexc("2E2A5C"), hexc("1E2247"))
+    for k in range(6):
+        u = clamp(t * 0.55 - k * 0.12)
+        ctx.save()
+        ctx.translate(960 + 700 * u * (1 if k % 2 else -1), 540 - 500 * u)
+        ctx.rotate(u * 3 * (1 if k % 2 else -1))
+        card(ctx, 0, 0, 420, 420, WHITE, 20, 1 - u * 0.8)
+        text(ctx, str(10 + k * 4), 0, 60, INK, a=1 - u * 0.8, align="center", face="Bebas Neue", size=200, bold=False)
+        ctx.restore()
+    label(ctx, "A FEW WEEKS LATER", 960, 950, 90, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.3))
+
+
+@part0("h5")
+def h5a(ctx, t, d):
+    # the first step now: the bottom rung becomes a reply envelope, glowing
+    day_sky(ctx, t, top=hexc("FFD9A8"), bot=hexc("FFF0D6"))
+    ctx.rectangle(0, 960, W, 120)
+    rgba(ctx, hexc("7FB685"))
+    ctx.fill()
+    ladder(ctx, 960, 60, 960, 280, 9, 1)
+    glowc(ctx, 960, 880, 220, GOLD, 0.45 + 0.1 * math.sin(t * 3))
+    envelope(ctx, 960, 870, 1.5, 0.0, WHITE, seal=GOLD)
+    label(ctx, "REPLY", 960, 760, 60, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.3))
+    ZOE_S.draw(ctx, t, 640, 980, 1, "reach", look=(1, 0.2), mouth="grin")

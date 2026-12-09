@@ -20,14 +20,7 @@ MAX = 4.95     # the owner's rule: no shot over 5 s
 MIN = 1.0      # no flash shots
 
 # (line, part) -> the spoken word that piece starts on (first match after the previous cut)
-CUES = {
-    ("a1", 1): "Dan", ("b19", 1): "From", ("b20", 1): "Endless", ("c2", 1): "Two", ("d2", 1): "It's",
-    ("d4", 1): "Exhibit", ("d6", 1): "What", ("d7", 1): "Dan", ("d15", 1): "while", ("d17", 1): "But",
-    ("d19", 1): "Now", ("e7", 1): "Young", ("e11", 1): "trust", ("f8", 1): "52", ("f11", 1): "Everyone",
-    ("f13", 1): "Together", ("g1", 1): "That", ("g2", 1): "More", ("g5", 1): "And", ("g7", 1): "And",
-    ("h8", 1): "every", ("h12", 1): "Ask", ("k1", 1): "Same", ("k4", 1): "Twelve", ("k5", 1): "He",
-    ("k16", 1): "And", ("k17", 1): "Two",
-}
+CUES = {("b18", 1): "exactly", ("b10", 1): "in"}
 
 
 def norm(w):
@@ -143,6 +136,9 @@ def check(p, tl):
     for (a0, a1, *_), (b0, *_x) in zip(p, p[1:]):
         if abs(a1 - b0) > 1e-6:
             errs.append(f"gap/overlap at {a1:.2f}")
+    for x0, x1, lid, k, r in p:
+        if r:
+            errs.append(f"{lid}/{k}: re-framed repeat of the same drawing (owner rule 10 Dec 2026: every cut is a new design)")
     fns = list(SHOTS.values())
     if len(set(fns)) != len(fns):
         errs.append("a shot function is registered twice")

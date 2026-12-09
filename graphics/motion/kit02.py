@@ -126,7 +126,7 @@ class Char:
         elif action == "balance":
             # tightrope: arms straight out to the sides, wobbling
             w = 0.18 * math.sin(t * 3.1 + sd)
-            aF, aB, elbowF, elbowB = 1.55 + w, -1.55 + w, -0.1, 0.1
+            aF, aB, elbowF, elbowB = 1.55 + w, -1.55 + w, 0.1, 0.1
         elif action == "press":
             # front raise: from the waist to shoulder height, always in front of the chest, never over the face
             k2 = clamp(lift)
@@ -138,12 +138,12 @@ class Char:
             aF, elbowF = 1.75 + 0.05 * math.sin(t * 3), 0.05
         elif action in ("arms_up", "cheer"):
             w = 0.18 * math.sin(t * (6 if action == "cheer" else 2))
-            aF, aB, elbowF, elbowB = 2.45 + w, -2.45 - w, 0.25, -0.25
+            aF, aB, elbowF, elbowB = 2.45 + w, -2.45 - w, 0.25, 0.25
         elif action == "head_hands":
             aF, aB, elbowF, elbowB = 2.5, 2.4, 2.2, 2.2
         elif action == "shrug":
             k2 = 0.5 + 0.5 * math.sin(t * 3)
-            aF, aB, elbowF, elbowB = 0.5 + 0.3 * k2, 0.4 + 0.3 * k2, -1.4, -1.4
+            aF, aB, elbowF, elbowB = 0.35 + 0.15 * k2, -0.35 - 0.15 * k2, 1.45 + 0.2 * k2, 1.9 + 0.2 * k2
         elif action == "talk":
             aF, elbowF = 0.9 + 0.35 * math.sin(t * 4.5), 0.8 + 0.3 * math.sin(t * 3.1)
         elif action == "hold":
@@ -157,7 +157,7 @@ class Char:
         elif action == "read":
             aF, aB, elbowF, elbowB = 0.8, 0.7, 1.5, 1.5
         elif action == "wave":
-            aF, elbowF = 2.6, -0.5 + 0.5 * math.sin(t * 9)
+            aF, elbowF = 2.5, 0.35 + 0.3 * math.sin(t * 9)
         elif action == "reach":
             aF, elbowF = 1.5, 0.1
         elif action == "slump":
@@ -385,6 +385,8 @@ class Char:
             ctx.stroke()
 
     def _arm(self, ctx, sh, a, el, col, alpha, prop, t):
+        # Elbows only flex (owner, 10 Dec 2026): the forearm never bends backwards past the straight line.
+        el = max(0.0, min(2.7, el))
         ln = 68
         e = (sh[0] + math.sin(a) * ln, sh[1] + math.cos(a) * ln)
         a2 = a + el
