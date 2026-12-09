@@ -1,0 +1,98 @@
+[
+ {
+  "id": "a10b",
+  "text": "So let's start at the very bottom of the ladder.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.29,
+  "heard": {
+   "large-v3": "so let's start at the very bottom of the ladder",
+   "medium.en": "so let's start at the very bottom of the ladder"
+  },
+  "ok": true
+ },
+ {
+  "id": "b13",
+  "text": "Employers simply stopped opening the door. Fewer young people hired. That's it.",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 2.4,
+  "heard": {
+   "large-v3": "employers simply stopped opening the door fewer young people hired that's it",
+   "medium.en": "employers simply stopped opening the door fewer young people hired that's it"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4b",
+  "text": "No explanation. No appeal. Just a closed tab.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.31,
+  "heard": {
+   "large-v3": "no explanation no appeal just a close tab",
+   "medium.en": "no explanation no appeal just a closed tab"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5b",
+  "text": "Lazy people don't send a hundred letters into silence.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.37,
+  "heard": {
+   "large-v3": "lazy people don't send a hundred letters into silence",
+   "medium.en": "lazy people don't send a hundred letters into silence"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5b",
+  "text": "And who's usually waiting outside? The young, trying to get in for the first time.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.94,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "and who's usually waiting outside the young trying to get in for the first time",
+   "medium.en": "and who's usually waiting outside the young trying to get in for the first time"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7b",
+  "text": "Hard, risky, and nobody's permission required.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.24,
+  "tail_cut": false,
+  "wps": 1.92,
+  "heard": {
+   "large-v3": "hard risky and nobody's permission required",
+   "medium.en": "hard risky and nobody's permission required"
+  },
+  "ok": true
+ }
+]
