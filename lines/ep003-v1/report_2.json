@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "e5b",
+    "text": "Lazy people don't send a hundred letters into silence.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "Lazy people don't send a hundred letters into silence.",
+        "gen_s": 2.5
+      }
+    ]
+  }
+]
