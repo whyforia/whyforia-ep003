@@ -33,7 +33,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **b10** Put together, twenty-two to twenty-five-year-olds in the AI-heavy jobs are about nineteen percent behind.
 - **b11** And the older workers in those same exposed jobs? They're mostly fine.
 - **b12** Here's the detail that matters. The drop didn't come from people getting fired.
-- **b13** The companies simply stopped opening the door. Fewer young people hired. That's it.
+- **b13** Employers simply stopped opening the door. Fewer young people hired. That's it.
 - **b14** No layoff headline. No protest. Just a door that doesn't open anymore. And someone new is guarding it.
 - **b15** And it's not just tech. MIT built a map of every job in America and the tasks inside it.
 - **b16** They found AI can already do work worth about twelve percent of all American wages.
