@@ -30,7 +30,7 @@ Characters: Zoe (22, brown ponytail, the thumbnail girl) and Leo (23, her friend
 - **b7** Nurses, electricians and cooks on the other.
 - **b8** Since ChatGPT came out, young workers in the AI-heavy jobs fell by about eleven percent.
 - **b9** In the jobs AI can't touch, young workers grew by about ten percent.
-- **b10** Put together, twenty-two to twenty-five year olds in the AI-heavy jobs are about nineteen percent behind.
+- **b10** Put together, twenty-two to twenty-five-year-olds in the AI-heavy jobs are about nineteen percent behind.
 - **b11** And the older workers in those same exposed jobs? They're mostly fine.
 - **b12** Here's the detail that matters. The drop didn't come from people getting fired.
 - **b13** The companies simply stopped opening the door. Fewer young people hired. That's it.
