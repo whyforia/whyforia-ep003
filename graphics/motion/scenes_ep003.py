@@ -1877,7 +1877,7 @@ def g4(ctx, t, d):
     # three human cards: judgment, trust, showing up
     grad(ctx, hexc("FFF0D6"), hexc("F4D9B0"))
     for j, (s, col) in enumerate((("JUDGMENT", GOLD), ("TRUST", CORAL), ("SHOWING UP", MINT))):
-        k = k_(t, 0.2 + j * d * 0.25, 0.35)
+        k = max(0.02, k_(t, 0.2 + j * d * 0.25, 0.35))
         x = 400 + j * 560
         ctx.save()
         ctx.translate(x, 540 + 8 * math.sin(t * 2 + j))
