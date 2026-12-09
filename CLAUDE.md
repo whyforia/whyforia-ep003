@@ -9,7 +9,7 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Titlu (ales de proprietar, 9 dec 2026, 21:51) | **Why Gen Z Can't Get a Job (It's Not Laziness)** — fișa de fapte trebuie să susțină „not laziness”; dacă nu, revenim la proprietar înainte de script |
 | Fapte și surse | `research/ep003-facts.md` (S1–S10, prima trecere 9 dec 2026; titlul „not laziness” se susține) |
 | Research de subiect | `research/ep003-topic.md` (cerere, sugestii de căutare, 5 filtre, 20 de titluri, schițe de thumbnail) |
-| Confirmare | după citirea 2 (viteza) din `whyforia-core/research/topic-scan-2026-12-09.md` |
+| Confirmare | **confirmat la citirea 2 (10 dec, 00:35): tema e vie** (Hawk Live ~3,4k vizualizări/oră) |
 | Thumbnail | **B „REJECTED BY AI”** (ales 9 dec 2026, 21:42), personajul cu părul vizibil, coadă castanie; test A/B doar B (fată) vs B2 (băiat); A (2017 vs 2027) respins (`thumbnails/make_ep003_sketch.py`) |
 | Script | `episodes/003-gen-z-cant-get-a-job.md` (v3, 9 dec 2026: draft + claritate + retenție) |
 | Replici | `sound/ep003/ep003_lines.json` (108 replici, mix 8:37) |
