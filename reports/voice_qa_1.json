@@ -1,0 +1,1685 @@
+[
+ {
+  "id": "a1",
+  "text": "Eleven forty-two at night. Zoe hits send on application number one hundred and twelve.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "eleven forty two at night zoe hits send on application number one hundred and twelve",
+   "medium.en": "eleven forty two at night zoe hits send on application number one hundred and twelve"
+  },
+  "ok": true
+ },
+ {
+  "id": "a10",
+  "text": "Because AI is only half the story. And the other half is the one you can't see.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "because ai is only half the story and the other half is the one you can't see",
+   "medium.en": "because ai is only half the story and the other half is the one you can't see"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "At eleven forty-three, the answer is already in her inbox.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "at eleven forty three the answer is already in her inbox",
+   "medium.en": "at eleven forty three the answer is already in her inbox"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "We regret to inform you. Not a single human being read her name.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "we regret to inform you not a single human being read her name",
+   "medium.en": "we regret to inform you not a single human being read her name"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3b",
+  "text": "She'd spent forty minutes on that cover letter. The robot spent less than one.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "she'd spent forty minutes on that cover letter the robots spent less than one",
+   "medium.en": "she'd spent forty minutes on that cover letter the robot spent less than one"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "You've heard the explanation. Gen Zee is lazy. Gen Zee doesn't want to work.",
+  "dur": 4.2,
+  "both_missed": [
+   "zee",
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "you've heard the explanation gen z is lazy gen z doesn't want to work",
+   "medium.en": "you've heard the explanation gen z is lazy gen z doesn't want to work"
+  },
+  "ok": false
+ },
+ {
+  "id": "a5",
+  "text": "The data says the opposite. They're applying more than any class before them.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "the data says the opposite they're applying more than any class before them",
+   "medium.en": "the data says the opposite they're applying more than any class before them"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "Roughly twice as many applications per job as students just three years ago.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "roughly twice as many applications per job as students just three years ago",
+   "medium.en": "roughly twice as many applications per job as students just three years ago"
+  },
+  "ok": true
+ },
+ {
+  "id": "a7",
+  "text": "So something else is going on. Something changed at the very bottom of the ladder.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 3.26,
+  "heard": {
+   "large-v3": "so something else is going on something changed at the very bottom of the ladder",
+   "medium.en": "so something else is going on something changed at the very bottom of the ladder"
+  },
+  "ok": true
+ },
+ {
+  "id": "a8",
+  "text": "The first rung, the job where you learn the job, is quietly disappearing.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "the first rung the job where you learn the job is quietly disappearing",
+   "medium.en": "the first rung the job where you learn the job is quietly disappearing"
+  },
+  "ok": true
+ },
+ {
+  "id": "a9",
+  "text": "In the next ten minutes: who took it, who reads your application now, and the part nobody tells you.",
+  "dur": 6.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "in the next ten minutes who took it who reads your application now and the part nobody tells you",
+   "medium.en": "in the next ten minutes who took it who reads your application now and the part nobody tells you"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "Every career used to start the same way. Someone hired you to do the boring part.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.58,
+  "heard": {
+   "large-v3": "every career used to start the same way someone hired you to do the boring part",
+   "medium.en": "every career used to start the same way someone hired you to do the boring part"
+  },
+  "ok": true
+ },
+ {
+  "id": "b10",
+  "text": "Put together, twenty-two to twenty-five-year-olds in the AI-heavy jobs are about nineteen percent behind.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "put together twenty two to twenty five year olds in the ai heavy jobs are about nineteen percent behind",
+   "medium.en": "put together twenty two to twenty five year olds in the ai heavy jobs are about nineteen percent behind"
+  },
+  "ok": true
+ },
+ {
+  "id": "b11",
+  "text": "And the older workers in those same exposed jobs? They're mostly fine.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "and the older workers in those same exposed jobs they're mostly fine",
+   "medium.en": "and the older workers in those same exposed jobs they're mostly fine"
+  },
+  "ok": true
+ },
+ {
+  "id": "b12",
+  "text": "Here's the detail that matters. The drop didn't come from people getting fired.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "here's the detail that matters the drop didn't come from people getting fired",
+   "medium.en": "here's the detail that matters the drop didn't come from people getting fired"
+  },
+  "ok": true
+ },
+ {
+  "id": "b13",
+  "text": "The companies simply stopped opening the door. Fewer young people hired. That's it.",
+  "dur": 4.73,
+  "both_missed": [
+   "companies"
+  ],
+  "extra_both": [
+   "company"
+  ],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "the company simply stopped opening the door fewer young people hired that's it",
+   "medium.en": "the company simply stopped opening the door fewer young people hired that's it"
+  },
+  "ok": false
+ },
+ {
+  "id": "b14",
+  "text": "No layoff headline. No protest. Just a door that doesn't open anymore. And someone new is guarding it.",
+  "dur": 6.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 2.62,
+  "heard": {
+   "large-v3": "no layoff headline no protest just a door that doesn't open anymore and someone new is guarding it",
+   "medium.en": "no layoff headline no protest just a door that doesn't open anymore and someone new is guarding it"
+  },
+  "ok": true
+ },
+ {
+  "id": "b15",
+  "text": "And it's not just tech. MIT built a map of every job in America and the tasks inside it.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.47,
+  "heard": {
+   "large-v3": "and it's not just tech mit built a map of every job in america and the tasks inside it",
+   "medium.en": "and it's not just tech mit built a map of every job in america and the tasks inside it"
+  },
+  "ok": true
+ },
+ {
+  "id": "b16",
+  "text": "They found AI can already do work worth about twelve percent of all American wages.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.92,
+  "heard": {
+   "large-v3": "they found ai can already do work worth about twelve percent of all american wages",
+   "medium.en": "they found ai can already do work worth about twelve percent of all american wages"
+  },
+  "ok": true
+ },
+ {
+  "id": "b17",
+  "text": "That's not a forecast of lost jobs. It's what's technically possible today.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "that's not a forecast of lost jobs it's what's technically possible today",
+   "medium.en": "that's not a forecast of lost jobs it's what's technically possible today"
+  },
+  "ok": true
+ },
+ {
+  "id": "b18",
+  "text": "And the tasks at the top of that list are exactly the ones we used to hand to beginners.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.02,
+  "heard": {
+   "large-v3": "and the tasks at the top of that list are exactly the ones we used to hand to beginners",
+   "medium.en": "and the tasks at the top of that list are exactly the ones we used to hand to beginners"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "Copy the data. Write the first draft. Fix the small bug. Answer the easy ticket.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.92,
+  "heard": {
+   "large-v3": "copy the data write the first draft fix the small bug answer the easy ticket",
+   "medium.en": "copy the data write the first draft fix the small bug answer the easy ticket"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "You were slow and you were cheap, and that was the deal. You learned by doing it.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "you were slow and you were cheap and that was the deal you learned by doing it",
+   "medium.en": "you were slow and you were cheap and that was the deal you learned by doing it"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "Now look at that list again. Every single item is something AI does in seconds.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "now look at that list again every single item is something ai does in seconds",
+   "medium.en": "now look at that list again every single item is something ai does in seconds"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4b",
+  "text": "Not perfectly. But cheaply enough that nobody needs a beginner to do it badly first.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 2.85,
+  "heard": {
+   "large-v3": "not perfectly but cheaply enough that nobody needs a beginner to do it badly first",
+   "medium.en": "not perfectly but cheaply enough that nobody needs a beginner to do it badly first"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "Economists at Stanford went looking for it in real payroll data. Millions of paychecks.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "economists at stanford went looking for it in real payroll data millions of paychecks",
+   "medium.en": "economists at stanford went looking for it in real payroll data millions of paychecks"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "They sorted jobs by how much AI can do them. Coders and customer service on one side.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "they sorted jobs by how much ai can do them coders and customer service on one side",
+   "medium.en": "they sorted jobs by how much ai can do them coders and customer service on one side"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "Nurses, electricians and cooks on the other.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.24,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "nurses electricians and cooks on the other",
+   "medium.en": "nurses electricians and cooks on the other"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "Since ChatGPT came out, young workers in the AI-heavy jobs fell by about eleven percent.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "since chatgpt came out young workers in the ai heavy jobs fell by about eleven percent",
+   "medium.en": "since chatgpt came out young workers in the ai heavy jobs fell by about eleven percent"
+  },
+  "ok": true
+ },
+ {
+  "id": "b9",
+  "text": "In the jobs AI can't touch, young workers grew by about ten percent.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "in the jobs ai can't touch young workers grew by about ten percent",
+   "medium.en": "in the jobs ai can't touch young workers grew by about ten percent"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "Back to Zoe. Who sent that rejection one minute after she applied?",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "back to zoe who sent that rejection one minute after she applied",
+   "medium.en": "back to zoe who sent that rejection one minute after she applied"
+  },
+  "ok": true
+ },
+ {
+  "id": "c10",
+  "text": "The other four just hope.",
+  "dur": 1.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.67,
+  "heard": {
+   "large-v3": "the other four just hope",
+   "medium.en": "the other four just hope"
+  },
+  "ok": true
+ },
+ {
+  "id": "c11",
+  "text": "So the harder everyone applies, the stricter the filters get. And round it goes.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.32,
+  "tail_cut": false,
+  "wps": 2.69,
+  "heard": {
+   "large-v3": "so the harder everyone applies the stricter the filters get and round it goes",
+   "medium.en": "so the harder everyone applies the stricter the filters get and round it goes"
+  },
+  "ok": false
+ },
+ {
+  "id": "c2",
+  "text": "Most likely, software. In one big survey, more than half of companies said they use AI to hire.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 2.76,
+  "heard": {
+   "large-v3": "most likely software in one big survey more than half of companies said they use ai to hire",
+   "medium.en": "most likely software in one big survey more than half of companies said they use ai to hire"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3",
+  "text": "And most of them give it the first job: reading applications.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "and most of them give it the first job reading applications",
+   "medium.en": "and most of them give it the first job reading applications"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "And three out of four let the AI reject people without any human checking.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.13,
+  "heard": {
+   "large-v3": "and three out of four let the ai reject people without any human checking",
+   "medium.en": "and three out of four let the ai reject people without any human checking"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "Now picture the other side of that inbox. Thousands of applications for one opening.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.06,
+  "tail_cut": false,
+  "wps": 2.76,
+  "heard": {
+   "large-v3": "now picture the other side of that inbox thousands of applications for one opening",
+   "medium.en": "now picture the other side of that inbox thousands of applications for one opening"
+  },
+  "ok": false
+ },
+ {
+  "id": "c6",
+  "text": "Many of them written by AI too. So now it's robots writing to robots.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.09,
+  "heard": {
+   "large-v3": "many of them written by ai too so now it's robots writing to robots",
+   "medium.en": "many of them written by ai so now it's robots writing to robots"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "Zoe tailors every letter by hand. It takes her an hour.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 2.7,
+  "heard": {
+   "large-v3": "zoe tailors every letter by hand it takes her an hour",
+   "medium.en": "zoey tailors every letter by hand it takes her an hour"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "The filter reads it in under a second, looking for the right twelve words.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.28,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "the filter reads it in under a second looking for the right twelve words",
+   "medium.en": "the filter reads it in under a second looking for the right twelve words"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8b",
+  "text": "Wrong word, wrong format, a four-month gap in her history. Gone.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "wrong word wrong format a four month gap in her history gone",
+   "medium.en": "wrong word wrong format a four month gap in her history gone"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8c",
+  "text": "It never asks why the gap is there. It doesn't ask anything.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "it never asks why the gap is there it doesn't ask anything",
+   "medium.en": "it never asks why the gap is there it doesn't ask anything"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9",
+  "text": "Even recruiters aren't sure it works. Only one in five is very confident it keeps the good candidates.",
+  "dur": 6.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "even recruiters aren't sure it works only one in five is very confident it keeps the good candidates",
+   "medium.en": "even recruiters aren't sure it works only one in five is very confident it keeps the good candidates"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "Meet Leo. Twenty-three. Computer science degree. Exactly what everyone said to study.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 2.41,
+  "heard": {
+   "large-v3": "meet leo twenty three computer science degree exactly what everyone said to study",
+   "medium.en": "meet leo twenty three computer science degree exactly what everyone said to study"
+  },
+  "ok": true
+ },
+ {
+  "id": "d10",
+  "text": "Because where do seniors come from? They were juniors. Five years ago.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "because where do seniors come from they were juniors five years ago",
+   "medium.en": "because where do seniors come from they were juniors five years ago"
+  },
+  "ok": true
+ },
+ {
+  "id": "d11",
+  "text": "Cut the bottom of the ladder, and in five years, there's no middle.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.68,
+  "heard": {
+   "large-v3": "cut the bottom of the ladder and in five years there's no middle",
+   "medium.en": "cut the bottom of the ladder and in five years there's no middle"
+  },
+  "ok": true
+ },
+ {
+  "id": "d12",
+  "text": "So how is Gen Zee reacting? This is the number that answers the title.",
+  "dur": 4.4,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "so how is gen z reacting this is the number that answers the title",
+   "medium.en": "so how is gen z reacting this is the number that answers the title"
+  },
+  "ok": false
+ },
+ {
+  "id": "d2",
+  "text": "Leo opens a job called junior developer. It asks for three to five years of experience.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "leo opens a job called junior developer it asks for three to five years of experience",
+   "medium.en": "leo opens a job called junior developer it asks for three to five years of experience"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "Entry level. Five years. That's not a typo. That's the market now.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "entry level five years that's not a typo that's the market now",
+   "medium.en": "entry level five years that's not a typo that's the market now"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "A venture firm called SignalFire tracks hiring at the twelve biggest tech companies.",
+  "dur": 4.73,
+  "both_missed": [
+   "signalfire"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "a venture firm called signal fire tracks hiring at the twelve biggest tech companies",
+   "medium.en": "a venture firm called signalfiretracks hiring at the twelve biggest tech companies"
+  },
+  "ok": false
+ },
+ {
+  "id": "d5",
+  "text": "Compared with twenty nineteen, their hiring of new graduates is down about sixty-five percent.",
+  "dur": 5.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.53,
+  "heard": {
+   "large-v3": "compared with twenty nineteen their hiring of new graduates is down about sixty five percent",
+   "medium.en": "compared with twenty nineteen their hiring of new graduates is down about sixty five percent"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "At young startups, it's down about seventy-six percent.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "at young startups it's down about seventy six percent",
+   "medium.en": "at young startups it's down about seventy six percent"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "But those same companies kept hiring people with a few years behind them.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "but those same companies kept hiring people with a few years behind them",
+   "medium.en": "but those same companies kept hiring people with a few years behind them"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "Their logic is simple. Why train a junior when a senior with AI does the junior's work?",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.54,
+  "heard": {
+   "large-v3": "their logic is simple why train a junior when a senior with ai does the junior's work",
+   "medium.en": "their logic is simple why train a junior when a senior with ai does the junior's work"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8b",
+  "text": "Leo finally gets an interview. The manager is kind, and honest.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.7,
+  "heard": {
+   "large-v3": "leo finally gets an interview the manager is kind and honest",
+   "medium.en": "leo finally gets an interview the manager is kind and honest"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8c",
+  "text": "We loved you, she says. But we went with someone who already knew the job.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.69,
+  "heard": {
+   "large-v3": "we loved you she says but we went with someone who already knew the job",
+   "medium.en": "we loved you she says but we went with someone who already knew the job"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8d",
+  "text": "Leo asks the obvious question. How do I get experience, if nobody gives me the first job?",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "leo asks the obvious question how do i get experience if nobody gives me the first job",
+   "medium.en": "leo asks the obvious question how do i get experience if nobody gives me the first job"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8e",
+  "text": "She doesn't have an answer. Nobody does.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 2.62,
+  "heard": {
+   "large-v3": "she doesn't have an answer nobody does",
+   "medium.en": "she doesn't have an answer nobody does"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9",
+  "text": "It makes sense for one company. Now imagine every company thinks it at once.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.14,
+  "tail_cut": false,
+  "wps": 2.66,
+  "heard": {
+   "large-v3": "it makes sense for one company now imagine every company thinks it at once",
+   "medium.en": "it makes sense for one company now imagine every company thinks it at once"
+  },
+  "ok": false
+ },
+ {
+  "id": "e1",
+  "text": "They do exactly what everyone tells them. They try harder.",
+  "dur": 3.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "they do exactly what everyone tells them they try harder",
+   "medium.en": "they do exactly what everyone tells them they try harder"
+  },
+  "ok": true
+ },
+ {
+  "id": "e10",
+  "text": "Working jobs that don't require a degree at all. The barista with a diploma.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.13,
+  "heard": {
+   "large-v3": "working jobs that don't require a degree at all the barista with a diploma",
+   "medium.en": "working jobs that don't require a degree at all the barista with a diploma"
+  },
+  "ok": true
+ },
+ {
+  "id": "e11",
+  "text": "Zoe knows that barista. It's her. Mornings at the caf\u00e9, applications at night.",
+  "dur": 5.47,
+  "both_missed": [
+   "caf"
+  ],
+  "extra_both": [
+   "cafe"
+  ],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.38,
+  "heard": {
+   "large-v3": "zoe knows that barista it's her mornings at the cafe applications at night",
+   "medium.en": "zoe knows that barista it's her mornings at the cafe applications at night"
+  },
+  "ok": false
+ },
+ {
+  "id": "e12",
+  "text": "Her parents found their first jobs with one letter and a handshake.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "her parents found their first jobs with one letter and a handshake",
+   "medium.en": "her parents found their first jobs with one letter and a handshake"
+  },
+  "ok": true
+ },
+ {
+  "id": "e13",
+  "text": "She's sent a hundred and twelve, and she's still being told to try harder.",
+  "dur": 3.87,
+  "both_missed": [
+   "a"
+  ],
+  "extra_both": [
+   "one"
+  ],
+  "closed": true,
+  "pause_max": 0.98,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "she's sent one hundred and twelve and she's still being told to try harder",
+   "medium.en": "she's sent one hundred and twelve and she's still being told to try harder"
+  },
+  "ok": false
+ },
+ {
+  "id": "e2",
+  "text": "Handshake, the biggest job site for American students, counts every application.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "handshake the biggest job site for american students counts every application",
+   "medium.en": "handshake the biggest job site for american students counts every application"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "The class of twenty twenty-four sent about sixty-four percent more applications per job.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "the class of twenty twenty four sent about sixty four percent more applications per job",
+   "medium.en": "the class of twenty twenty four sent about sixty four percent more applications per job"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "The class after them, another twenty-four percent on top.",
+  "dur": 3.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.24,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "the class after them another twenty four percent on top",
+   "medium.en": "the class after them another twenty four percent on top"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "In two years, almost double. Lazy people don't do that.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.63,
+  "heard": {
+   "large-v3": "in two years almost double lazy people don't do that",
+   "medium.en": "in two years almost double lazy people don't do that"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "Meanwhile, the job posts on that site shrank. In one year, one in six disappeared.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.85,
+  "heard": {
+   "large-v3": "meanwhile the job posts on that site shrank in one year one in six disappeared",
+   "medium.en": "meanwhile the job posts on that site shrank in one year one in six disappeared"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "More hands, fewer doors. No wonder most of this class say they feel pessimistic.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "more hands fewer doors no wonder most of this class say they feel pessimistic",
+   "medium.en": "more hands fewer doors no wonder most of this class say they feel pessimistic"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "And the ones who do get hired? Many end up somewhere their degree wasn't needed.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "and the ones who do get hired many end up somewhere their degree wasn't needed",
+   "medium.en": "and the ones who do get hired many end up somewhere their degree wasn't needed"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "The New York Fed counts them. More than four in ten recent graduates.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.08,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "the new york fed counts them more than four in ten recent graduates",
+   "medium.en": "the new york fed counts them more than four in ten recent graduates"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "Now, the other half I promised. AI isn't the only thing that did this.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "now the other half i promised ai isn't the only thing that did this",
+   "medium.en": "now the other half i promised ai isn't the only thing that did this"
+  },
+  "ok": true
+ },
+ {
+  "id": "f10",
+  "text": "That's after two weak years. And unemployment for new graduates has dipped to five point two percent.",
+  "dur": 5.47,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "that's after two weak years and unemployment for new graduates has dipped to five two percent",
+   "medium.en": "that's after two week years and unemployment for new graduates has dipped to five two percent"
+  },
+  "ok": false
+ },
+ {
+  "id": "f11",
+  "text": "Most employers even say they aren't replacing beginners with AI. Yet.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.08,
+  "tail_cut": false,
+  "wps": 2.39,
+  "heard": {
+   "large-v3": "most employers even say they aren't replacing beginners with ai yet",
+   "medium.en": "most employers even say they aren't replacing beginners with ai yet"
+  },
+  "ok": false
+ },
+ {
+  "id": "f12",
+  "text": "So the ladder isn't gone. It's narrower and steeper, and the first rung is very high.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "so the ladder isn't gone it's narrower and steeper and the first rung is very high",
+   "medium.en": "so the ladder isn't gone it's narrower and steeper and the first rung is very high"
+  },
+  "ok": true
+ },
+ {
+  "id": "f13",
+  "text": "Which raises the real question. If the first rung moved, where did it go?",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "which raises the real question if the first rung moved where did it go",
+   "medium.en": "which raises the real question if the first rung moved where did it go"
+  },
+  "ok": false
+ },
+ {
+  "id": "f2",
+  "text": "Even the Stanford team says their numbers show a pattern, not proof of cause.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "even the stanford team says their numbers show a pattern not proof of cause",
+   "medium.en": "even the stanford team says their numbers show a pattern not proof of cause"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "The whole job market has been frozen. Economists call it low hire, low fire.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "the whole job market has been frozen economists call it low hire low fire",
+   "medium.en": "the whole job market has been frozen economists call it low hire low fire"
+  },
+  "ok": true
+ },
+ {
+  "id": "f4",
+  "text": "Companies stopped hiring almost everyone, and stopped firing almost everyone.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.22,
+  "tail_cut": false,
+  "wps": 2.27,
+  "heard": {
+   "large-v3": "companies stopped hiring almost everyone and stopped firing almost everyone",
+   "medium.en": "companies stopped hiring almost everyone and stopped firing almost everyone"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "If you already have a seat, you keep it. If you don't, you wait outside.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 3.57,
+  "heard": {
+   "large-v3": "if you already have a seat you keep it if you don't you wait outside",
+   "medium.en": "if you already have a seat you keep it if you don't you wait outside"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "Remote work shut another door. It's hard to learn by watching someone through a screen.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "remote work shut another door it's hard to learn by watching someone through a screen",
+   "medium.en": "remote work shut another door it's hard to learn by watching someone through a screen"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "So junior jobs were already harder to give. Then AI arrived and made them easier to skip.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "so junior jobs were already harder to give then ai arrived and made them easier to skip",
+   "medium.en": "so junior jobs were already harder to give then ai arrived and made them easier to skip"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7b",
+  "text": "It's like musical chairs. The music stopped years ago. AI just took away a few more chairs.",
+  "dur": 5.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "it's like musical chairs the music stopped years ago ai just took away a few more chairs",
+   "medium.en": "it's like musical chairs the music stopped years ago ai just took away a few more chairs"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "And to be fair, there's some good news, as of the date this video was made.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 4.13,
+  "heard": {
+   "large-v3": "and to be fair there's some good news as of the date this video was made",
+   "medium.en": "and to be fair there's some good news as of the date this video was made"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9",
+  "text": "Employers told a national survey they plan to hire five point six percent more graduates.",
+  "dur": 5.13,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.92,
+  "heard": {
+   "large-v3": "employers told a national survey they plan to hire five six percent more graduates",
+   "medium.en": "employers told a national survey they plan to hire five six percent more graduates"
+  },
+  "ok": false
+ },
+ {
+  "id": "g1",
+  "text": "The data gives some hints. Not a recipe. Hints.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.59,
+  "heard": {
+   "large-v3": "the data gives some hints not a recipe hints",
+   "medium.en": "the data gives some hints not a recipe hints"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "Employers now ask for AI skills in about a third of entry-level jobs.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "employers now ask for ai skills in about a third of entry level jobs",
+   "medium.en": "employers now ask for ai skills in about a third of entry level jobs"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "Not as a replacement for you. As a tool they expect you to already hold.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "not as a replacement for you as a tool they expect you to already hold",
+   "medium.en": "not as a replacement for you as a tool they expect you to already hold"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "The skills humans keep are the ones AI is worst at. Judgment. Trust. Showing up.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "the skills humans keep are the ones ai is worst at judgment trust showing up",
+   "medium.en": "the skills humans keep are the ones ai is worst at judgement trust showing up"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4b",
+  "text": "A machine can write a perfect email. It can't sit with an angry customer and calm them down.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.42,
+  "heard": {
+   "large-v3": "a machine can write a perfect email it can't sit with an angry customer and calm them down",
+   "medium.en": "a machine can write a perfect email it can't sit with an angry customer and calm them down"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4c",
+  "text": "It can't be trusted with a decision when something goes wrong. People still can.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "it can't be trusted with a decision when something goes wrong people still can",
+   "medium.en": "it can't be trusted with a decision when something goes wrong people still can"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "And some graduates stopped waiting for the door at all.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.06,
+  "heard": {
+   "large-v3": "and some graduates stopped waiting for the door at all",
+   "medium.en": "and some graduates stop waiting for the door at all"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "Students from top engineering schools are now twice as likely to start a company.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "students from top engineering schools are now twice as likely to start a company",
+   "medium.en": "students from top engineering schools are now twice as likely to start a company"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "Not because it's easy. Because it's the only door that's always open.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "not because it's easy because it's the only door that's always open",
+   "medium.en": "not because it's easy because it's the only door that's always open"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "Eleven forty-two at night, a few weeks later. Zoe is about to send application number one hundred and thirty.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "eleven forty two at night a few weeks later zoe is about to send application number one hundred and thirty",
+   "medium.en": "eleven forty two at night a few weeks later zoe is about to send application number one hundred and thirty"
+  },
+  "ok": true
+ },
+ {
+  "id": "h2",
+  "text": "This time she stops. She looks up the name of the person who'd actually be her boss.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.86,
+  "heard": {
+   "large-v3": "this time she stops she looks up the name of the person who'd actually be her boss",
+   "medium.en": "this time she stops she looks up the name of the person who'd actually be her boss"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "She writes him two lines. Not to the filter. To a person.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "she writes him two lines not to the filter to a person",
+   "medium.en": "she writes in two lines not to the filter to a person"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "He writes back the next morning. Not a job. Just a coffee.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "he writes back the next morning not a job just a coffee",
+   "medium.en": "he writes back the next morning not a job just a coffee"
+  },
+  "ok": true
+ },
+ {
+  "id": "h5",
+  "text": "That's the first rung now. Not a door. A person.",
+  "dur": 3.53,
+  "both_missed": [
+   "rung"
+  ],
+  "extra_both": [
+   "wrong"
+  ],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "that's the first wrong now not a door a person",
+   "medium.en": "that's the first wrong now not a door a person"
+  },
+  "ok": false
+ },
+ {
+  "id": "h6",
+  "text": "So the next time someone tells you Gen Zee is lazy, show them the numbers.",
+  "dur": 3.87,
+  "both_missed": [
+   "zee"
+  ],
+  "extra_both": [
+   "z"
+  ],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.88,
+  "heard": {
+   "large-v3": "so the next time someone tells you gen z is lazy show them the numbers",
+   "medium.en": "so the next time someone tells you gen z is lazy show them the numbers"
+  },
+  "ok": false
+ },
+ {
+  "id": "h7",
+  "text": "They're not refusing to climb. Someone sawed off the bottom of the ladder.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.92,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "they're not refusing to climb someone sawed off the bottom of the ladder",
+   "medium.en": "they're not refusing to climb someone soared off the bottom of the ladder"
+  },
+  "ok": true
+ },
+ {
+  "id": "h8",
+  "text": "And everyone is still climbing anyway.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "and everyone is still climbing anyway",
+   "medium.en": "and everyone is still climbing anyway"
+  },
+  "ok": true
+ }
+]
