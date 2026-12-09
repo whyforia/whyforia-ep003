@@ -2094,3 +2094,95 @@ def end(ctx, t, d):
     g = k_(t, 0.3, 0.8)
     label(ctx, "WHYFORIA", 960, 480, 220, WHITE, face="Bebas Neue", bold=False, a=g)
     label(ctx, "why the world works the way it does", 960, 570, 54, AMBER, a=k_(t, 0.9))
+
+
+@shot("a10b")
+def a10b(ctx, t, d):
+    # the camera tilts down the ladder to the ground
+    with cam(ctx, t, d, 1.0, 1.25, (960, 300), (960, 820)):
+        day_sky(ctx, t, top=hexc("FFD9A8"), bot=hexc("FFF0D6"))
+        ctx.rectangle(-200, 960, W + 400, 300)
+        rgba(ctx, hexc("C9A77F"))
+        ctx.fill()
+        ladder(ctx, 760, -300, 960, 240, 14, 0, col=hexc("9A6A3A"))
+        ZOE_S.draw(ctx, t, 1200, 970, -1, "point", look=(-1, 0.4), mouth="smile")
+    label(ctx, "THE BOTTOM", 1500, 180, 100, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, d * 0.5))
+
+
+@shot("c4b")
+def c4b(ctx, t, d):
+    # a browser tab closes with a little x; NO REASON GIVEN
+    grad(ctx, hexc("2B2F45"), hexc("1E2247"))
+    k = k_(t, d * 0.35, 0.4)
+    for j in range(3):
+        x = 520 + j * 440
+        closing = j == 1
+        sx = 1 - (k if closing else 0)
+        if sx <= 0.02:
+            continue
+        ctx.save()
+        ctx.translate(x, 360)
+        ctx.scale(sx, 1)
+        rrect(ctx, -200, -50, 400, 100, 20)
+        fillstroke(ctx, WHITE if closing else hexc("C8D2E4"), 7)
+        text(ctx, "Application" if closing else "Job board", -160, 14, INK, face="Fredoka", size=38)
+        circle(ctx, 160, 0, 22)
+        fillstroke(ctx, CORAL if closing else GREY, 4)
+        ctx.restore()
+    label(ctx, "NO EXPLANATION", 960, 620, 90, WHITE, face="Bebas Neue", bold=False, a=k_(t, d * 0.45))
+    label(ctx, "NO APPEAL", 960, 740, 90, CORAL, face="Bebas Neue", bold=False, a=k_(t, d * 0.65))
+
+
+@shot("e5b")
+def e5b(ctx, t, d):
+    # letters flying into a dark well, no echo back
+    grad(ctx, hexc("141734"), hexc("0B0D22"))
+    ellipse(ctx, 960, 820, 360, 90)
+    rgba(ctx, hexc("000000"))
+    ctx.fill()
+    ellipse(ctx, 960, 820, 360, 90)
+    outline(ctx, 10)
+    ctx.stroke()
+    for k in range(6):
+        u = (t * 0.5 + k / 6) % 1
+        x = 300 + 660 * u
+        y = 300 + 500 * u * u
+        envelope(ctx, x, y, 0.8 * (1 - 0.6 * u), 0.5 * u, WHITE, a=1 - u * 0.7)
+    label(ctx, "SILENCE", 1480, 420, 110, GREY, face="Bebas Neue", bold=False, a=k_(t, d * 0.4))
+
+
+@shot("f5b")
+def f5b(ctx, t, d):
+    # a queue outside in the snow: all young faces
+    grad(ctx, hexc("3A4A6A"), hexc("1E2247"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("E8F0FA"))
+    ctx.fill()
+    door(ctx, 1640, 900, 220, 420, 0.0)
+    for j in range(5):
+        ch = (ZOE_S, LEO_S)[j % 2]
+        ch.draw(ctx, t + j * 0.8, 1380 - j * 230, 960, 1, "cower" if j % 2 else "idle", look=(1, -0.1),
+                mouth="grit" if j % 2 else "flat", fear=0.4)
+    for k in range(28):
+        x = (k * 71 + t * 20) % W
+        y = (k * 37 + t * 80) % 900
+        circle(ctx, x, y, 5)
+        rgba(ctx, WHITE, 0.8)
+        ctx.fill()
+    label(ctx, "FIRST TIME IN", 560, 240, 90, WHITE, face="Bebas Neue", bold=False, a=k_(t, d * 0.45))
+
+
+@shot("g7b")
+def g7b(ctx, t, d):
+    # NO PERMISSION NEEDED: a sign on the homemade door, Leo walks through it
+    day_sky(ctx, t, top=hexc("FFC98A"), bot=hexc("FFF0D6"))
+    ctx.rectangle(0, 900, W, 180)
+    rgba(ctx, hexc("C9A77F"))
+    ctx.fill()
+    for k in range(6):
+        rrect(ctx, 1180 + k * 46, 470, 40, 430, 6)
+        fillstroke(ctx, hexc("B98F64"), 5)
+    glowc(ctx, 1320, 680, 300, GOLD, 0.4)
+    card(ctx, 1320, 400, 440, 90, INK, 18)
+    label(ctx, "NO PERMISSION NEEDED", 1320, 418, 48, GOLD, face="Bebas Neue", bold=False, shadow=False)
+    walk(LEO, ctx, t, d, 420, 960, 905, mouth="grin")
