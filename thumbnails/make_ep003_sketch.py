@@ -18,6 +18,7 @@ T = 1.7
 
 GRAD = Char("dan", seed=1, skin=hexc("D9A77F"), body=hexc("4D7CFE"), hair=hexc("2B1D2E"))
 ZOE = Char("maya", seed=2, skin=hexc("F1C9A5"), body=hexc("2A9D8F"), hair=hexc("7A4528"), hair_style="pony")
+LEO = Char("man", seed=3, skin=hexc("D9A77F"), body=hexc("E76F51"), hair=hexc("3B2416"), hair_style="side")
 BOSS = Char("banker", seed=7, skin=hexc("EAC6A0"))
 
 
@@ -102,6 +103,27 @@ big_char(c, ZOE, 470, 1900, 2.6, facing=1, action="idle", look=(1, -0.1), mouth=
 stroke_text(c, "REJECTED BY AI", 960, 190, 200, WHITE, ink=16)
 paths.append(save(s, "ep003_sketch_B_rejected_by_ai.png"))
 
+# B2: same composition, a young man
+def rejected(ch, name):
+    s, c = canvas()
+    grad(c, hexc("2E2A5C"), hexc("14122A"))
+    glowc(c, 1450, 420, 600, MINT, 0.25)
+    ai_bot(c, 1460, 620, 1.35, look=(-1, 0.4), angry=True)
+    c.save(); c.translate(1050, 640); c.rotate(-0.08)
+    rrect(c, -150, -200, 300, 400, 14); fillstroke(c, WHITE, 8)
+    for k in range(7):
+        line(c, [(-110, -140 + k * 42), (90 - (k % 3) * 40, -140 + k * 42)], 9, hexc("B9B4C8"))
+    c.save(); c.rotate(-0.25)
+    rrect(c, -170, -50, 340, 110, 16); c.set_line_width(12); rgba(c, CORAL); c.stroke()
+    text(c, "REJECTED", 0, 40, CORAL, align="center", face="Bebas Neue", size=110, bold=False)
+    c.restore(); c.restore()
+    big_char(c, ch, 470, 1900, 2.6, facing=1, action="idle", look=(1, -0.1), mouth="open", brow="sad", fear=1.0)
+    stroke_text(c, "REJECTED BY AI", 960, 190, 200, WHITE, ink=16)
+    return save(s, name)
+
+
+paths.append(rejected(LEO, "ep003_sketch_B2_rejected_by_ai_boy.png"))
+
 # C: the career ladder with the bottom rungs gone
 s, c = canvas()
 grad(c, hexc("8FD3FF"), hexc("FFE9C7"))
@@ -120,11 +142,11 @@ big_char(c, GRAD, 980, 1050, 1.15, facing=1, action="arms_up", look=(1, -1), mou
 stroke_text(c, "NO FIRST RUNG", 520, 300, 210, CORAL, ink=16)
 paths.append(save(s, "ep003_sketch_C_ladder.png"))
 
-prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 3 * 640 + 40, 360 + 20 + 161)
+prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 4 * 640 + 50, 360 + 20 + 161)
 q = cairo.Context(prev); q.set_source_rgb(0.95, 0.95, 0.95); q.paint()
 for i, pth in enumerate(paths):
     im = cairo.ImageSurface.create_from_png(pth)
     q.save(); q.translate(10 + i * 650, 10); q.scale(0.5, 0.5); q.set_source_surface(im, 0, 0); q.paint(); q.restore()
     q.save(); q.translate(10 + i * 650, 380); q.scale(250 / 1280, 250 / 1280); q.set_source_surface(im, 0, 0); q.paint(); q.restore()
-    q.set_source_rgb(0.9, 0.2, 0.3); q.select_font_face("Sans", 0, 1); q.set_font_size(30); q.move_to(290 + i * 650, 440); q.show_text("ABC"[i])
+    q.set_source_rgb(0.9, 0.2, 0.3); q.select_font_face("Sans", 0, 1); q.set_font_size(30); q.move_to(290 + i * 650, 440); q.show_text(["A","B","B2","C"][i] if len(paths)==4 else "ABC"[i])
 prev.write_to_png(os.path.join(OUT, "ep003_sketches_preview.png"))
