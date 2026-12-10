@@ -1,0 +1,799 @@
+1
+00:00:01,600 --> 00:00:02,840
+23:42, noaptea.
+
+2
+00:00:03,560 --> 00:00:05,913
+Zoe trimite aplicația cu numărul 112.
+
+3
+00:00:06,479 --> 00:00:09,419
+La 23:43, răspunsul e deja în inboxul ei.
+
+4
+00:00:10,405 --> 00:00:11,817
+Regretăm să vă informăm.
+
+5
+00:00:12,065 --> 00:00:14,359
+Niciun om nu i-a citit numele.
+
+6
+00:00:14,874 --> 00:00:17,434
+Lucrase patruzeci de minute la scrisoarea de intenție.
+
+7
+00:00:17,474 --> 00:00:19,239
+Robotul a stat pe ea mai puțin de unul.
+
+8
+00:00:19,679 --> 00:00:21,385
+Ai auzit explicația.
+
+9
+00:00:21,439 --> 00:00:22,439
+Generația Z e leneșă.
+
+10
+00:00:22,639 --> 00:00:24,227
+Generația Z nu vrea să muncească.
+
+11
+00:00:24,271 --> 00:00:25,859
+Datele spun contrariul.
+
+12
+00:00:25,971 --> 00:00:28,435
+Aplică mai mult decât orice generație dinaintea lor.
+
+13
+00:00:28,475 --> 00:00:32,570
+Cam de două ori mai multe aplicări pe job decât studenții de acum doar trei ani.
+
+14
+00:00:32,610 --> 00:00:34,375
+Deci se întâmplă altceva.
+
+15
+00:00:34,870 --> 00:00:37,374
+Ceva s-a schimbat chiar la baza scării.
+
+16
+00:00:37,414 --> 00:00:41,708
+Prima treaptă, jobul în care înveți meseria, dispare pe tăcute.
+
+17
+00:00:41,794 --> 00:00:47,618
+În următoarele 10 minute: cine a luat-o, cine îți citește acum aplicația și partea pe care nu ți-o spune nimeni.
+
+18
+00:00:48,013 --> 00:00:50,013
+Pentru că AI-ul e doar jumătate din poveste.
+
+19
+00:00:50,433 --> 00:00:53,021
+Iar cealaltă jumătate e cea pe care n-o vezi.
+
+20
+00:00:53,184 --> 00:00:56,008
+Așa că hai să începem de la baza scării.
+
+21
+00:00:56,463 --> 00:00:58,816
+Orice carieră începea la fel.
+
+22
+00:00:58,963 --> 00:01:01,165
+Cineva te angaja să faci partea plictisitoare.
+
+23
+00:01:01,205 --> 00:01:02,205
+Copiezi datele.
+
+24
+00:01:02,265 --> 00:01:03,559
+Scrii prima ciornă.
+
+25
+00:01:03,705 --> 00:01:04,764
+Repari bugul mic.
+
+26
+00:01:04,985 --> 00:01:06,338
+Răspunzi la tichetul ușor.
+
+27
+00:01:06,743 --> 00:01:09,903
+Erai lent și erai ieftin, asta era înțelegerea.
+
+28
+00:01:09,943 --> 00:01:11,355
+Învățai făcând.
+
+29
+00:01:11,732 --> 00:01:13,379
+Acum uită-te din nou la listă.
+
+30
+00:01:13,672 --> 00:01:16,613
+Fiecare punct e ceva ce AI-ul face în câteva secunde.
+
+31
+00:01:16,711 --> 00:01:17,711
+Nu perfect.
+
+32
+00:01:18,251 --> 00:01:22,030
+Dar destul de ieftin încât nimeni nu mai are nevoie de un începător care să-l facă prost întâi.
+
+33
+00:01:22,070 --> 00:01:25,835
+Economiști de la Stanford au căutat asta în date reale de salarizare.
+
+34
+00:01:25,910 --> 00:01:27,204
+Milioane de fluturași de salariu.
+
+35
+00:01:27,599 --> 00:01:30,187
+Au ordonat joburile după cât de mult din ele poate face AI-ul.
+
+36
+00:01:30,719 --> 00:01:33,041
+Programatori și relații cu clienții într-o parte.
+
+37
+00:01:33,081 --> 00:01:35,669
+Asistente medicale, electricieni și bucătari în cealaltă.
+
+38
+00:01:36,077 --> 00:01:40,606
+De la apariția ChatGPT, tinerii din joburile expuse la AI au scăzut cu circa 11%.
+
+39
+00:01:41,744 --> 00:01:45,444
+În joburile pe care AI-ul nu le poate atinge, tinerii au crescut cu circa 10%.
+
+40
+00:01:46,138 --> 00:01:50,609
+Pe total, cei de 22–25 de ani din joburile expuse la AI au rămas în urmă cu circa 19%.
+
+41
+00:01:52,245 --> 00:01:55,065
+Și lucrătorii mai în vârstă din aceleași joburi expuse?
+
+42
+00:01:55,105 --> 00:01:56,281
+Le merge în mare parte bine.
+
+43
+00:01:56,746 --> 00:01:58,446
+Iată detaliul care contează.
+
+44
+00:01:58,486 --> 00:02:00,909
+Scăderea n-a venit din concedieri.
+
+45
+00:02:00,949 --> 00:02:03,369
+Angajatorii pur și simplu n-au mai deschis ușa.
+
+46
+00:02:03,409 --> 00:02:04,880
+Mai puțini tineri angajați.
+
+47
+00:02:05,069 --> 00:02:06,069
+Atât.
+
+48
+00:02:06,429 --> 00:02:07,547
+Niciun titlu despre concedieri.
+
+49
+00:02:08,089 --> 00:02:09,089
+Niciun protest.
+
+50
+00:02:09,449 --> 00:02:11,649
+Doar o ușă care nu se mai deschide.
+
+51
+00:02:11,689 --> 00:02:13,513
+Și o păzește cineva nou.
+
+52
+00:02:14,081 --> 00:02:15,434
+Și nu e doar în tehnologie.
+
+53
+00:02:15,821 --> 00:02:19,586
+MIT a făcut o hartă a tuturor joburilor din America și a sarcinilor din ele.
+
+54
+00:02:19,801 --> 00:02:24,036
+Au găsit că AI-ul poate face deja muncă în valoare de circa 12% din toate salariile americane.
+
+55
+00:02:24,486 --> 00:02:26,506
+Nu e o prognoză de joburi pierdute.
+
+56
+00:02:26,546 --> 00:02:28,840
+E ce e posibil tehnic azi.
+
+57
+00:02:29,196 --> 00:02:34,361
+Iar sarcinile din vârful listei sunt exact cele pe care le dădeam începătorilor.
+
+58
+00:02:34,401 --> 00:02:35,401
+Înapoi la Zoe.
+
+59
+00:02:35,441 --> 00:02:38,484
+Cine i-a trimis respingerea la un minut după ce a aplicat?
+
+60
+00:02:38,524 --> 00:02:40,044
+Cel mai probabil, un program.
+
+61
+00:02:41,124 --> 00:02:45,359
+Într-un sondaj mare, peste jumătate dintre companii au spus că folosesc AI la angajare.
+
+62
+00:02:45,457 --> 00:02:49,017
+Și cele mai multe îi dau prima sarcină: citirea aplicațiilor.
+
+63
+00:02:49,057 --> 00:02:53,410
+Iar trei din patru lasă AI-ul să respingă oameni fără ca vreun om să verifice.
+
+64
+00:02:53,558 --> 00:02:54,558
+Nicio explicație.
+
+65
+00:02:54,818 --> 00:02:55,698
+Nicio contestație.
+
+66
+00:02:55,718 --> 00:02:56,777
+Doar un tab închis.
+
+67
+00:02:57,313 --> 00:02:59,725
+Acum imaginează-ți cealaltă parte a inboxului.
+
+68
+00:03:00,033 --> 00:03:02,339
+Mii de aplicații pentru un singur post.
+
+69
+00:03:02,379 --> 00:03:04,719
+Multe scrise tot de AI.
+
+70
+00:03:04,739 --> 00:03:06,915
+Deci acum roboții scriu roboților.
+
+71
+00:03:07,238 --> 00:03:09,179
+Zoe adaptează fiecare scrisoare de mână.
+
+72
+00:03:09,818 --> 00:03:11,053
+Îi ia o oră.
+
+73
+00:03:11,309 --> 00:03:15,273
+Filtrul o citește în sub o secundă, căutând cele 12 cuvinte potrivite.
+
+74
+00:03:15,313 --> 00:03:18,073
+Un cuvânt greșit, un format greșit, o pauză de patru luni în istoric.
+
+75
+00:03:18,093 --> 00:03:19,093
+Gata.
+
+76
+00:03:20,111 --> 00:03:22,151
+Nu întreabă niciodată de ce e pauza acolo.
+
+77
+00:03:22,191 --> 00:03:23,603
+Nu întreabă nimic.
+
+78
+00:03:24,299 --> 00:03:26,439
+Nici recrutorii nu sunt siguri că funcționează.
+
+79
+00:03:26,479 --> 00:03:30,019
+Doar unul din cinci e foarte sigur că păstrează candidații buni.
+
+80
+00:03:30,059 --> 00:03:31,530
+Ceilalți patru doar speră.
+
+81
+00:03:32,125 --> 00:03:34,865
+Deci cu cât aplică toți mai mult, cu atât filtrele devin mai stricte.
+
+82
+00:03:34,905 --> 00:03:36,685
+Și tot așa, în cerc.
+
+83
+00:03:38,337 --> 00:03:39,337
+Faceți cunoștință cu Leo.
+
+84
+00:03:39,377 --> 00:03:40,377
+23 de ani.
+
+85
+00:03:40,497 --> 00:03:41,857
+Diplomă în informatică.
+
+86
+00:03:41,897 --> 00:03:44,015
+Exact ce le spunea toată lumea să studieze.
+
+87
+00:03:44,064 --> 00:03:46,417
+Leo deschide un job numit dezvoltator junior.
+
+88
+00:03:46,724 --> 00:03:49,018
+Cere 3–5 ani de experiență.
+
+89
+00:03:49,592 --> 00:03:50,492
+Entry level.
+
+90
+00:03:50,512 --> 00:03:51,412
+Cinci ani.
+
+91
+00:03:51,452 --> 00:03:52,432
+Nu e o greșeală de tipar.
+
+92
+00:03:52,472 --> 00:03:53,766
+Așa e piața acum.
+
+93
+00:03:54,367 --> 00:03:58,725
+O firmă de investiții, SignalFire, urmărește angajările la cele mai mari 12 companii de tehnologie.
+
+94
+00:03:58,765 --> 00:04:03,705
+Față de 2019, angajarea de proaspeți absolvenți a scăzut cu circa 65%.
+
+95
+00:04:04,514 --> 00:04:06,974
+La startup-urile tinere, a scăzut cu circa 76%.
+
+96
+00:04:07,770 --> 00:04:11,500
+Dar aceleași companii au continuat să angajeze oameni cu câțiva ani de experiență.
+
+97
+00:04:11,540 --> 00:04:12,834
+Logica lor e simplă.
+
+98
+00:04:12,940 --> 00:04:16,409
+De ce să formezi un junior când un senior cu AI face munca juniorului?
+
+99
+00:04:16,449 --> 00:04:18,214
+Leo ajunge în sfârșit la un interviu.
+
+100
+00:04:18,549 --> 00:04:20,431
+Managera e amabilă și sinceră.
+
+101
+00:04:20,768 --> 00:04:22,121
+Ne-ai plăcut mult, spune ea.
+
+102
+00:04:22,368 --> 00:04:25,084
+Dar am ales pe cineva care știa deja meseria.
+
+103
+00:04:25,124 --> 00:04:26,889
+Leo pune întrebarea evidentă.
+
+104
+00:04:26,984 --> 00:04:30,396
+Cum capăt experiență, dacă nimeni nu-mi dă primul job?
+
+105
+00:04:30,631 --> 00:04:31,991
+Ea nu are un răspuns.
+
+106
+00:04:32,031 --> 00:04:33,031
+Nimeni nu are.
+
+107
+00:04:33,854 --> 00:04:35,678
+Pentru o singură companie are sens.
+
+108
+00:04:36,434 --> 00:04:38,993
+Acum imaginează-ți că toate companiile gândesc așa deodată.
+
+109
+00:04:39,033 --> 00:04:40,793
+Pentru că de unde vin seniorii?
+
+110
+00:04:40,833 --> 00:04:41,892
+Au fost juniori.
+
+111
+00:04:41,933 --> 00:04:42,933
+Acum cinci ani.
+
+112
+00:04:43,274 --> 00:04:47,101
+Tai baza scării, și peste cinci ani nu mai există mijloc.
+
+113
+00:04:47,141 --> 00:04:48,612
+Deci cum reacționează Generația Z?
+
+114
+00:04:49,461 --> 00:04:51,932
+Asta e cifra care răspunde la titlu.
+
+115
+00:04:52,540 --> 00:04:54,900
+Fac exact ce le spune toată lumea.
+
+116
+00:04:54,940 --> 00:04:55,940
+Se străduiesc mai mult.
+
+117
+00:04:56,439 --> 00:05:01,145
+Handshake, cel mai mare site de joburi pentru studenții americani, numără fiecare aplicare.
+
+118
+00:05:01,434 --> 00:05:05,414
+Promoția 2024 a trimis cu circa 64% mai multe aplicări pe job.
+
+119
+00:05:06,186 --> 00:05:08,766
+Promoția de după ei, încă 24% pe deasupra.
+
+120
+00:05:09,584 --> 00:05:11,231
+În doi ani, aproape dublu.
+
+121
+00:05:11,424 --> 00:05:12,953
+Leneșii nu fac asta.
+
+122
+00:05:13,756 --> 00:05:16,580
+Leneșii nu trimit 100 de scrisori în tăcere.
+
+123
+00:05:17,046 --> 00:05:19,693
+Între timp, anunțurile de pe acel site s-au împuținat.
+
+124
+00:05:20,046 --> 00:05:22,164
+Într-un an, unul din șase a dispărut.
+
+125
+00:05:22,629 --> 00:05:24,041
+Mai multe mâini, mai puține uși.
+
+126
+00:05:24,289 --> 00:05:27,371
+Nu e de mirare că majoritatea acestei promoții spun că sunt pesimiști.
+
+127
+00:05:27,411 --> 00:05:29,176
+Și cei care sunt angajați?
+
+128
+00:05:29,631 --> 00:05:32,228
+Mulți ajung undeva unde diploma nu le trebuia.
+
+129
+00:05:32,268 --> 00:05:33,974
+Fed-ul din New York îi numără.
+
+130
+00:05:34,148 --> 00:05:36,442
+Peste patru din zece absolvenți recenți.
+
+131
+00:05:36,698 --> 00:05:39,522
+Lucrează în joburi care nu cer deloc diplomă.
+
+132
+00:05:39,658 --> 00:05:41,246
+Barista cu diplomă.
+
+133
+00:05:41,637 --> 00:05:42,990
+Zoe o cunoaște pe barista asta.
+
+134
+00:05:43,437 --> 00:05:44,437
+E chiar ea.
+
+135
+00:05:44,537 --> 00:05:47,125
+Dimineața la cafenea, aplicații noaptea.
+
+136
+00:05:47,403 --> 00:05:51,082
+Părinții ei și-au găsit primul job cu o scrisoare și o strângere de mână.
+
+137
+00:05:51,122 --> 00:05:54,475
+Ea a trimis 112 și încă i se spune să se străduiască mai mult.
+
+138
+00:05:56,045 --> 00:05:57,785
+Acum, cealaltă jumătate pe care v-am promis-o.
+
+139
+00:05:57,825 --> 00:06:00,060
+AI-ul nu e singurul care a făcut asta.
+
+140
+00:06:00,140 --> 00:06:04,457
+Chiar și echipa de la Stanford spune că cifrele lor arată o tendință, nu o dovadă de cauză.
+
+141
+00:06:04,497 --> 00:06:06,673
+Toată piața muncii a înghețat.
+
+142
+00:06:06,917 --> 00:06:09,152
+Economiștii îi spun „angajări puține, concedieri puține”.
+
+143
+00:06:09,670 --> 00:06:14,199
+Companiile au încetat să angajeze aproape pe oricine și au încetat să concedieze aproape pe oricine.
+
+144
+00:06:14,403 --> 00:06:16,523
+Dacă ai deja un loc, îl păstrezi.
+
+145
+00:06:16,563 --> 00:06:18,387
+Dacă nu, aștepți afară.
+
+146
+00:06:18,557 --> 00:06:20,557
+Și cine așteaptă de obicei afară?
+
+147
+00:06:20,857 --> 00:06:23,622
+Tinerii, care încearcă să intre pentru prima dată.
+
+148
+00:06:23,755 --> 00:06:25,520
+Munca de acasă a mai închis o ușă.
+
+149
+00:06:26,055 --> 00:06:28,833
+E greu să înveți privind pe cineva printr-un ecran.
+
+150
+00:06:28,873 --> 00:06:31,402
+Așa că joburile de junior erau deja mai greu de dat.
+
+151
+00:06:31,533 --> 00:06:34,180
+Apoi a venit AI-ul și le-a făcut mai ușor de sărit.
+
+152
+00:06:34,411 --> 00:06:35,882
+E ca jocul cu scaunele muzicale.
+
+153
+00:06:36,031 --> 00:06:37,678
+Muzica s-a oprit acum câțiva ani.
+
+154
+00:06:37,851 --> 00:06:39,969
+AI-ul doar a mai luat câteva scaune.
+
+155
+00:06:40,561 --> 00:06:44,523
+Și, ca să fim corecți, există și vești bune, la data la care a fost făcut acest video.
+
+156
+00:06:44,563 --> 00:06:48,739
+Angajatorii au spus într-un sondaj național că plănuiesc să angajeze cu 5,6% mai mulți absolvenți.
+
+157
+00:06:49,313 --> 00:06:50,960
+Asta după doi ani slabi.
+
+158
+00:06:51,153 --> 00:06:54,329
+Iar șomajul la proaspeții absolvenți a coborât la 5,2%.
+
+159
+00:06:54,928 --> 00:06:58,693
+Majoritatea angajatorilor spun chiar că nu înlocuiesc începătorii cu AI.
+
+160
+00:06:58,788 --> 00:06:59,788
+Deocamdată.
+
+161
+00:07:00,133 --> 00:07:01,604
+Deci scara n-a dispărut.
+
+162
+00:07:01,653 --> 00:07:05,124
+E mai îngustă și mai abruptă, iar prima treaptă e foarte sus.
+
+163
+00:07:05,697 --> 00:07:07,521
+Ceea ce ridică adevărata întrebare.
+
+164
+00:07:08,057 --> 00:07:10,469
+Dacă prima treaptă s-a mutat, unde s-a dus?
+
+165
+00:07:11,574 --> 00:07:13,103
+Datele dau câteva indicii.
+
+166
+00:07:13,314 --> 00:07:14,294
+Nu o rețetă.
+
+167
+00:07:14,334 --> 00:07:15,293
+Indicii.
+
+168
+00:07:15,333 --> 00:07:19,392
+Angajatorii cer acum abilități de AI la circa o treime din joburile entry level.
+
+169
+00:07:19,441 --> 00:07:21,147
+Nu ca să te înlocuiască.
+
+170
+00:07:21,241 --> 00:07:23,712
+Ci ca unealtă pe care se așteaptă s-o știi deja.
+
+171
+00:07:23,963 --> 00:07:26,963
+Abilitățile pe care le păstrează oamenii sunt cele la care AI-ul e cel mai slab.
+
+172
+00:07:28,163 --> 00:07:28,903
+Judecata.
+
+173
+00:07:28,923 --> 00:07:29,103
+Încrederea.
+
+174
+00:07:29,123 --> 00:07:29,808
+Să fii acolo.
+
+175
+00:07:29,828 --> 00:07:31,946
+O mașină poate scrie un email perfect.
+
+176
+00:07:32,068 --> 00:07:35,303
+Nu poate sta cu un client furios și să-l calmeze.
+
+177
+00:07:35,477 --> 00:07:38,777
+Nu i se poate încredința o decizie când ceva merge prost.
+
+178
+00:07:38,817 --> 00:07:39,817
+Oamenilor încă da.
+
+179
+00:07:40,563 --> 00:07:43,482
+Iar unii absolvenți au încetat cu totul să mai aștepte la ușă.
+
+180
+00:07:43,522 --> 00:07:47,747
+Studenții de la marile școli de inginerie au acum de două ori mai multe șanse să-și facă o firmă.
+
+181
+00:07:47,787 --> 00:07:49,081
+Nu pentru că e ușor.
+
+182
+00:07:49,147 --> 00:07:51,810
+Ci pentru că e singura ușă mereu deschisă.
+
+183
+00:07:51,850 --> 00:07:54,556
+Grea, riscantă și fără să ceri voie cuiva.
+
+184
+00:07:55,679 --> 00:07:57,979
+23:42, noaptea, câteva săptămâni mai târziu.
+
+185
+00:07:58,739 --> 00:08:01,327
+Zoe e pe cale să trimită aplicația cu numărul 130.
+
+186
+00:08:01,998 --> 00:08:03,174
+De data asta se oprește.
+
+187
+00:08:03,538 --> 00:08:06,606
+Caută numele omului care i-ar fi de fapt șef.
+
+188
+00:08:06,646 --> 00:08:08,117
+Îi scrie două rânduri.
+
+189
+00:08:08,446 --> 00:08:09,505
+Nu filtrului.
+
+190
+00:08:09,726 --> 00:08:10,726
+Unui om.
+
+191
+00:08:11,291 --> 00:08:12,991
+El îi răspunde a doua zi dimineață.
+
+192
+00:08:13,031 --> 00:08:14,011
+Nu un job.
+
+193
+00:08:14,051 --> 00:08:15,051
+Doar o cafea.
+
+194
+00:08:15,602 --> 00:08:17,662
+Asta e acum prima treaptă a scării.
+
+195
+00:08:17,702 --> 00:08:18,702
+Nu o ușă.
+
+196
+00:08:18,782 --> 00:08:19,782
+Un om.
+
+197
+00:08:20,719 --> 00:08:24,760
+Așa că data viitoare când cineva îți spune că Generația Z e leneșă, arată-i cifrele.
+
+198
+00:08:24,800 --> 00:08:26,565
+Nu refuză să urce.
+
+199
+00:08:26,880 --> 00:08:29,409
+Cineva a tăiat baza scării.
+
+200
+00:08:29,536 --> 00:08:31,771
+Și toată lumea urcă oricum.
