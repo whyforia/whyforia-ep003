@@ -1,0 +1,799 @@
+1
+00:00:01,600 --> 00:00:02,840
+Pukul 23.42 malam.
+
+2
+00:00:03,560 --> 00:00:05,913
+Zoe mengirim lamaran nomor 112.
+
+3
+00:00:06,479 --> 00:00:09,419
+Pukul 23.43, jawabannya sudah ada di kotak masuknya.
+
+4
+00:00:10,405 --> 00:00:11,817
+Dengan menyesal kami beri tahukan…
+
+5
+00:00:12,065 --> 00:00:14,359
+Tak satu manusia pun membaca namanya.
+
+6
+00:00:14,874 --> 00:00:17,434
+Dia menghabiskan empat puluh menit untuk surat lamaran itu.
+
+7
+00:00:17,474 --> 00:00:19,239
+Robotnya menghabiskan kurang dari satu.
+
+8
+00:00:19,679 --> 00:00:21,385
+Kamu sudah dengar penjelasannya.
+
+9
+00:00:21,439 --> 00:00:22,439
+Gen Z itu malas.
+
+10
+00:00:22,639 --> 00:00:24,227
+Gen Z tidak mau kerja.
+
+11
+00:00:24,271 --> 00:00:25,859
+Datanya bilang sebaliknya.
+
+12
+00:00:25,971 --> 00:00:28,435
+Mereka melamar lebih banyak dari angkatan mana pun sebelumnya.
+
+13
+00:00:28,475 --> 00:00:32,570
+Kira-kira dua kali lipat lamaran per lowongan dibanding mahasiswa tiga tahun lalu.
+
+14
+00:00:32,610 --> 00:00:34,375
+Jadi ada hal lain yang terjadi.
+
+15
+00:00:34,870 --> 00:00:37,374
+Ada yang berubah di anak tangga paling bawah.
+
+16
+00:00:37,414 --> 00:00:41,708
+Anak tangga pertama, pekerjaan tempat kamu belajar bekerja, diam-diam menghilang.
+
+17
+00:00:41,794 --> 00:00:47,618
+Dalam 10 menit ke depan: siapa yang mengambilnya, siapa yang sekarang membaca lamaranmu, dan bagian yang tak pernah diceritakan.
+
+18
+00:00:48,013 --> 00:00:50,013
+Karena AI hanya separuh cerita.
+
+19
+00:00:50,433 --> 00:00:53,021
+Dan separuh lainnya adalah yang tidak kamu lihat.
+
+20
+00:00:53,184 --> 00:00:56,008
+Jadi mari mulai dari anak tangga paling bawah.
+
+21
+00:00:56,463 --> 00:00:58,816
+Dulu setiap karier dimulai dengan cara yang sama.
+
+22
+00:00:58,963 --> 00:01:01,165
+Seseorang merekrutmu untuk mengerjakan bagian yang membosankan.
+
+23
+00:01:01,205 --> 00:01:02,205
+Salin datanya.
+
+24
+00:01:02,265 --> 00:01:03,559
+Tulis draf pertama.
+
+25
+00:01:03,705 --> 00:01:04,764
+Perbaiki bug kecil.
+
+26
+00:01:04,985 --> 00:01:06,338
+Jawab tiket yang mudah.
+
+27
+00:01:06,743 --> 00:01:09,903
+Kamu lambat dan murah, itulah kesepakatannya.
+
+28
+00:01:09,943 --> 00:01:11,355
+Kamu belajar sambil mengerjakan.
+
+29
+00:01:11,732 --> 00:01:13,379
+Sekarang lihat lagi daftar itu.
+
+30
+00:01:13,672 --> 00:01:16,613
+Setiap butirnya bisa dikerjakan AI dalam hitungan detik.
+
+31
+00:01:16,711 --> 00:01:17,711
+Tidak sempurna.
+
+32
+00:01:18,251 --> 00:01:22,030
+Tapi cukup murah sehingga tak ada yang butuh pemula untuk mengerjakannya dengan buruk dulu.
+
+33
+00:01:22,070 --> 00:01:25,835
+Ekonom di Stanford mencarinya di data penggajian sungguhan.
+
+34
+00:01:25,910 --> 00:01:27,204
+Jutaan slip gaji.
+
+35
+00:01:27,599 --> 00:01:30,187
+Mereka mengurutkan pekerjaan menurut seberapa banyak yang bisa dikerjakan AI.
+
+36
+00:01:30,719 --> 00:01:33,041
+Pemrogram dan layanan pelanggan di satu sisi.
+
+37
+00:01:33,081 --> 00:01:35,669
+Perawat, tukang listrik, dan juru masak di sisi lain.
+
+38
+00:01:36,077 --> 00:01:40,606
+Sejak ChatGPT muncul, pekerja muda di pekerjaan yang paling terdampak AI turun sekitar 11%.
+
+39
+00:01:41,744 --> 00:01:45,444
+Di pekerjaan yang tak tersentuh AI, pekerja muda naik sekitar 10%.
+
+40
+00:01:46,138 --> 00:01:50,609
+Jika digabung, usia 22 sampai 25 tahun di pekerjaan terdampak AI tertinggal sekitar 19%.
+
+41
+00:01:52,245 --> 00:01:55,065
+Lalu pekerja yang lebih tua di pekerjaan yang sama?
+
+42
+00:01:55,105 --> 00:01:56,281
+Kebanyakan baik-baik saja.
+
+43
+00:01:56,746 --> 00:01:58,446
+Ini detail yang penting.
+
+44
+00:01:58,486 --> 00:02:00,909
+Penurunannya bukan karena PHK.
+
+45
+00:02:00,949 --> 00:02:03,369
+Perusahaan cuma berhenti membuka pintu.
+
+46
+00:02:03,409 --> 00:02:04,880
+Lebih sedikit anak muda yang direkrut.
+
+47
+00:02:05,069 --> 00:02:06,069
+Itu saja.
+
+48
+00:02:06,429 --> 00:02:07,547
+Tak ada berita PHK.
+
+49
+00:02:08,089 --> 00:02:09,089
+Tak ada protes.
+
+50
+00:02:09,449 --> 00:02:11,649
+Hanya pintu yang tak lagi terbuka.
+
+51
+00:02:11,689 --> 00:02:13,513
+Dan ada penjaga baru di sana.
+
+52
+00:02:14,081 --> 00:02:15,434
+Dan ini bukan cuma soal teknologi.
+
+53
+00:02:15,821 --> 00:02:19,586
+MIT membuat peta setiap pekerjaan di Amerika dan tugas-tugas di dalamnya.
+
+54
+00:02:19,801 --> 00:02:24,036
+Mereka menemukan AI sudah bisa mengerjakan pekerjaan senilai sekitar 12% dari seluruh upah di Amerika.
+
+55
+00:02:24,486 --> 00:02:26,506
+Itu bukan ramalan pekerjaan yang hilang.
+
+56
+00:02:26,546 --> 00:02:28,840
+Itu yang secara teknis mungkin hari ini.
+
+57
+00:02:29,196 --> 00:02:34,361
+Dan tugas-tugas di puncak daftar itu persis yang dulu kita berikan kepada pemula.
+
+58
+00:02:34,401 --> 00:02:35,401
+Kembali ke Zoe.
+
+59
+00:02:35,441 --> 00:02:38,484
+Siapa yang mengirim penolakan itu satu menit setelah dia melamar?
+
+60
+00:02:38,524 --> 00:02:40,044
+Kemungkinan besar, perangkat lunak.
+
+61
+00:02:41,124 --> 00:02:45,359
+Dalam satu survei besar, lebih dari separuh perusahaan bilang memakai AI untuk merekrut.
+
+62
+00:02:45,457 --> 00:02:49,017
+Dan kebanyakan memberinya tugas pertama: membaca lamaran.
+
+63
+00:02:49,057 --> 00:02:53,410
+Dan tiga dari empat membiarkan AI menolak orang tanpa diperiksa manusia.
+
+64
+00:02:53,558 --> 00:02:54,558
+Tanpa penjelasan.
+
+65
+00:02:54,818 --> 00:02:55,698
+Tanpa banding.
+
+66
+00:02:55,718 --> 00:02:56,777
+Hanya tab yang tertutup.
+
+67
+00:02:57,313 --> 00:02:59,725
+Sekarang bayangkan sisi lain kotak masuk itu.
+
+68
+00:03:00,033 --> 00:03:02,339
+Ribuan lamaran untuk satu lowongan.
+
+69
+00:03:02,379 --> 00:03:04,719
+Banyak juga yang ditulis AI.
+
+70
+00:03:04,739 --> 00:03:06,915
+Jadi sekarang robot menulis untuk robot.
+
+71
+00:03:07,238 --> 00:03:09,179
+Zoe menyesuaikan setiap surat dengan tangan.
+
+72
+00:03:09,818 --> 00:03:11,053
+Butuh satu jam.
+
+73
+00:03:11,309 --> 00:03:15,273
+Filter membacanya kurang dari sedetik, mencari 12 kata yang tepat.
+
+74
+00:03:15,313 --> 00:03:18,073
+Kata salah, format salah, jeda empat bulan dalam riwayatnya.
+
+75
+00:03:18,093 --> 00:03:19,093
+Gugur.
+
+76
+00:03:20,111 --> 00:03:22,151
+Ia tak pernah bertanya kenapa ada jeda itu.
+
+77
+00:03:22,191 --> 00:03:23,603
+Ia tak bertanya apa pun.
+
+78
+00:03:24,299 --> 00:03:26,439
+Bahkan perekrut tidak yakin ini berhasil.
+
+79
+00:03:26,479 --> 00:03:30,019
+Hanya satu dari lima yang sangat yakin filter itu menyaring kandidat yang bagus.
+
+80
+00:03:30,059 --> 00:03:31,530
+Empat lainnya cuma berharap.
+
+81
+00:03:32,125 --> 00:03:34,865
+Jadi makin banyak semua orang melamar, makin ketat filternya.
+
+82
+00:03:34,905 --> 00:03:36,685
+Dan begitu terus berputar.
+
+83
+00:03:38,337 --> 00:03:39,337
+Kenalkan, Leo.
+
+84
+00:03:39,377 --> 00:03:40,377
+23 tahun.
+
+85
+00:03:40,497 --> 00:03:41,857
+Lulusan ilmu komputer.
+
+86
+00:03:41,897 --> 00:03:44,015
+Persis jurusan yang disarankan semua orang.
+
+87
+00:03:44,064 --> 00:03:46,417
+Leo membuka lowongan pengembang junior.
+
+88
+00:03:46,724 --> 00:03:49,018
+Syaratnya pengalaman 3 sampai 5 tahun.
+
+89
+00:03:49,592 --> 00:03:50,492
+Entry level.
+
+90
+00:03:50,512 --> 00:03:51,412
+Lima tahun.
+
+91
+00:03:51,452 --> 00:03:52,432
+Itu bukan salah ketik.
+
+92
+00:03:52,472 --> 00:03:53,766
+Begitulah pasar sekarang.
+
+93
+00:03:54,367 --> 00:03:58,725
+Perusahaan modal ventura SignalFire memantau perekrutan di 12 perusahaan teknologi terbesar.
+
+94
+00:03:58,765 --> 00:04:03,705
+Dibanding 2019, perekrutan lulusan baru mereka turun sekitar 65%.
+
+95
+00:04:04,514 --> 00:04:06,974
+Di startup muda, turun sekitar 76%.
+
+96
+00:04:07,770 --> 00:04:11,500
+Tapi perusahaan yang sama tetap merekrut orang yang sudah berpengalaman beberapa tahun.
+
+97
+00:04:11,540 --> 00:04:12,834
+Logika mereka sederhana.
+
+98
+00:04:12,940 --> 00:04:16,409
+Untuk apa melatih junior kalau senior dengan AI bisa mengerjakan tugas junior?
+
+99
+00:04:16,449 --> 00:04:18,214
+Leo akhirnya dapat wawancara.
+
+100
+00:04:18,549 --> 00:04:20,431
+Manajernya ramah dan jujur.
+
+101
+00:04:20,768 --> 00:04:22,121
+Kami suka sekali denganmu, katanya.
+
+102
+00:04:22,368 --> 00:04:25,084
+Tapi kami memilih orang yang sudah menguasai pekerjaannya.
+
+103
+00:04:25,124 --> 00:04:26,889
+Leo menanyakan hal yang jelas.
+
+104
+00:04:26,984 --> 00:04:30,396
+Bagaimana saya dapat pengalaman, kalau tak ada yang memberi pekerjaan pertama?
+
+105
+00:04:30,631 --> 00:04:31,991
+Dia tak punya jawaban.
+
+106
+00:04:32,031 --> 00:04:33,031
+Tak ada yang punya.
+
+107
+00:04:33,854 --> 00:04:35,678
+Bagi satu perusahaan, itu masuk akal.
+
+108
+00:04:36,434 --> 00:04:38,993
+Sekarang bayangkan semua perusahaan berpikir begitu sekaligus.
+
+109
+00:04:39,033 --> 00:04:40,793
+Karena dari mana datangnya para senior?
+
+110
+00:04:40,833 --> 00:04:41,892
+Dulu mereka junior.
+
+111
+00:04:41,933 --> 00:04:42,933
+Lima tahun lalu.
+
+112
+00:04:43,274 --> 00:04:47,101
+Potong bagian bawah tangga, dan lima tahun lagi tak ada bagian tengah.
+
+113
+00:04:47,141 --> 00:04:48,612
+Jadi, bagaimana reaksi Gen Z?
+
+114
+00:04:49,461 --> 00:04:51,932
+Inilah angka yang menjawab judulnya.
+
+115
+00:04:52,540 --> 00:04:54,900
+Mereka melakukan persis seperti yang disuruh semua orang.
+
+116
+00:04:54,940 --> 00:04:55,940
+Mereka berusaha lebih keras.
+
+117
+00:04:56,439 --> 00:05:01,145
+Handshake, situs lowongan terbesar untuk mahasiswa Amerika, menghitung setiap lamaran.
+
+118
+00:05:01,434 --> 00:05:05,414
+Angkatan 2024 mengirim sekitar 64% lebih banyak lamaran per lowongan.
+
+119
+00:05:06,186 --> 00:05:08,766
+Angkatan sesudahnya, 24% lagi di atasnya.
+
+120
+00:05:09,584 --> 00:05:11,231
+Dalam dua tahun, hampir dua kali lipat.
+
+121
+00:05:11,424 --> 00:05:12,953
+Orang malas tidak begitu.
+
+122
+00:05:13,756 --> 00:05:16,580
+Orang malas tidak mengirim 100 surat ke dalam keheningan.
+
+123
+00:05:17,046 --> 00:05:19,693
+Sementara itu, lowongan di situs itu menyusut.
+
+124
+00:05:20,046 --> 00:05:22,164
+Dalam setahun, satu dari enam lenyap.
+
+125
+00:05:22,629 --> 00:05:24,041
+Lebih banyak tangan, lebih sedikit pintu.
+
+126
+00:05:24,289 --> 00:05:27,371
+Pantas saja kebanyakan angkatan ini mengaku pesimis.
+
+127
+00:05:27,411 --> 00:05:29,176
+Lalu yang akhirnya direkrut?
+
+128
+00:05:29,631 --> 00:05:32,228
+Banyak yang berakhir di tempat yang tak butuh gelar mereka.
+
+129
+00:05:32,268 --> 00:05:33,974
+The Fed New York menghitungnya.
+
+130
+00:05:34,148 --> 00:05:36,442
+Lebih dari empat dari sepuluh lulusan baru.
+
+131
+00:05:36,698 --> 00:05:39,522
+Bekerja di pekerjaan yang sama sekali tak butuh gelar.
+
+132
+00:05:39,658 --> 00:05:41,246
+Barista bergelar sarjana.
+
+133
+00:05:41,637 --> 00:05:42,990
+Zoe kenal barista itu.
+
+134
+00:05:43,437 --> 00:05:44,437
+Itu dirinya.
+
+135
+00:05:44,537 --> 00:05:47,125
+Pagi di kafe, malam melamar kerja.
+
+136
+00:05:47,403 --> 00:05:51,082
+Orang tuanya dapat pekerjaan pertama dengan satu surat dan jabat tangan.
+
+137
+00:05:51,122 --> 00:05:54,475
+Dia sudah mengirim 112, dan masih disuruh berusaha lebih keras.
+
+138
+00:05:56,045 --> 00:05:57,785
+Sekarang, separuh lainnya yang saya janjikan.
+
+139
+00:05:57,825 --> 00:06:00,060
+Bukan hanya AI penyebabnya.
+
+140
+00:06:00,140 --> 00:06:04,457
+Bahkan tim Stanford bilang angka mereka menunjukkan pola, bukan bukti sebab.
+
+141
+00:06:04,497 --> 00:06:06,673
+Seluruh pasar kerja membeku.
+
+142
+00:06:06,917 --> 00:06:09,152
+Ekonom menyebutnya sedikit rekrut, sedikit PHK.
+
+143
+00:06:09,670 --> 00:06:14,199
+Perusahaan berhenti merekrut hampir siapa pun, dan berhenti memecat hampir siapa pun.
+
+144
+00:06:14,403 --> 00:06:16,523
+Kalau sudah punya kursi, kamu mempertahankannya.
+
+145
+00:06:16,563 --> 00:06:18,387
+Kalau belum, kamu menunggu di luar.
+
+146
+00:06:18,557 --> 00:06:20,557
+Dan siapa yang biasanya menunggu di luar?
+
+147
+00:06:20,857 --> 00:06:23,622
+Anak muda, yang mencoba masuk untuk pertama kalinya.
+
+148
+00:06:23,755 --> 00:06:25,520
+Kerja jarak jauh menutup satu pintu lagi.
+
+149
+00:06:26,055 --> 00:06:28,833
+Sulit belajar dengan melihat orang lewat layar.
+
+150
+00:06:28,873 --> 00:06:31,402
+Jadi posisi junior memang sudah lebih sulit diberikan.
+
+151
+00:06:31,533 --> 00:06:34,180
+Lalu AI datang dan membuatnya lebih mudah dilewati.
+
+152
+00:06:34,411 --> 00:06:35,882
+Seperti permainan kursi musik.
+
+153
+00:06:36,031 --> 00:06:37,678
+Musiknya sudah berhenti bertahun-tahun lalu.
+
+154
+00:06:37,851 --> 00:06:39,969
+AI hanya mengambil beberapa kursi lagi.
+
+155
+00:06:40,561 --> 00:06:44,523
+Dan agar adil, ada kabar baik, per tanggal video ini dibuat.
+
+156
+00:06:44,563 --> 00:06:48,739
+Dalam survei nasional, perusahaan berencana merekrut 5,6% lebih banyak lulusan.
+
+157
+00:06:49,313 --> 00:06:50,960
+Itu setelah dua tahun yang lemah.
+
+158
+00:06:51,153 --> 00:06:54,329
+Dan pengangguran lulusan baru turun ke 5,2%.
+
+159
+00:06:54,928 --> 00:06:58,693
+Kebanyakan perusahaan bahkan bilang tidak mengganti pemula dengan AI.
+
+160
+00:06:58,788 --> 00:06:59,788
+Belum.
+
+161
+00:07:00,133 --> 00:07:01,604
+Jadi tangganya tidak hilang.
+
+162
+00:07:01,653 --> 00:07:05,124
+Lebih sempit dan lebih curam, dan anak tangga pertamanya sangat tinggi.
+
+163
+00:07:05,697 --> 00:07:07,521
+Yang memunculkan pertanyaan sebenarnya.
+
+164
+00:07:08,057 --> 00:07:10,469
+Kalau anak tangga pertama pindah, ke mana perginya?
+
+165
+00:07:11,574 --> 00:07:13,103
+Data memberi beberapa petunjuk.
+
+166
+00:07:13,314 --> 00:07:14,294
+Bukan resep.
+
+167
+00:07:14,334 --> 00:07:15,293
+Petunjuk.
+
+168
+00:07:15,333 --> 00:07:19,392
+Perusahaan kini meminta keterampilan AI di sekitar sepertiga lowongan entry level.
+
+169
+00:07:19,441 --> 00:07:21,147
+Bukan untuk menggantikanmu.
+
+170
+00:07:21,241 --> 00:07:23,712
+Tapi sebagai alat yang mereka harap sudah kamu kuasai.
+
+171
+00:07:23,963 --> 00:07:26,963
+Keterampilan yang tetap milik manusia adalah yang paling lemah dikuasai AI.
+
+172
+00:07:28,163 --> 00:07:28,903
+Penilaian.
+
+173
+00:07:28,923 --> 00:07:29,103
+Kepercayaan.
+
+174
+00:07:29,123 --> 00:07:29,808
+Hadir di tempat.
+
+175
+00:07:29,828 --> 00:07:31,946
+Mesin bisa menulis email yang sempurna.
+
+176
+00:07:32,068 --> 00:07:35,303
+Ia tak bisa duduk bersama pelanggan yang marah dan menenangkannya.
+
+177
+00:07:35,477 --> 00:07:38,777
+Ia tak bisa dipercaya mengambil keputusan saat ada yang salah.
+
+178
+00:07:38,817 --> 00:07:39,817
+Manusia masih bisa.
+
+179
+00:07:40,563 --> 00:07:43,482
+Dan sebagian lulusan sudah berhenti menunggu di depan pintu.
+
+180
+00:07:43,522 --> 00:07:47,747
+Mahasiswa dari sekolah teknik terbaik kini dua kali lebih mungkin mendirikan perusahaan.
+
+181
+00:07:47,787 --> 00:07:49,081
+Bukan karena mudah.
+
+182
+00:07:49,147 --> 00:07:51,810
+Tapi karena itu satu-satunya pintu yang selalu terbuka.
+
+183
+00:07:51,850 --> 00:07:54,556
+Berat, berisiko, dan tak perlu izin siapa pun.
+
+184
+00:07:55,679 --> 00:07:57,979
+Pukul 23.42, beberapa minggu kemudian.
+
+185
+00:07:58,739 --> 00:08:01,327
+Zoe hampir mengirim lamaran nomor 130.
+
+186
+00:08:01,998 --> 00:08:03,174
+Kali ini dia berhenti.
+
+187
+00:08:03,538 --> 00:08:06,606
+Dia mencari nama orang yang sebenarnya akan jadi atasannya.
+
+188
+00:08:06,646 --> 00:08:08,117
+Dia menulis dua baris untuknya.
+
+189
+00:08:08,446 --> 00:08:09,505
+Bukan untuk filter.
+
+190
+00:08:09,726 --> 00:08:10,726
+Untuk seorang manusia.
+
+191
+00:08:11,291 --> 00:08:12,991
+Dia membalas keesokan paginya.
+
+192
+00:08:13,031 --> 00:08:14,011
+Bukan pekerjaan.
+
+193
+00:08:14,051 --> 00:08:15,051
+Cuma ngopi.
+
+194
+00:08:15,602 --> 00:08:17,662
+Itulah anak tangga pertama sekarang.
+
+195
+00:08:17,702 --> 00:08:18,702
+Bukan pintu.
+
+196
+00:08:18,782 --> 00:08:19,782
+Seorang manusia.
+
+197
+00:08:20,719 --> 00:08:24,760
+Jadi lain kali ada yang bilang Gen Z malas, tunjukkan angkanya.
+
+198
+00:08:24,800 --> 00:08:26,565
+Mereka tidak menolak memanjat.
+
+199
+00:08:26,880 --> 00:08:29,409
+Seseorang menggergaji bagian bawah tangganya.
+
+200
+00:08:29,536 --> 00:08:31,771
+Dan semua orang tetap memanjat.

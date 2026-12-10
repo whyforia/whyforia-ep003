@@ -1,0 +1,799 @@
+1
+00:00:01,600 --> 00:00:02,840
+23:42, nửa đêm.
+
+2
+00:00:03,560 --> 00:00:05,913
+Zoe bấm gửi hồ sơ số 112.
+
+3
+00:00:06,479 --> 00:00:09,419
+Lúc 23:43, câu trả lời đã nằm trong hộp thư của cô.
+
+4
+00:00:10,405 --> 00:00:11,817
+Chúng tôi rất tiếc phải thông báo…
+
+5
+00:00:12,065 --> 00:00:14,359
+Không một con người nào đọc tên cô.
+
+6
+00:00:14,874 --> 00:00:17,434
+Cô đã mất bốn mươi phút cho lá thư xin việc đó.
+
+7
+00:00:17,474 --> 00:00:19,239
+Con robot mất chưa đến một phút.
+
+8
+00:00:19,679 --> 00:00:21,385
+Bạn đã nghe lời giải thích rồi.
+
+9
+00:00:21,439 --> 00:00:22,439
+Gen Z lười.
+
+10
+00:00:22,639 --> 00:00:24,227
+Gen Z không muốn làm việc.
+
+11
+00:00:24,271 --> 00:00:25,859
+Dữ liệu nói điều ngược lại.
+
+12
+00:00:25,971 --> 00:00:28,435
+Họ nộp đơn nhiều hơn bất kỳ khóa nào trước đó.
+
+13
+00:00:28,475 --> 00:00:32,570
+Gần gấp đôi số đơn cho mỗi vị trí so với sinh viên chỉ ba năm trước.
+
+14
+00:00:32,610 --> 00:00:34,375
+Vậy là có chuyện khác đang xảy ra.
+
+15
+00:00:34,870 --> 00:00:37,374
+Có điều gì đó đã thay đổi ở tận chân cầu thang.
+
+16
+00:00:37,414 --> 00:00:41,708
+Nấc đầu tiên, công việc nơi bạn học cách làm việc, đang lặng lẽ biến mất.
+
+17
+00:00:41,794 --> 00:00:47,618
+Trong 10 phút tới: ai đã lấy nó, ai đang đọc hồ sơ của bạn, và phần không ai nói với bạn.
+
+18
+00:00:48,013 --> 00:00:50,013
+Vì AI chỉ là một nửa câu chuyện.
+
+19
+00:00:50,433 --> 00:00:53,021
+Và nửa còn lại là phần bạn không nhìn thấy.
+
+20
+00:00:53,184 --> 00:00:56,008
+Vậy hãy bắt đầu từ chân cầu thang.
+
+21
+00:00:56,463 --> 00:00:58,816
+Ngày trước, sự nghiệp nào cũng bắt đầu như nhau.
+
+22
+00:00:58,963 --> 00:01:01,165
+Ai đó thuê bạn làm phần nhàm chán.
+
+23
+00:01:01,205 --> 00:01:02,205
+Chép dữ liệu.
+
+24
+00:01:02,265 --> 00:01:03,559
+Viết bản nháp đầu tiên.
+
+25
+00:01:03,705 --> 00:01:04,764
+Sửa lỗi nhỏ.
+
+26
+00:01:04,985 --> 00:01:06,338
+Trả lời yêu cầu dễ.
+
+27
+00:01:06,743 --> 00:01:09,903
+Bạn chậm và rẻ, đó là thỏa thuận.
+
+28
+00:01:09,943 --> 00:01:11,355
+Bạn học bằng cách làm.
+
+29
+00:01:11,732 --> 00:01:13,379
+Giờ hãy nhìn lại danh sách đó.
+
+30
+00:01:13,672 --> 00:01:16,613
+Mọi mục đều là thứ AI làm trong vài giây.
+
+31
+00:01:16,711 --> 00:01:17,711
+Không hoàn hảo.
+
+32
+00:01:18,251 --> 00:01:22,030
+Nhưng đủ rẻ để không ai cần một người mới làm dở trước.
+
+33
+00:01:22,070 --> 00:01:25,835
+Các nhà kinh tế ở Stanford đã tìm điều này trong dữ liệu bảng lương thật.
+
+34
+00:01:25,910 --> 00:01:27,204
+Hàng triệu phiếu lương.
+
+35
+00:01:27,599 --> 00:01:30,187
+Họ xếp các nghề theo mức độ AI làm được.
+
+36
+00:01:30,719 --> 00:01:33,041
+Lập trình viên và chăm sóc khách hàng ở một bên.
+
+37
+00:01:33,081 --> 00:01:35,669
+Y tá, thợ điện và đầu bếp ở bên kia.
+
+38
+00:01:36,077 --> 00:01:40,606
+Từ khi ChatGPT ra đời, người trẻ trong các nghề chịu ảnh hưởng nặng của AI giảm khoảng 11%.
+
+39
+00:01:41,744 --> 00:01:45,444
+Trong các nghề AI không chạm tới, người trẻ tăng khoảng 10%.
+
+40
+00:01:46,138 --> 00:01:50,609
+Gộp lại, nhóm 22 đến 25 tuổi trong các nghề chịu ảnh hưởng AI tụt lại khoảng 19%.
+
+41
+00:01:52,245 --> 00:01:55,065
+Còn người lớn tuổi hơn trong chính những nghề đó?
+
+42
+00:01:55,105 --> 00:01:56,281
+Phần lớn vẫn ổn.
+
+43
+00:01:56,746 --> 00:01:58,446
+Đây là chi tiết quan trọng.
+
+44
+00:01:58,486 --> 00:02:00,909
+Sự sụt giảm không đến từ sa thải.
+
+45
+00:02:00,949 --> 00:02:03,369
+Các nhà tuyển dụng chỉ đơn giản là ngừng mở cửa.
+
+46
+00:02:03,409 --> 00:02:04,880
+Ít người trẻ được tuyển hơn.
+
+47
+00:02:05,069 --> 00:02:06,069
+Vậy thôi.
+
+48
+00:02:06,429 --> 00:02:07,547
+Không có tin sa thải.
+
+49
+00:02:08,089 --> 00:02:09,089
+Không có biểu tình.
+
+50
+00:02:09,449 --> 00:02:11,649
+Chỉ là một cánh cửa không còn mở nữa.
+
+51
+00:02:11,689 --> 00:02:13,513
+Và có kẻ mới đang canh giữ nó.
+
+52
+00:02:14,081 --> 00:02:15,434
+Và không chỉ ngành công nghệ.
+
+53
+00:02:15,821 --> 00:02:19,586
+MIT đã lập bản đồ mọi nghề ở Mỹ và các nhiệm vụ trong đó.
+
+54
+00:02:19,801 --> 00:02:24,036
+Họ thấy AI đã có thể làm khối lượng công việc trị giá khoảng 12% tổng tiền lương ở Mỹ.
+
+55
+00:02:24,486 --> 00:02:26,506
+Đó không phải dự báo về việc làm bị mất.
+
+56
+00:02:26,546 --> 00:02:28,840
+Đó là điều khả thi về kỹ thuật ngay hôm nay.
+
+57
+00:02:29,196 --> 00:02:34,361
+Và những nhiệm vụ ở đầu danh sách chính là những việc ta từng giao cho người mới.
+
+58
+00:02:34,401 --> 00:02:35,401
+Quay lại với Zoe.
+
+59
+00:02:35,441 --> 00:02:38,484
+Ai đã gửi lời từ chối một phút sau khi cô nộp đơn?
+
+60
+00:02:38,524 --> 00:02:40,044
+Nhiều khả năng là phần mềm.
+
+61
+00:02:41,124 --> 00:02:45,359
+Trong một khảo sát lớn, hơn một nửa công ty nói họ dùng AI để tuyển dụng.
+
+62
+00:02:45,457 --> 00:02:49,017
+Và phần lớn giao cho nó việc đầu tiên: đọc hồ sơ.
+
+63
+00:02:49,057 --> 00:02:53,410
+Và ba trên bốn để AI loại người mà không cần ai kiểm tra.
+
+64
+00:02:53,558 --> 00:02:54,558
+Không giải thích.
+
+65
+00:02:54,818 --> 00:02:55,698
+Không khiếu nại.
+
+66
+00:02:55,718 --> 00:02:56,777
+Chỉ một tab bị đóng.
+
+67
+00:02:57,313 --> 00:02:59,725
+Giờ hãy hình dung phía bên kia hộp thư.
+
+68
+00:03:00,033 --> 00:03:02,339
+Hàng nghìn hồ sơ cho một vị trí.
+
+69
+00:03:02,379 --> 00:03:04,719
+Nhiều hồ sơ cũng do AI viết.
+
+70
+00:03:04,739 --> 00:03:06,915
+Vậy giờ là robot viết cho robot.
+
+71
+00:03:07,238 --> 00:03:09,179
+Zoe chỉnh từng lá thư bằng tay.
+
+72
+00:03:09,818 --> 00:03:11,053
+Cô mất một tiếng.
+
+73
+00:03:11,309 --> 00:03:15,273
+Bộ lọc đọc nó chưa đến một giây, tìm đúng 12 từ khóa.
+
+74
+00:03:15,313 --> 00:03:18,073
+Sai từ, sai định dạng, một khoảng trống bốn tháng trong lý lịch.
+
+75
+00:03:18,093 --> 00:03:19,093
+Loại.
+
+76
+00:03:20,111 --> 00:03:22,151
+Nó không bao giờ hỏi vì sao có khoảng trống đó.
+
+77
+00:03:22,191 --> 00:03:23,603
+Nó chẳng hỏi gì cả.
+
+78
+00:03:24,299 --> 00:03:26,439
+Ngay cả nhà tuyển dụng cũng không chắc nó hiệu quả.
+
+79
+00:03:26,479 --> 00:03:30,019
+Chỉ một trên năm người rất tin rằng nó giữ lại ứng viên giỏi.
+
+80
+00:03:30,059 --> 00:03:31,530
+Bốn người còn lại chỉ hy vọng.
+
+81
+00:03:32,125 --> 00:03:34,865
+Vậy là ai cũng nộp càng nhiều, bộ lọc càng khắt khe.
+
+82
+00:03:34,905 --> 00:03:36,685
+Và cứ thế xoay vòng.
+
+83
+00:03:38,337 --> 00:03:39,337
+Đây là Leo.
+
+84
+00:03:39,377 --> 00:03:40,377
+23 tuổi.
+
+85
+00:03:40,497 --> 00:03:41,857
+Bằng khoa học máy tính.
+
+86
+00:03:41,897 --> 00:03:44,015
+Đúng ngành mà ai cũng bảo nên học.
+
+87
+00:03:44,064 --> 00:03:46,417
+Leo mở tin tuyển lập trình viên junior.
+
+88
+00:03:46,724 --> 00:03:49,018
+Yêu cầu từ 3 đến 5 năm kinh nghiệm.
+
+89
+00:03:49,592 --> 00:03:50,492
+Mới vào nghề.
+
+90
+00:03:50,512 --> 00:03:51,412
+Năm năm.
+
+91
+00:03:51,452 --> 00:03:52,432
+Đó không phải lỗi đánh máy.
+
+92
+00:03:52,472 --> 00:03:53,766
+Thị trường giờ là vậy.
+
+93
+00:03:54,367 --> 00:03:58,725
+Quỹ đầu tư mạo hiểm SignalFire theo dõi tuyển dụng ở 12 công ty công nghệ lớn nhất.
+
+94
+00:03:58,765 --> 00:04:03,705
+So với năm 2019, việc tuyển sinh viên mới ra trường giảm khoảng 65%.
+
+95
+00:04:04,514 --> 00:04:06,974
+Ở các startup trẻ, giảm khoảng 76%.
+
+96
+00:04:07,770 --> 00:04:11,500
+Nhưng chính các công ty đó vẫn tuyển người có vài năm kinh nghiệm.
+
+97
+00:04:11,540 --> 00:04:12,834
+Lý lẽ của họ rất đơn giản.
+
+98
+00:04:12,940 --> 00:04:16,409
+Sao phải đào tạo junior khi một senior dùng AI làm được việc của junior?
+
+99
+00:04:16,449 --> 00:04:18,214
+Cuối cùng Leo cũng được phỏng vấn.
+
+100
+00:04:18,549 --> 00:04:20,431
+Người quản lý tử tế và thẳng thắn.
+
+101
+00:04:20,768 --> 00:04:22,121
+Chúng tôi rất thích bạn, cô nói.
+
+102
+00:04:22,368 --> 00:04:25,084
+Nhưng chúng tôi chọn người đã biết việc.
+
+103
+00:04:25,124 --> 00:04:26,889
+Leo hỏi câu hỏi hiển nhiên.
+
+104
+00:04:26,984 --> 00:04:30,396
+Làm sao tôi có kinh nghiệm, nếu không ai cho tôi công việc đầu tiên?
+
+105
+00:04:30,631 --> 00:04:31,991
+Cô không có câu trả lời.
+
+106
+00:04:32,031 --> 00:04:33,031
+Không ai có.
+
+107
+00:04:33,854 --> 00:04:35,678
+Với một công ty thì điều đó hợp lý.
+
+108
+00:04:36,434 --> 00:04:38,993
+Giờ hãy tưởng tượng mọi công ty cùng nghĩ vậy một lúc.
+
+109
+00:04:39,033 --> 00:04:40,793
+Vì senior từ đâu mà ra?
+
+110
+00:04:40,833 --> 00:04:41,892
+Họ từng là junior.
+
+111
+00:04:41,933 --> 00:04:42,933
+Năm năm trước.
+
+112
+00:04:43,274 --> 00:04:47,101
+Cắt chân cầu thang đi, năm năm sau sẽ không còn khúc giữa.
+
+113
+00:04:47,141 --> 00:04:48,612
+Vậy Gen Z phản ứng thế nào?
+
+114
+00:04:49,461 --> 00:04:51,932
+Đây là con số trả lời cho tiêu đề.
+
+115
+00:04:52,540 --> 00:04:54,900
+Họ làm đúng như mọi người bảo.
+
+116
+00:04:54,940 --> 00:04:55,940
+Họ cố gắng hơn.
+
+117
+00:04:56,439 --> 00:05:01,145
+Handshake, trang việc làm lớn nhất cho sinh viên Mỹ, đếm từng hồ sơ.
+
+118
+00:05:01,434 --> 00:05:05,414
+Khóa 2024 gửi nhiều hơn khoảng 64% hồ sơ cho mỗi vị trí.
+
+119
+00:05:06,186 --> 00:05:08,766
+Khóa sau đó, thêm 24% nữa.
+
+120
+00:05:09,584 --> 00:05:11,231
+Trong hai năm, gần gấp đôi.
+
+121
+00:05:11,424 --> 00:05:12,953
+Người lười không làm vậy.
+
+122
+00:05:13,756 --> 00:05:16,580
+Người lười không gửi 100 lá thư vào im lặng.
+
+123
+00:05:17,046 --> 00:05:19,693
+Trong khi đó, tin tuyển dụng trên trang đó co lại.
+
+124
+00:05:20,046 --> 00:05:22,164
+Trong một năm, cứ sáu tin thì mất một.
+
+125
+00:05:22,629 --> 00:05:24,041
+Nhiều bàn tay hơn, ít cánh cửa hơn.
+
+126
+00:05:24,289 --> 00:05:27,371
+Chẳng lạ gì khi phần lớn khóa này nói họ thấy bi quan.
+
+127
+00:05:27,411 --> 00:05:29,176
+Còn những người được tuyển?
+
+128
+00:05:29,631 --> 00:05:32,228
+Nhiều người làm ở nơi không cần đến tấm bằng.
+
+129
+00:05:32,268 --> 00:05:33,974
+Fed New York đếm họ.
+
+130
+00:05:34,148 --> 00:05:36,442
+Hơn bốn trên mười người mới tốt nghiệp.
+
+131
+00:05:36,698 --> 00:05:39,522
+Làm những việc hoàn toàn không cần bằng cấp.
+
+132
+00:05:39,658 --> 00:05:41,246
+Cô barista có bằng đại học.
+
+133
+00:05:41,637 --> 00:05:42,990
+Zoe biết cô barista đó.
+
+134
+00:05:43,437 --> 00:05:44,437
+Chính là cô.
+
+135
+00:05:44,537 --> 00:05:47,125
+Sáng ở quán cà phê, tối nộp hồ sơ.
+
+136
+00:05:47,403 --> 00:05:51,082
+Bố mẹ cô tìm được việc đầu tiên nhờ một lá thư và một cái bắt tay.
+
+137
+00:05:51,122 --> 00:05:54,475
+Cô đã gửi 112, và vẫn bị bảo phải cố gắng hơn.
+
+138
+00:05:56,045 --> 00:05:57,785
+Giờ là nửa còn lại tôi đã hứa.
+
+139
+00:05:57,825 --> 00:06:00,060
+AI không phải thủ phạm duy nhất.
+
+140
+00:06:00,140 --> 00:06:04,457
+Ngay cả nhóm Stanford cũng nói số liệu của họ cho thấy xu hướng, không phải bằng chứng nhân quả.
+
+141
+00:06:04,497 --> 00:06:06,673
+Cả thị trường lao động đã đóng băng.
+
+142
+00:06:06,917 --> 00:06:09,152
+Các nhà kinh tế gọi đó là ít tuyển, ít sa thải.
+
+143
+00:06:09,670 --> 00:06:14,199
+Các công ty gần như ngừng tuyển ai, và gần như ngừng sa thải ai.
+
+144
+00:06:14,403 --> 00:06:16,523
+Nếu đã có ghế, bạn giữ nó.
+
+145
+00:06:16,563 --> 00:06:18,387
+Nếu chưa, bạn chờ bên ngoài.
+
+146
+00:06:18,557 --> 00:06:20,557
+Và ai thường phải chờ bên ngoài?
+
+147
+00:06:20,857 --> 00:06:23,622
+Người trẻ, đang cố vào lần đầu.
+
+148
+00:06:23,755 --> 00:06:25,520
+Làm việc từ xa đóng thêm một cánh cửa.
+
+149
+00:06:26,055 --> 00:06:28,833
+Rất khó học khi chỉ nhìn ai đó qua màn hình.
+
+150
+00:06:28,873 --> 00:06:31,402
+Nên vị trí junior vốn đã khó trao hơn.
+
+151
+00:06:31,533 --> 00:06:34,180
+Rồi AI đến và khiến việc bỏ qua chúng dễ hơn.
+
+152
+00:06:34,411 --> 00:06:35,882
+Giống trò chơi giành ghế.
+
+153
+00:06:36,031 --> 00:06:37,678
+Nhạc đã tắt từ nhiều năm trước.
+
+154
+00:06:37,851 --> 00:06:39,969
+AI chỉ lấy đi thêm vài chiếc ghế.
+
+155
+00:06:40,561 --> 00:06:44,523
+Và công bằng mà nói, có tin tốt, tính đến ngày làm video này.
+
+156
+00:06:44,563 --> 00:06:48,739
+Trong một khảo sát toàn quốc, nhà tuyển dụng dự định tuyển thêm 5,6% sinh viên tốt nghiệp.
+
+157
+00:06:49,313 --> 00:06:50,960
+Đó là sau hai năm yếu ớt.
+
+158
+00:06:51,153 --> 00:06:54,329
+Và tỷ lệ thất nghiệp của người mới tốt nghiệp đã giảm xuống 5,2%.
+
+159
+00:06:54,928 --> 00:06:58,693
+Phần lớn nhà tuyển dụng thậm chí nói họ không thay người mới bằng AI.
+
+160
+00:06:58,788 --> 00:06:59,788
+Ít nhất là chưa.
+
+161
+00:07:00,133 --> 00:07:01,604
+Vậy cầu thang chưa biến mất.
+
+162
+00:07:01,653 --> 00:07:05,124
+Nó hẹp hơn, dốc hơn, và nấc đầu tiên rất cao.
+
+163
+00:07:05,697 --> 00:07:07,521
+Điều đó đặt ra câu hỏi thật sự.
+
+164
+00:07:08,057 --> 00:07:10,469
+Nếu nấc đầu tiên đã dời đi, nó đi đâu?
+
+165
+00:07:11,574 --> 00:07:13,103
+Dữ liệu cho vài gợi ý.
+
+166
+00:07:13,314 --> 00:07:14,294
+Không phải công thức.
+
+167
+00:07:14,334 --> 00:07:15,293
+Chỉ là gợi ý.
+
+168
+00:07:15,333 --> 00:07:19,392
+Nhà tuyển dụng giờ yêu cầu kỹ năng AI ở khoảng một phần ba vị trí mới vào nghề.
+
+169
+00:07:19,441 --> 00:07:21,147
+Không phải để thay thế bạn.
+
+170
+00:07:21,241 --> 00:07:23,712
+Mà như một công cụ họ mong bạn đã thành thạo.
+
+171
+00:07:23,963 --> 00:07:26,963
+Những kỹ năng con người giữ lại là những thứ AI kém nhất.
+
+172
+00:07:28,163 --> 00:07:28,903
+Óc phán đoán.
+
+173
+00:07:28,923 --> 00:07:29,103
+Sự tin cậy.
+
+174
+00:07:29,123 --> 00:07:29,808
+Có mặt.
+
+175
+00:07:29,828 --> 00:07:31,946
+Máy có thể viết một email hoàn hảo.
+
+176
+00:07:32,068 --> 00:07:35,303
+Nó không thể ngồi với khách hàng đang giận và làm họ dịu lại.
+
+177
+00:07:35,477 --> 00:07:38,777
+Không thể giao cho nó một quyết định khi có chuyện trục trặc.
+
+178
+00:07:38,817 --> 00:07:39,817
+Con người thì vẫn có thể.
+
+179
+00:07:40,563 --> 00:07:43,482
+Và một số người mới tốt nghiệp đã thôi chờ trước cửa.
+
+180
+00:07:43,522 --> 00:07:47,747
+Sinh viên các trường kỹ thuật hàng đầu giờ có khả năng lập công ty cao gấp đôi.
+
+181
+00:07:47,787 --> 00:07:49,081
+Không phải vì dễ.
+
+182
+00:07:49,147 --> 00:07:51,810
+Mà vì đó là cánh cửa duy nhất luôn mở.
+
+183
+00:07:51,850 --> 00:07:54,556
+Khó khăn, rủi ro, và không cần ai cho phép.
+
+184
+00:07:55,679 --> 00:07:57,979
+23:42, vài tuần sau.
+
+185
+00:07:58,739 --> 00:08:01,327
+Zoe sắp gửi hồ sơ số 130.
+
+186
+00:08:01,998 --> 00:08:03,174
+Lần này cô dừng lại.
+
+187
+00:08:03,538 --> 00:08:06,606
+Cô tìm tên người thực sự sẽ là sếp của mình.
+
+188
+00:08:06,646 --> 00:08:08,117
+Cô viết cho anh ấy hai dòng.
+
+189
+00:08:08,446 --> 00:08:09,505
+Không phải cho bộ lọc.
+
+190
+00:08:09,726 --> 00:08:10,726
+Cho một con người.
+
+191
+00:08:11,291 --> 00:08:12,991
+Sáng hôm sau anh trả lời.
+
+192
+00:08:13,031 --> 00:08:14,011
+Không phải công việc.
+
+193
+00:08:14,051 --> 00:08:15,051
+Chỉ là một ly cà phê.
+
+194
+00:08:15,602 --> 00:08:17,662
+Đó là bước đầu tiên trên cầu thang bây giờ.
+
+195
+00:08:17,702 --> 00:08:18,702
+Không phải một cánh cửa.
+
+196
+00:08:18,782 --> 00:08:19,782
+Một con người.
+
+197
+00:08:20,719 --> 00:08:24,760
+Vậy lần tới có ai nói Gen Z lười, hãy cho họ xem các con số.
+
+198
+00:08:24,800 --> 00:08:26,565
+Họ không từ chối leo lên.
+
+199
+00:08:26,880 --> 00:08:29,409
+Có người đã cưa mất chân cầu thang.
+
+200
+00:08:29,536 --> 00:08:31,771
+Và ai cũng vẫn đang leo tiếp.

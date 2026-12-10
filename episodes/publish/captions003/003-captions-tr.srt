@@ -1,0 +1,799 @@
+1
+00:00:01,600 --> 00:00:02,840
+Gece saat 23.42.
+
+2
+00:00:03,560 --> 00:00:05,913
+Zoe 112 numaralı başvurusunu gönderiyor.
+
+3
+00:00:06,479 --> 00:00:09,419
+23.43'te cevap gelen kutusunda bile.
+
+4
+00:00:10,405 --> 00:00:11,817
+Üzülerek bildiririz…
+
+5
+00:00:12,065 --> 00:00:14,359
+Tek bir insan bile adını okumadı.
+
+6
+00:00:14,874 --> 00:00:17,434
+O ön yazıya kırk dakika harcamıştı.
+
+7
+00:00:17,474 --> 00:00:19,239
+Robot bir dakikadan az harcadı.
+
+8
+00:00:19,679 --> 00:00:21,385
+Açıklamayı duydun.
+
+9
+00:00:21,439 --> 00:00:22,439
+Z kuşağı tembel.
+
+10
+00:00:22,639 --> 00:00:24,227
+Z kuşağı çalışmak istemiyor.
+
+11
+00:00:24,271 --> 00:00:25,859
+Veriler tam tersini söylüyor.
+
+12
+00:00:25,971 --> 00:00:28,435
+Kendilerinden önceki her mezun grubundan daha çok başvuruyorlar.
+
+13
+00:00:28,475 --> 00:00:32,570
+İlan başına, sadece üç yıl önceki öğrencilerin yaklaşık iki katı başvuru.
+
+14
+00:00:32,610 --> 00:00:34,375
+Demek ki başka bir şey oluyor.
+
+15
+00:00:34,870 --> 00:00:37,374
+Merdivenin en altında bir şey değişti.
+
+16
+00:00:37,414 --> 00:00:41,708
+İlk basamak, işi öğrendiğin o iş, sessizce yok oluyor.
+
+17
+00:00:41,794 --> 00:00:47,618
+Önümüzdeki 10 dakikada: onu kim aldı, başvurunu artık kim okuyor ve kimsenin söylemediği kısım.
+
+18
+00:00:48,013 --> 00:00:50,013
+Çünkü yapay zekâ hikâyenin sadece yarısı.
+
+19
+00:00:50,433 --> 00:00:53,021
+Diğer yarısı ise görmediğin kısım.
+
+20
+00:00:53,184 --> 00:00:56,008
+Hadi merdivenin en altından başlayalım.
+
+21
+00:00:56,463 --> 00:00:58,816
+Her kariyer eskiden aynı şekilde başlardı.
+
+22
+00:00:58,963 --> 00:01:01,165
+Biri seni sıkıcı kısmı yapman için işe alırdı.
+
+23
+00:01:01,205 --> 00:01:02,205
+Verileri kopyala.
+
+24
+00:01:02,265 --> 00:01:03,559
+İlk taslağı yaz.
+
+25
+00:01:03,705 --> 00:01:04,764
+Küçük hatayı düzelt.
+
+26
+00:01:04,985 --> 00:01:06,338
+Kolay talebe cevap ver.
+
+27
+00:01:06,743 --> 00:01:09,903
+Yavaştın ve ucuzdun, anlaşma buydu.
+
+28
+00:01:09,943 --> 00:01:11,355
+Yaparak öğrenirdin.
+
+29
+00:01:11,732 --> 00:01:13,379
+Şimdi o listeye tekrar bak.
+
+30
+00:01:13,672 --> 00:01:16,613
+Her madde, yapay zekânın saniyeler içinde yaptığı bir şey.
+
+31
+00:01:16,711 --> 00:01:17,711
+Kusursuz değil.
+
+32
+00:01:18,251 --> 00:01:22,030
+Ama o kadar ucuz ki, önce kötü yapacak bir acemiye kimsenin ihtiyacı yok.
+
+33
+00:01:22,070 --> 00:01:25,835
+Stanford'daki ekonomistler bunu gerçek bordro verilerinde aradı.
+
+34
+00:01:25,910 --> 00:01:27,204
+Milyonlarca maaş bordrosu.
+
+35
+00:01:27,599 --> 00:01:30,187
+İşleri, yapay zekânın ne kadarını yapabildiğine göre sıraladılar.
+
+36
+00:01:30,719 --> 00:01:33,041
+Bir yanda yazılımcılar ve müşteri hizmetleri.
+
+37
+00:01:33,081 --> 00:01:35,669
+Öbür yanda hemşireler, elektrikçiler ve aşçılar.
+
+38
+00:01:36,077 --> 00:01:40,606
+ChatGPT çıktığından beri, yapay zekâya açık işlerdeki genç çalışanlar yaklaşık %11 azaldı.
+
+39
+00:01:41,744 --> 00:01:45,444
+Yapay zekânın dokunamadığı işlerde genç çalışanlar yaklaşık %10 arttı.
+
+40
+00:01:46,138 --> 00:01:50,609
+Toplamda, yapay zekâya açık işlerdeki 22-25 yaşındakiler yaklaşık %19 geride.
+
+41
+00:01:52,245 --> 00:01:55,065
+Peki aynı işlerdeki daha yaşlı çalışanlar?
+
+42
+00:01:55,105 --> 00:01:56,281
+Çoğunun durumu iyi.
+
+43
+00:01:56,746 --> 00:01:58,446
+İşte önemli olan ayrıntı.
+
+44
+00:01:58,486 --> 00:02:00,909
+Düşüş işten çıkarmalardan gelmedi.
+
+45
+00:02:00,949 --> 00:02:03,369
+İşverenler sadece kapıyı açmayı bıraktı.
+
+46
+00:02:03,409 --> 00:02:04,880
+Daha az genç işe alındı.
+
+47
+00:02:05,069 --> 00:02:06,069
+Hepsi bu.
+
+48
+00:02:06,429 --> 00:02:07,547
+İşten çıkarma manşeti yok.
+
+49
+00:02:08,089 --> 00:02:09,089
+Protesto yok.
+
+50
+00:02:09,449 --> 00:02:11,649
+Sadece artık açılmayan bir kapı.
+
+51
+00:02:11,689 --> 00:02:13,513
+Ve onu yeni biri bekliyor.
+
+52
+00:02:14,081 --> 00:02:15,434
+Üstelik bu sadece teknoloji değil.
+
+53
+00:02:15,821 --> 00:02:19,586
+MIT, Amerika'daki her işin ve içindeki görevlerin haritasını çıkardı.
+
+54
+00:02:19,801 --> 00:02:24,036
+Yapay zekânın şimdiden tüm Amerikan ücretlerinin yaklaşık %12'si değerinde iş yapabildiğini buldular.
+
+55
+00:02:24,486 --> 00:02:26,506
+Bu, kaybedilecek işlerin tahmini değil.
+
+56
+00:02:26,546 --> 00:02:28,840
+Bugün teknik olarak mümkün olan şey.
+
+57
+00:02:29,196 --> 00:02:34,361
+Ve o listenin en üstündeki görevler, eskiden yeni başlayanlara verdiklerimizin ta kendisi.
+
+58
+00:02:34,401 --> 00:02:35,401
+Zoe'ye dönelim.
+
+59
+00:02:35,441 --> 00:02:38,484
+Başvurusundan bir dakika sonra o reddi kim gönderdi?
+
+60
+00:02:38,524 --> 00:02:40,044
+Büyük ihtimalle bir yazılım.
+
+61
+00:02:41,124 --> 00:02:45,359
+Büyük bir ankette şirketlerin yarısından fazlası işe alımda yapay zekâ kullandığını söyledi.
+
+62
+00:02:45,457 --> 00:02:49,017
+Çoğu ona ilk işi veriyor: başvuruları okumak.
+
+63
+00:02:49,057 --> 00:02:53,410
+Ve dörtte üçü, hiçbir insan kontrol etmeden yapay zekânın insanları reddetmesine izin veriyor.
+
+64
+00:02:53,558 --> 00:02:54,558
+Açıklama yok.
+
+65
+00:02:54,818 --> 00:02:55,698
+İtiraz yok.
+
+66
+00:02:55,718 --> 00:02:56,777
+Sadece kapanmış bir sekme.
+
+67
+00:02:57,313 --> 00:02:59,725
+Şimdi o gelen kutusunun öbür tarafını düşün.
+
+68
+00:03:00,033 --> 00:03:02,339
+Tek bir pozisyona binlerce başvuru.
+
+69
+00:03:02,379 --> 00:03:04,719
+Birçoğu yine yapay zekâyla yazılmış.
+
+70
+00:03:04,739 --> 00:03:06,915
+Yani artık robotlar robotlara yazıyor.
+
+71
+00:03:07,238 --> 00:03:09,179
+Zoe her mektubu elle uyarlıyor.
+
+72
+00:03:09,818 --> 00:03:11,053
+Bir saatini alıyor.
+
+73
+00:03:11,309 --> 00:03:15,273
+Filtre onu bir saniyeden kısa sürede okuyor, doğru 12 kelimeyi arıyor.
+
+74
+00:03:15,313 --> 00:03:18,073
+Yanlış kelime, yanlış format, geçmişinde dört aylık bir boşluk.
+
+75
+00:03:18,093 --> 00:03:19,093
+Elendi.
+
+76
+00:03:20,111 --> 00:03:22,151
+O boşluğun neden orada olduğunu hiç sormuyor.
+
+77
+00:03:22,191 --> 00:03:23,603
+Hiçbir şey sormuyor.
+
+78
+00:03:24,299 --> 00:03:26,439
+İşe alım uzmanları bile işe yaradığından emin değil.
+
+79
+00:03:26,479 --> 00:03:30,019
+Beşte biri ancak iyi adayları tuttuğundan çok emin.
+
+80
+00:03:30,059 --> 00:03:31,530
+Diğer dördü sadece umuyor.
+
+81
+00:03:32,125 --> 00:03:34,865
+Yani herkes ne kadar çok başvurursa, filtreler o kadar sertleşiyor.
+
+82
+00:03:34,905 --> 00:03:36,685
+Ve döngü böyle sürüyor.
+
+83
+00:03:38,337 --> 00:03:39,337
+Bu Leo.
+
+84
+00:03:39,377 --> 00:03:40,377
+23 yaşında.
+
+85
+00:03:40,497 --> 00:03:41,857
+Bilgisayar mühendisliği diploması.
+
+86
+00:03:41,897 --> 00:03:44,015
+Herkesin okumasını söylediği şeyin ta kendisi.
+
+87
+00:03:44,064 --> 00:03:46,417
+Leo, junior yazılımcı ilanını açıyor.
+
+88
+00:03:46,724 --> 00:03:49,018
+3 ila 5 yıl deneyim istiyor.
+
+89
+00:03:49,592 --> 00:03:50,492
+Giriş seviyesi.
+
+90
+00:03:50,512 --> 00:03:51,412
+Beş yıl.
+
+91
+00:03:51,452 --> 00:03:52,432
+Bu bir yazım hatası değil.
+
+92
+00:03:52,472 --> 00:03:53,766
+Piyasa artık böyle.
+
+93
+00:03:54,367 --> 00:03:58,725
+SignalFire adlı bir risk sermayesi şirketi, en büyük 12 teknoloji şirketinin işe alımlarını izliyor.
+
+94
+00:03:58,765 --> 00:04:03,705
+2019'a göre yeni mezun alımları yaklaşık %65 düşmüş.
+
+95
+00:04:04,514 --> 00:04:06,974
+Genç girişimlerde düşüş yaklaşık %76.
+
+96
+00:04:07,770 --> 00:04:11,500
+Ama aynı şirketler birkaç yıl deneyimi olanları almaya devam etti.
+
+97
+00:04:11,540 --> 00:04:12,834
+Mantıkları basit.
+
+98
+00:04:12,940 --> 00:04:16,409
+Yapay zekâlı bir kıdemli juniorın işini yaparken neden junior yetiştiresin?
+
+99
+00:04:16,449 --> 00:04:18,214
+Leo sonunda bir mülakat alıyor.
+
+100
+00:04:18,549 --> 00:04:20,431
+Yönetici nazik ve dürüst.
+
+101
+00:04:20,768 --> 00:04:22,121
+Seni çok beğendik, diyor.
+
+102
+00:04:22,368 --> 00:04:25,084
+Ama işi zaten bilen birini seçtik.
+
+103
+00:04:25,124 --> 00:04:26,889
+Leo bariz soruyu soruyor.
+
+104
+00:04:26,984 --> 00:04:30,396
+Kimse bana ilk işi vermezse nasıl deneyim kazanacağım?
+
+105
+00:04:30,631 --> 00:04:31,991
+Onun bir cevabı yok.
+
+106
+00:04:32,031 --> 00:04:33,031
+Kimsenin yok.
+
+107
+00:04:33,854 --> 00:04:35,678
+Tek bir şirket için mantıklı.
+
+108
+00:04:36,434 --> 00:04:38,993
+Şimdi her şirketin aynı anda böyle düşündüğünü hayal et.
+
+109
+00:04:39,033 --> 00:04:40,793
+Çünkü kıdemliler nereden geliyor?
+
+110
+00:04:40,833 --> 00:04:41,892
+Onlar da junior'dı.
+
+111
+00:04:41,933 --> 00:04:42,933
+Beş yıl önce.
+
+112
+00:04:43,274 --> 00:04:47,101
+Merdivenin altını kes, beş yıl sonra ortası kalmaz.
+
+113
+00:04:47,141 --> 00:04:48,612
+Peki Z kuşağı nasıl tepki veriyor?
+
+114
+00:04:49,461 --> 00:04:51,932
+İşte başlığa cevap veren sayı.
+
+115
+00:04:52,540 --> 00:04:54,900
+Herkesin söylediğini aynen yapıyorlar.
+
+116
+00:04:54,940 --> 00:04:55,940
+Daha çok çabalıyorlar.
+
+117
+00:04:56,439 --> 00:05:01,145
+Amerikalı öğrenciler için en büyük iş sitesi Handshake, her başvuruyu sayıyor.
+
+118
+00:05:01,434 --> 00:05:05,414
+2024 mezunları ilan başına yaklaşık %64 daha fazla başvuru gönderdi.
+
+119
+00:05:06,186 --> 00:05:08,766
+Onlardan sonraki grup, bunun üstüne %24 daha.
+
+120
+00:05:09,584 --> 00:05:11,231
+İki yılda neredeyse iki katı.
+
+121
+00:05:11,424 --> 00:05:12,953
+Tembeller bunu yapmaz.
+
+122
+00:05:13,756 --> 00:05:16,580
+Tembeller sessizliğe 100 mektup göndermez.
+
+123
+00:05:17,046 --> 00:05:19,693
+Bu arada o sitedeki ilanlar azaldı.
+
+124
+00:05:20,046 --> 00:05:22,164
+Bir yılda altıda biri kayboldu.
+
+125
+00:05:22,629 --> 00:05:24,041
+Daha çok el, daha az kapı.
+
+126
+00:05:24,289 --> 00:05:27,371
+Bu mezunların çoğunun kendini karamsar hissettiğini söylemesine şaşmamalı.
+
+127
+00:05:27,411 --> 00:05:29,176
+Ya işe alınanlar?
+
+128
+00:05:29,631 --> 00:05:32,228
+Birçoğu diplomasının gerekmediği yerlere düşüyor.
+
+129
+00:05:32,268 --> 00:05:33,974
+New York Fed onları sayıyor.
+
+130
+00:05:34,148 --> 00:05:36,442
+Yeni mezunların onda dördünden fazlası.
+
+131
+00:05:36,698 --> 00:05:39,522
+Hiç diploma gerektirmeyen işlerde çalışıyor.
+
+132
+00:05:39,658 --> 00:05:41,246
+Diplomalı barista.
+
+133
+00:05:41,637 --> 00:05:42,990
+Zoe o baristayı tanıyor.
+
+134
+00:05:43,437 --> 00:05:44,437
+O kendisi.
+
+135
+00:05:44,537 --> 00:05:47,125
+Sabahları kafede, geceleri başvurular.
+
+136
+00:05:47,403 --> 00:05:51,082
+Annesiyle babası ilk işlerini bir mektup ve bir el sıkışmayla bulmuştu.
+
+137
+00:05:51,122 --> 00:05:54,475
+O 112 tane gönderdi ve hâlâ daha çok çabalaması söyleniyor.
+
+138
+00:05:56,045 --> 00:05:57,785
+Şimdi, söz verdiğim diğer yarı.
+
+139
+00:05:57,825 --> 00:06:00,060
+Bunu yapan tek şey yapay zekâ değil.
+
+140
+00:06:00,140 --> 00:06:04,457
+Stanford ekibi bile rakamlarının bir eğilim gösterdiğini, nedenin kanıtı olmadığını söylüyor.
+
+141
+00:06:04,497 --> 00:06:06,673
+Bütün iş piyasası donmuş durumda.
+
+142
+00:06:06,917 --> 00:06:09,152
+Ekonomistler buna az işe alım, az işten çıkarma diyor.
+
+143
+00:06:09,670 --> 00:06:14,199
+Şirketler neredeyse kimseyi almayı ve neredeyse kimseyi çıkarmayı bıraktı.
+
+144
+00:06:14,403 --> 00:06:16,523
+Zaten bir yerin varsa, onu koruyorsun.
+
+145
+00:06:16,563 --> 00:06:18,387
+Yoksa dışarıda bekliyorsun.
+
+146
+00:06:18,557 --> 00:06:20,557
+Peki genelde kim dışarıda bekliyor?
+
+147
+00:06:20,857 --> 00:06:23,622
+İlk kez içeri girmeye çalışan gençler.
+
+148
+00:06:23,755 --> 00:06:25,520
+Uzaktan çalışma bir kapıyı daha kapattı.
+
+149
+00:06:26,055 --> 00:06:28,833
+Birini ekran üzerinden izleyerek öğrenmek zor.
+
+150
+00:06:28,873 --> 00:06:31,402
+Yani junior işleri vermek zaten zorlaşmıştı.
+
+151
+00:06:31,533 --> 00:06:34,180
+Sonra yapay zekâ geldi ve onları atlamayı kolaylaştırdı.
+
+152
+00:06:34,411 --> 00:06:35,882
+Sandalye kapmaca gibi.
+
+153
+00:06:36,031 --> 00:06:37,678
+Müzik yıllar önce durdu.
+
+154
+00:06:37,851 --> 00:06:39,969
+Yapay zekâ sadece birkaç sandalye daha aldı.
+
+155
+00:06:40,561 --> 00:06:44,523
+Adil olmak gerekirse, bu videonun yapıldığı tarih itibarıyla iyi haberler de var.
+
+156
+00:06:44,563 --> 00:06:48,739
+İşverenler ulusal bir ankette %5,6 daha fazla mezun almayı planladıklarını söyledi.
+
+157
+00:06:49,313 --> 00:06:50,960
+Hem de iki zayıf yılın ardından.
+
+158
+00:06:51,153 --> 00:06:54,329
+Yeni mezunlarda işsizlik %5,2'ye geriledi.
+
+159
+00:06:54,928 --> 00:06:58,693
+İşverenlerin çoğu, yeni başlayanları yapay zekâyla değiştirmediklerini bile söylüyor.
+
+160
+00:06:58,788 --> 00:06:59,788
+Henüz.
+
+161
+00:07:00,133 --> 00:07:01,604
+Yani merdiven yok olmadı.
+
+162
+00:07:01,653 --> 00:07:05,124
+Daha dar ve daha dik, ve ilk basamak çok yüksekte.
+
+163
+00:07:05,697 --> 00:07:07,521
+Bu da asıl soruyu doğuruyor.
+
+164
+00:07:08,057 --> 00:07:10,469
+İlk basamak yer değiştirdiyse, nereye gitti?
+
+165
+00:07:11,574 --> 00:07:13,103
+Veriler bazı ipuçları veriyor.
+
+166
+00:07:13,314 --> 00:07:14,294
+Bir tarif değil.
+
+167
+00:07:14,334 --> 00:07:15,293
+İpuçları.
+
+168
+00:07:15,333 --> 00:07:19,392
+İşverenler artık giriş seviyesi işlerin yaklaşık üçte birinde yapay zekâ becerisi istiyor.
+
+169
+00:07:19,441 --> 00:07:21,147
+Seni değiştirmek için değil.
+
+170
+00:07:21,241 --> 00:07:23,712
+Zaten kullanmanı bekledikleri bir araç olarak.
+
+171
+00:07:23,963 --> 00:07:26,963
+İnsanlarda kalan beceriler, yapay zekânın en kötü olduğu beceriler.
+
+172
+00:07:28,163 --> 00:07:28,903
+Muhakeme.
+
+173
+00:07:28,923 --> 00:07:29,103
+Güven.
+
+174
+00:07:29,123 --> 00:07:29,808
+Orada olmak.
+
+175
+00:07:29,828 --> 00:07:31,946
+Bir makine kusursuz bir e-posta yazabilir.
+
+176
+00:07:32,068 --> 00:07:35,303
+Ama öfkeli bir müşteriyle oturup onu sakinleştiremez.
+
+177
+00:07:35,477 --> 00:07:38,777
+Bir şeyler ters gittiğinde ona bir karar emanet edilemez.
+
+178
+00:07:38,817 --> 00:07:39,817
+İnsanlara hâlâ edilebilir.
+
+179
+00:07:40,563 --> 00:07:43,482
+Ve bazı mezunlar kapıda beklemeyi tamamen bıraktı.
+
+180
+00:07:43,522 --> 00:07:47,747
+En iyi mühendislik okullarının öğrencilerinin şirket kurma ihtimali artık iki kat.
+
+181
+00:07:47,787 --> 00:07:49,081
+Kolay olduğu için değil.
+
+182
+00:07:49,147 --> 00:07:51,810
+Her zaman açık tek kapı olduğu için.
+
+183
+00:07:51,850 --> 00:07:54,556
+Zor, riskli ve kimsenin iznine gerek yok.
+
+184
+00:07:55,679 --> 00:07:57,979
+Gece 23.42, birkaç hafta sonra.
+
+185
+00:07:58,739 --> 00:08:01,327
+Zoe 130 numaralı başvuruyu göndermek üzere.
+
+186
+00:08:01,998 --> 00:08:03,174
+Bu sefer duruyor.
+
+187
+00:08:03,538 --> 00:08:06,606
+Gerçekten patronu olacak kişinin adını buluyor.
+
+188
+00:08:06,646 --> 00:08:08,117
+Ona iki satır yazıyor.
+
+189
+00:08:08,446 --> 00:08:09,505
+Filtreye değil.
+
+190
+00:08:09,726 --> 00:08:10,726
+Bir insana.
+
+191
+00:08:11,291 --> 00:08:12,991
+Ertesi sabah cevap veriyor.
+
+192
+00:08:13,031 --> 00:08:14,011
+Bir iş değil.
+
+193
+00:08:14,051 --> 00:08:15,051
+Sadece bir kahve.
+
+194
+00:08:15,602 --> 00:08:17,662
+Merdivendeki ilk adım artık bu.
+
+195
+00:08:17,702 --> 00:08:18,702
+Bir kapı değil.
+
+196
+00:08:18,782 --> 00:08:19,782
+Bir insan.
+
+197
+00:08:20,719 --> 00:08:24,760
+Yani bir dahaki sefere biri sana Z kuşağının tembel olduğunu söylediğinde, ona rakamları göster.
+
+198
+00:08:24,800 --> 00:08:26,565
+Tırmanmayı reddetmiyorlar.
+
+199
+00:08:26,880 --> 00:08:29,409
+Biri merdivenin altını kesti.
+
+200
+00:08:29,536 --> 00:08:31,771
+Ve herkes yine de tırmanmaya devam ediyor.

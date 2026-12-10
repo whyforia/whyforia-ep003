@@ -1,0 +1,799 @@
+1
+00:00:01,600 --> 00:00:02,840
+Le 23:42, notte fonda.
+
+2
+00:00:03,560 --> 00:00:05,913
+Zoe invia la candidatura numero 112.
+
+3
+00:00:06,479 --> 00:00:09,419
+Alle 23:43, la risposta è già nella sua casella.
+
+4
+00:00:10,405 --> 00:00:11,817
+Siamo spiacenti di informarla…
+
+5
+00:00:12,065 --> 00:00:14,359
+Nessun essere umano ha letto il suo nome.
+
+6
+00:00:14,874 --> 00:00:17,434
+Aveva passato quaranta minuti su quella lettera di presentazione.
+
+7
+00:00:17,474 --> 00:00:19,239
+Il robot ci ha messo meno di uno.
+
+8
+00:00:19,679 --> 00:00:21,385
+Hai sentito la spiegazione.
+
+9
+00:00:21,439 --> 00:00:22,439
+La Gen Z è pigra.
+
+10
+00:00:22,639 --> 00:00:24,227
+La Gen Z non vuole lavorare.
+
+11
+00:00:24,271 --> 00:00:25,859
+I dati dicono il contrario.
+
+12
+00:00:25,971 --> 00:00:28,435
+Si candidano più di qualsiasi generazione prima di loro.
+
+13
+00:00:28,475 --> 00:00:32,570
+Circa il doppio delle candidature per offerta rispetto agli studenti di soli tre anni fa.
+
+14
+00:00:32,610 --> 00:00:34,375
+Quindi sta succedendo altro.
+
+15
+00:00:34,870 --> 00:00:37,374
+Qualcosa è cambiato proprio in fondo alla scala.
+
+16
+00:00:37,414 --> 00:00:41,708
+Il primo gradino, il lavoro in cui impari il lavoro, sta sparendo in silenzio.
+
+17
+00:00:41,794 --> 00:00:47,618
+Nei prossimi 10 minuti: chi l'ha preso, chi legge oggi la tua candidatura e la parte che nessuno ti dice.
+
+18
+00:00:48,013 --> 00:00:50,013
+Perché l'IA è solo metà della storia.
+
+19
+00:00:50,433 --> 00:00:53,021
+E l'altra metà è quella che non vedi.
+
+20
+00:00:53,184 --> 00:00:56,008
+Allora partiamo dal fondo della scala.
+
+21
+00:00:56,463 --> 00:00:58,816
+Ogni carriera iniziava allo stesso modo.
+
+22
+00:00:58,963 --> 00:01:01,165
+Qualcuno ti assumeva per fare la parte noiosa.
+
+23
+00:01:01,205 --> 00:01:02,205
+Copiare i dati.
+
+24
+00:01:02,265 --> 00:01:03,559
+Scrivere la prima bozza.
+
+25
+00:01:03,705 --> 00:01:04,764
+Sistemare il piccolo bug.
+
+26
+00:01:04,985 --> 00:01:06,338
+Rispondere al ticket facile.
+
+27
+00:01:06,743 --> 00:01:09,903
+Eri lento ed economico, ed era quello il patto.
+
+28
+00:01:09,943 --> 00:01:11,355
+Imparavi facendo.
+
+29
+00:01:11,732 --> 00:01:13,379
+Ora guarda di nuovo quella lista.
+
+30
+00:01:13,672 --> 00:01:16,613
+Ogni singola voce è qualcosa che l'IA fa in pochi secondi.
+
+31
+00:01:16,711 --> 00:01:17,711
+Non alla perfezione.
+
+32
+00:01:18,251 --> 00:01:22,030
+Ma a un costo così basso che nessuno ha più bisogno di un principiante che prima lo faccia male.
+
+33
+00:01:22,070 --> 00:01:25,835
+Alcuni economisti di Stanford l'hanno cercato in veri dati sulle buste paga.
+
+34
+00:01:25,910 --> 00:01:27,204
+Milioni di buste paga.
+
+35
+00:01:27,599 --> 00:01:30,187
+Hanno ordinato i lavori in base a quanto l'IA può farli.
+
+36
+00:01:30,719 --> 00:01:33,041
+Programmatori e assistenza clienti da una parte.
+
+37
+00:01:33,081 --> 00:01:35,669
+Infermieri, elettricisti e cuochi dall'altra.
+
+38
+00:01:36,077 --> 00:01:40,606
+Da quando è uscito ChatGPT, i giovani nei lavori più esposti all'IA sono calati di circa l'11%.
+
+39
+00:01:41,744 --> 00:01:45,444
+Nei lavori che l'IA non può toccare, i giovani sono cresciuti di circa il 10%.
+
+40
+00:01:46,138 --> 00:01:50,609
+In tutto, i 22-25enni nei lavori esposti sono indietro di circa il 19%.
+
+41
+00:01:52,245 --> 00:01:55,065
+E i lavoratori più anziani in quegli stessi lavori esposti?
+
+42
+00:01:55,105 --> 00:01:56,281
+Stanno per lo più bene.
+
+43
+00:01:56,746 --> 00:01:58,446
+Ecco il dettaglio che conta.
+
+44
+00:01:58,486 --> 00:02:00,909
+Il calo non è venuto da licenziamenti.
+
+45
+00:02:00,949 --> 00:02:03,369
+I datori di lavoro hanno semplicemente smesso di aprire la porta.
+
+46
+00:02:03,409 --> 00:02:04,880
+Meno giovani assunti.
+
+47
+00:02:05,069 --> 00:02:06,069
+Tutto qui.
+
+48
+00:02:06,429 --> 00:02:07,547
+Nessun titolo sui licenziamenti.
+
+49
+00:02:08,089 --> 00:02:09,089
+Nessuna protesta.
+
+50
+00:02:09,449 --> 00:02:11,649
+Solo una porta che non si apre più.
+
+51
+00:02:11,689 --> 00:02:13,513
+E c'è qualcuno di nuovo a sorvegliarla.
+
+52
+00:02:14,081 --> 00:02:15,434
+E non è solo la tecnologia.
+
+53
+00:02:15,821 --> 00:02:19,586
+Il MIT ha mappato ogni lavoro negli Stati Uniti e i compiti al suo interno.
+
+54
+00:02:19,801 --> 00:02:24,036
+Ha scoperto che l'IA può già svolgere lavoro pari a circa il 12% di tutti i salari americani.
+
+55
+00:02:24,486 --> 00:02:26,506
+Non è una previsione di posti persi.
+
+56
+00:02:26,546 --> 00:02:28,840
+È ciò che è tecnicamente possibile oggi.
+
+57
+00:02:29,196 --> 00:02:34,361
+E i compiti in cima a quella lista sono proprio quelli che davamo ai principianti.
+
+58
+00:02:34,401 --> 00:02:35,401
+Torniamo a Zoe.
+
+59
+00:02:35,441 --> 00:02:38,484
+Chi le ha mandato quel rifiuto un minuto dopo la candidatura?
+
+60
+00:02:38,524 --> 00:02:40,044
+Molto probabilmente, un software.
+
+61
+00:02:41,124 --> 00:02:45,359
+In un grande sondaggio, più della metà delle aziende ha detto di usare l'IA per assumere.
+
+62
+00:02:45,457 --> 00:02:49,017
+E la maggior parte le affida il primo compito: leggere le candidature.
+
+63
+00:02:49,057 --> 00:02:53,410
+E tre su quattro lasciano che l'IA scarti persone senza che nessun umano controlli.
+
+64
+00:02:53,558 --> 00:02:54,558
+Nessuna spiegazione.
+
+65
+00:02:54,818 --> 00:02:55,698
+Nessun ricorso.
+
+66
+00:02:55,718 --> 00:02:56,777
+Solo una scheda chiusa.
+
+67
+00:02:57,313 --> 00:02:59,725
+Ora immagina l'altro lato di quella casella.
+
+68
+00:03:00,033 --> 00:03:02,339
+Migliaia di candidature per un solo posto.
+
+69
+00:03:02,379 --> 00:03:04,719
+Molte scritte anch'esse dall'IA.
+
+70
+00:03:04,739 --> 00:03:06,915
+Quindi ora sono robot che scrivono a robot.
+
+71
+00:03:07,238 --> 00:03:09,179
+Zoe adatta ogni lettera a mano.
+
+72
+00:03:09,818 --> 00:03:11,053
+Le ci vuole un'ora.
+
+73
+00:03:11,309 --> 00:03:15,273
+Il filtro la legge in meno di un secondo, cercando le 12 parole giuste.
+
+74
+00:03:15,313 --> 00:03:18,073
+Parola sbagliata, formato sbagliato, un buco di quattro mesi nel curriculum.
+
+75
+00:03:18,093 --> 00:03:19,093
+Fuori.
+
+76
+00:03:20,111 --> 00:03:22,151
+Non chiede mai perché c'è quel buco.
+
+77
+00:03:22,191 --> 00:03:23,603
+Non chiede niente.
+
+78
+00:03:24,299 --> 00:03:26,439
+Nemmeno i recruiter sono sicuri che funzioni.
+
+79
+00:03:26,479 --> 00:03:30,019
+Solo uno su cinque è molto sicuro che tenga i candidati buoni.
+
+80
+00:03:30,059 --> 00:03:31,530
+Gli altri quattro sperano e basta.
+
+81
+00:03:32,125 --> 00:03:34,865
+Quindi più tutti si candidano, più i filtri diventano severi.
+
+82
+00:03:34,905 --> 00:03:36,685
+E si ricomincia da capo.
+
+83
+00:03:38,337 --> 00:03:39,337
+Ecco Leo.
+
+84
+00:03:39,377 --> 00:03:40,377
+23 anni.
+
+85
+00:03:40,497 --> 00:03:41,857
+Laurea in informatica.
+
+86
+00:03:41,897 --> 00:03:44,015
+Esattamente quello che tutti dicevano di studiare.
+
+87
+00:03:44,064 --> 00:03:46,417
+Leo apre un'offerta da sviluppatore junior.
+
+88
+00:03:46,724 --> 00:03:49,018
+Chiede da 3 a 5 anni di esperienza.
+
+89
+00:03:49,592 --> 00:03:50,492
+Entry level.
+
+90
+00:03:50,512 --> 00:03:51,412
+Cinque anni.
+
+91
+00:03:51,452 --> 00:03:52,432
+Non è un refuso.
+
+92
+00:03:52,472 --> 00:03:53,766
+È il mercato oggi.
+
+93
+00:03:54,367 --> 00:03:58,725
+Un fondo di venture capital, SignalFire, segue le assunzioni nelle 12 più grandi aziende tech.
+
+94
+00:03:58,765 --> 00:04:03,705
+Rispetto al 2019, le assunzioni di neolaureati sono calate di circa il 65%.
+
+95
+00:04:04,514 --> 00:04:06,974
+Nelle giovani startup, sono calate di circa il 76%.
+
+96
+00:04:07,770 --> 00:04:11,500
+Ma quelle stesse aziende hanno continuato ad assumere persone con qualche anno di esperienza.
+
+97
+00:04:11,540 --> 00:04:12,834
+La loro logica è semplice.
+
+98
+00:04:12,940 --> 00:04:16,409
+Perché formare un junior quando un senior con l'IA fa il lavoro del junior?
+
+99
+00:04:16,449 --> 00:04:18,214
+Leo ottiene finalmente un colloquio.
+
+100
+00:04:18,549 --> 00:04:20,431
+La manager è gentile, e sincera.
+
+101
+00:04:20,768 --> 00:04:22,121
+Ci sei piaciuto molto, dice.
+
+102
+00:04:22,368 --> 00:04:25,084
+Ma abbiamo scelto qualcuno che sapeva già fare il lavoro.
+
+103
+00:04:25,124 --> 00:04:26,889
+Leo fa la domanda ovvia.
+
+104
+00:04:26,984 --> 00:04:30,396
+Come faccio ad avere esperienza, se nessuno mi dà il primo lavoro?
+
+105
+00:04:30,631 --> 00:04:31,991
+Lei non ha una risposta.
+
+106
+00:04:32,031 --> 00:04:33,031
+Nessuno ce l'ha.
+
+107
+00:04:33,854 --> 00:04:35,678
+Per una singola azienda ha senso.
+
+108
+00:04:36,434 --> 00:04:38,993
+Ora immagina che tutte le aziende lo pensino insieme.
+
+109
+00:04:39,033 --> 00:04:40,793
+Perché da dove vengono i senior?
+
+110
+00:04:40,833 --> 00:04:41,892
+Erano junior.
+
+111
+00:04:41,933 --> 00:04:42,933
+Cinque anni fa.
+
+112
+00:04:43,274 --> 00:04:47,101
+Taglia la base della scala e, tra cinque anni, non c'è più il mezzo.
+
+113
+00:04:47,141 --> 00:04:48,612
+Quindi come sta reagendo la Gen Z?
+
+114
+00:04:49,461 --> 00:04:51,932
+Questo è il numero che risponde al titolo.
+
+115
+00:04:52,540 --> 00:04:54,900
+Fanno esattamente quello che tutti dicono loro.
+
+116
+00:04:54,940 --> 00:04:55,940
+Si impegnano di più.
+
+117
+00:04:56,439 --> 00:05:01,145
+Handshake, il più grande sito di lavoro per studenti americani, conta ogni candidatura.
+
+118
+00:05:01,434 --> 00:05:05,414
+I laureati del 2024 hanno inviato circa il 64% di candidature in più per offerta.
+
+119
+00:05:06,186 --> 00:05:08,766
+Quelli dopo, un altro 24% in più.
+
+120
+00:05:09,584 --> 00:05:11,231
+In due anni, quasi il doppio.
+
+121
+00:05:11,424 --> 00:05:12,953
+I pigri non fanno così.
+
+122
+00:05:13,756 --> 00:05:16,580
+I pigri non mandano 100 lettere nel silenzio.
+
+123
+00:05:17,046 --> 00:05:19,693
+Intanto, gli annunci su quel sito si sono ridotti.
+
+124
+00:05:20,046 --> 00:05:22,164
+In un anno, uno su sei è sparito.
+
+125
+00:05:22,629 --> 00:05:24,041
+Più mani, meno porte.
+
+126
+00:05:24,289 --> 00:05:27,371
+Non stupisce che la maggior parte di questi laureati si dica pessimista.
+
+127
+00:05:27,411 --> 00:05:29,176
+E quelli che vengono assunti?
+
+128
+00:05:29,631 --> 00:05:32,228
+Molti finiscono dove la laurea non serviva.
+
+129
+00:05:32,268 --> 00:05:33,974
+La Fed di New York li conta.
+
+130
+00:05:34,148 --> 00:05:36,442
+Più di quattro neolaureati su dieci.
+
+131
+00:05:36,698 --> 00:05:39,522
+In lavori che non richiedono affatto una laurea.
+
+132
+00:05:39,658 --> 00:05:41,246
+La barista con la laurea.
+
+133
+00:05:41,637 --> 00:05:42,990
+Zoe conosce quella barista.
+
+134
+00:05:43,437 --> 00:05:44,437
+È lei.
+
+135
+00:05:44,537 --> 00:05:47,125
+Di mattina al bar, candidature di notte.
+
+136
+00:05:47,403 --> 00:05:51,082
+I suoi genitori hanno trovato il primo lavoro con una lettera e una stretta di mano.
+
+137
+00:05:51,122 --> 00:05:54,475
+Lei ne ha mandate 112, e le dicono ancora di impegnarsi di più.
+
+138
+00:05:56,045 --> 00:05:57,785
+Ora, l'altra metà che ti avevo promesso.
+
+139
+00:05:57,825 --> 00:06:00,060
+L'IA non è l'unica responsabile.
+
+140
+00:06:00,140 --> 00:06:04,457
+Anche il team di Stanford dice che i dati mostrano una tendenza, non una prova della causa.
+
+141
+00:06:04,497 --> 00:06:06,673
+Tutto il mercato del lavoro si è congelato.
+
+142
+00:06:06,917 --> 00:06:09,152
+Gli economisti lo chiamano poche assunzioni, pochi licenziamenti.
+
+143
+00:06:09,670 --> 00:06:14,199
+Le aziende hanno smesso di assumere quasi chiunque, e di licenziare quasi chiunque.
+
+144
+00:06:14,403 --> 00:06:16,523
+Se hai già un posto, te lo tieni.
+
+145
+00:06:16,563 --> 00:06:18,387
+Se no, aspetti fuori.
+
+146
+00:06:18,557 --> 00:06:20,557
+E chi aspetta di solito fuori?
+
+147
+00:06:20,857 --> 00:06:23,622
+I giovani, che provano a entrare per la prima volta.
+
+148
+00:06:23,755 --> 00:06:25,520
+Il lavoro da remoto ha chiuso un'altra porta.
+
+149
+00:06:26,055 --> 00:06:28,833
+È difficile imparare guardando qualcuno attraverso uno schermo.
+
+150
+00:06:28,873 --> 00:06:31,402
+Quindi i posti da junior erano già più difficili da offrire.
+
+151
+00:06:31,533 --> 00:06:34,180
+Poi è arrivata l'IA e li ha resi più facili da saltare.
+
+152
+00:06:34,411 --> 00:06:35,882
+È come il gioco delle sedie.
+
+153
+00:06:36,031 --> 00:06:37,678
+La musica si è fermata anni fa.
+
+154
+00:06:37,851 --> 00:06:39,969
+L'IA ha solo tolto qualche sedia in più.
+
+155
+00:06:40,561 --> 00:06:44,523
+E, per essere onesti, ci sono buone notizie, alla data in cui è stato fatto questo video.
+
+156
+00:06:44,563 --> 00:06:48,739
+In un sondaggio nazionale i datori di lavoro prevedono di assumere il 5,6% di laureati in più.
+
+157
+00:06:49,313 --> 00:06:50,960
+Dopo due anni deboli.
+
+158
+00:06:51,153 --> 00:06:54,329
+E la disoccupazione dei neolaureati è scesa al 5,2%.
+
+159
+00:06:54,928 --> 00:06:58,693
+La maggior parte dei datori di lavoro dice persino di non sostituire i principianti con l'IA.
+
+160
+00:06:58,788 --> 00:06:59,788
+Per ora.
+
+161
+00:07:00,133 --> 00:07:01,604
+Quindi la scala non è sparita.
+
+162
+00:07:01,653 --> 00:07:05,124
+È più stretta e più ripida, e il primo gradino è molto in alto.
+
+163
+00:07:05,697 --> 00:07:07,521
+Il che pone la vera domanda.
+
+164
+00:07:08,057 --> 00:07:10,469
+Se il primo gradino si è spostato, dov'è andato?
+
+165
+00:07:11,574 --> 00:07:13,103
+I dati danno qualche indizio.
+
+166
+00:07:13,314 --> 00:07:14,294
+Non una ricetta.
+
+167
+00:07:14,334 --> 00:07:15,293
+Indizi.
+
+168
+00:07:15,333 --> 00:07:19,392
+I datori di lavoro ora chiedono competenze di IA in circa un terzo dei lavori entry level.
+
+169
+00:07:19,441 --> 00:07:21,147
+Non per sostituirti.
+
+170
+00:07:21,241 --> 00:07:23,712
+Come uno strumento che si aspettano tu sappia già usare.
+
+171
+00:07:23,963 --> 00:07:26,963
+Le abilità che restano agli umani sono quelle in cui l'IA è peggiore.
+
+172
+00:07:28,163 --> 00:07:28,903
+Giudizio.
+
+173
+00:07:28,923 --> 00:07:29,103
+Fiducia.
+
+174
+00:07:29,123 --> 00:07:29,808
+Esserci.
+
+175
+00:07:29,828 --> 00:07:31,946
+Una macchina può scrivere un'email perfetta.
+
+176
+00:07:32,068 --> 00:07:35,303
+Non può sedersi con un cliente arrabbiato e calmarlo.
+
+177
+00:07:35,477 --> 00:07:38,777
+Non le si può affidare una decisione quando qualcosa va storto.
+
+178
+00:07:38,817 --> 00:07:39,817
+Alle persone sì.
+
+179
+00:07:40,563 --> 00:07:43,482
+E alcuni laureati hanno smesso del tutto di aspettare alla porta.
+
+180
+00:07:43,522 --> 00:07:47,747
+Gli studenti delle migliori scuole di ingegneria oggi hanno il doppio delle probabilità di fondare un'azienda.
+
+181
+00:07:47,787 --> 00:07:49,081
+Non perché sia facile.
+
+182
+00:07:49,147 --> 00:07:51,810
+Ma perché è l'unica porta sempre aperta.
+
+183
+00:07:51,850 --> 00:07:54,556
+Difficile, rischiosa, e senza chiedere il permesso a nessuno.
+
+184
+00:07:55,679 --> 00:07:57,979
+Le 23:42, qualche settimana dopo.
+
+185
+00:07:58,739 --> 00:08:01,327
+Zoe sta per inviare la candidatura numero 130.
+
+186
+00:08:01,998 --> 00:08:03,174
+Stavolta si ferma.
+
+187
+00:08:03,538 --> 00:08:06,606
+Cerca il nome della persona che sarebbe davvero il suo capo.
+
+188
+00:08:06,646 --> 00:08:08,117
+Gli scrive due righe.
+
+189
+00:08:08,446 --> 00:08:09,505
+Non al filtro.
+
+190
+00:08:09,726 --> 00:08:10,726
+A una persona.
+
+191
+00:08:11,291 --> 00:08:12,991
+Lui le risponde la mattina dopo.
+
+192
+00:08:13,031 --> 00:08:14,011
+Non un lavoro.
+
+193
+00:08:14,051 --> 00:08:15,051
+Solo un caffè.
+
+194
+00:08:15,602 --> 00:08:17,662
+Questo è il primo passo sulla scala, oggi.
+
+195
+00:08:17,702 --> 00:08:18,702
+Non una porta.
+
+196
+00:08:18,782 --> 00:08:19,782
+Una persona.
+
+197
+00:08:20,719 --> 00:08:24,760
+Quindi la prossima volta che qualcuno ti dice che la Gen Z è pigra, mostragli i numeri.
+
+198
+00:08:24,800 --> 00:08:26,565
+Non si rifiutano di salire.
+
+199
+00:08:26,880 --> 00:08:29,409
+Qualcuno ha segato la base della scala.
+
+200
+00:08:29,536 --> 00:08:31,771
+E tutti continuano a salire lo stesso.
