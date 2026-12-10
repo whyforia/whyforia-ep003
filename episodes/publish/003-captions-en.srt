@@ -1,0 +1,871 @@
+1
+00:00:01,600 --> 00:00:02,840
+11:42 at night.
+
+2
+00:00:03,560 --> 00:00:05,913
+Zoe hits send on application number 112.
+
+3
+00:00:06,479 --> 00:00:09,419
+At 11:43, the answer is already in her
+inbox.
+
+4
+00:00:10,405 --> 00:00:11,817
+We regret to inform you.
+
+5
+00:00:12,065 --> 00:00:14,359
+Not a single human being read her name.
+
+6
+00:00:14,874 --> 00:00:17,434
+She'd spent forty minutes on that cover
+letter.
+
+7
+00:00:17,474 --> 00:00:19,239
+The robot spent less than one.
+
+8
+00:00:19,679 --> 00:00:21,385
+You've heard the explanation.
+
+9
+00:00:21,439 --> 00:00:22,439
+Gen Z is lazy.
+
+10
+00:00:22,639 --> 00:00:24,227
+Gen Z doesn't want to work.
+
+11
+00:00:24,271 --> 00:00:25,859
+The data says the opposite.
+
+12
+00:00:25,971 --> 00:00:28,435
+They're applying more than any class
+before them.
+
+13
+00:00:28,475 --> 00:00:32,570
+Roughly twice as many applications per job
+as students just three years ago.
+
+14
+00:00:32,610 --> 00:00:34,375
+So something else is going on.
+
+15
+00:00:34,870 --> 00:00:37,374
+Something changed at the very bottom of
+the ladder.
+
+16
+00:00:37,414 --> 00:00:41,708
+The first rung, the job where you learn
+the job, is quietly disappearing.
+
+17
+00:00:41,794 --> 00:00:47,618
+In the next 10 minutes: who took it, who
+reads your application now, and the part nobody tells you.
+
+18
+00:00:48,013 --> 00:00:50,013
+Because AI is only half the story.
+
+19
+00:00:50,433 --> 00:00:53,021
+And the other half is the one you can't
+see.
+
+20
+00:00:53,184 --> 00:00:56,008
+So let's start at the very bottom of the
+ladder.
+
+21
+00:00:56,463 --> 00:00:58,816
+Every career used to start the same way.
+
+22
+00:00:58,963 --> 00:01:01,165
+Someone hired you to do the boring part.
+
+23
+00:01:01,205 --> 00:01:02,205
+Copy the data.
+
+24
+00:01:02,265 --> 00:01:03,559
+Write the first draft.
+
+25
+00:01:03,705 --> 00:01:04,764
+Fix the small bug.
+
+26
+00:01:04,985 --> 00:01:06,338
+Answer the easy ticket.
+
+27
+00:01:06,743 --> 00:01:09,903
+You were slow and you were cheap, and that
+was the deal.
+
+28
+00:01:09,943 --> 00:01:11,355
+You learned by doing it.
+
+29
+00:01:11,732 --> 00:01:13,379
+Now look at that list again.
+
+30
+00:01:13,672 --> 00:01:16,613
+Every single item is something AI does in
+seconds.
+
+31
+00:01:16,711 --> 00:01:17,711
+Not perfectly.
+
+32
+00:01:18,251 --> 00:01:22,030
+But cheaply enough that nobody needs a
+beginner to do it badly first.
+
+33
+00:01:22,070 --> 00:01:25,835
+Economists at Stanford went looking for it
+in real payroll data.
+
+34
+00:01:25,910 --> 00:01:27,204
+Millions of paychecks.
+
+35
+00:01:27,599 --> 00:01:30,187
+They sorted jobs by how much AI can do
+them.
+
+36
+00:01:30,719 --> 00:01:33,041
+Coders and customer service on one side.
+
+37
+00:01:33,081 --> 00:01:35,669
+Nurses, electricians and cooks on the
+other.
+
+38
+00:01:36,077 --> 00:01:40,606
+Since ChatGPT came out, young workers in
+the AI-heavy jobs fell by about 11%.
+
+39
+00:01:41,744 --> 00:01:45,444
+In the jobs AI can't touch, young workers
+grew by about 10%.
+
+40
+00:01:46,138 --> 00:01:50,609
+Put together, 22- to 25-year-olds in the
+AI-heavy jobs are about 19% behind.
+
+41
+00:01:52,245 --> 00:01:55,065
+And the older workers in those same
+exposed jobs?
+
+42
+00:01:55,105 --> 00:01:56,281
+They're mostly fine.
+
+43
+00:01:56,746 --> 00:01:58,446
+Here's the detail that matters.
+
+44
+00:01:58,486 --> 00:02:00,909
+The drop didn't come from people getting
+fired.
+
+45
+00:02:00,949 --> 00:02:03,369
+Employers simply stopped opening the door.
+
+46
+00:02:03,409 --> 00:02:04,880
+Fewer young people hired.
+
+47
+00:02:05,069 --> 00:02:06,069
+That's it.
+
+48
+00:02:06,429 --> 00:02:07,547
+No layoff headline.
+
+49
+00:02:08,089 --> 00:02:09,089
+No protest.
+
+50
+00:02:09,449 --> 00:02:11,649
+Just a door that doesn't open anymore.
+
+51
+00:02:11,689 --> 00:02:13,513
+And someone new is guarding it.
+
+52
+00:02:14,081 --> 00:02:15,434
+And it's not just tech.
+
+53
+00:02:15,821 --> 00:02:19,586
+MIT built a map of every job in America
+and the tasks inside it.
+
+54
+00:02:19,801 --> 00:02:24,036
+They found AI can already do work worth
+about 12% of all American wages.
+
+55
+00:02:24,486 --> 00:02:26,506
+That's not a forecast of lost jobs.
+
+56
+00:02:26,546 --> 00:02:28,840
+It's what's technically possible today.
+
+57
+00:02:29,196 --> 00:02:34,361
+And the tasks at the top of that list are
+exactly the ones we used to hand to beginners.
+
+58
+00:02:34,401 --> 00:02:35,401
+Back to Zoe.
+
+59
+00:02:35,441 --> 00:02:38,484
+Who sent that rejection one minute after
+she applied?
+
+60
+00:02:38,524 --> 00:02:40,044
+Most likely, software.
+
+61
+00:02:41,124 --> 00:02:45,359
+In one big survey, more than half of
+companies said they use AI to hire.
+
+62
+00:02:45,457 --> 00:02:49,017
+And most of them give it the first job:
+reading applications.
+
+63
+00:02:49,057 --> 00:02:53,410
+And three out of four let the AI reject
+people without any human checking.
+
+64
+00:02:53,558 --> 00:02:54,558
+No explanation.
+
+65
+00:02:54,818 --> 00:02:55,698
+No appeal.
+
+66
+00:02:55,718 --> 00:02:56,777
+Just a closed tab.
+
+67
+00:02:57,313 --> 00:02:59,725
+Now picture the other side of that inbox.
+
+68
+00:03:00,033 --> 00:03:02,339
+Thousands of applications for one opening.
+
+69
+00:03:02,379 --> 00:03:04,719
+Many of them written by AI too.
+
+70
+00:03:04,739 --> 00:03:06,915
+So now it's robots writing to robots.
+
+71
+00:03:07,238 --> 00:03:09,179
+Zoe tailors every letter by hand.
+
+72
+00:03:09,818 --> 00:03:11,053
+It takes her an hour.
+
+73
+00:03:11,309 --> 00:03:15,273
+The filter reads it in under a second,
+looking for the right 12 words.
+
+74
+00:03:15,313 --> 00:03:18,073
+Wrong word, wrong format, a four-month gap
+in her history.
+
+75
+00:03:18,093 --> 00:03:19,093
+Gone.
+
+76
+00:03:20,111 --> 00:03:22,151
+It never asks why the gap is there.
+
+77
+00:03:22,191 --> 00:03:23,603
+It doesn't ask anything.
+
+78
+00:03:24,299 --> 00:03:26,439
+Even recruiters aren't sure it works.
+
+79
+00:03:26,479 --> 00:03:30,019
+Only one in five is very confident it
+keeps the good candidates.
+
+80
+00:03:30,059 --> 00:03:31,530
+The other four just hope.
+
+81
+00:03:32,125 --> 00:03:34,865
+So the harder everyone applies, the
+stricter the filters get.
+
+82
+00:03:34,905 --> 00:03:36,685
+And round it goes.
+
+83
+00:03:38,337 --> 00:03:39,337
+Meet Leo.
+
+84
+00:03:39,377 --> 00:03:40,377
+23.
+
+85
+00:03:40,497 --> 00:03:41,857
+Computer science degree.
+
+86
+00:03:41,897 --> 00:03:44,015
+Exactly what everyone said to study.
+
+87
+00:03:44,064 --> 00:03:46,417
+Leo opens a job called junior developer.
+
+88
+00:03:46,724 --> 00:03:49,018
+It asks for 3 to 5 years of experience.
+
+89
+00:03:49,592 --> 00:03:50,492
+Entry level.
+
+90
+00:03:50,512 --> 00:03:51,412
+Five years.
+
+91
+00:03:51,452 --> 00:03:52,432
+That's not a typo.
+
+92
+00:03:52,472 --> 00:03:53,766
+That's the market now.
+
+93
+00:03:54,367 --> 00:03:58,725
+A venture firm called SignalFire tracks
+hiring at the 12 biggest tech companies.
+
+94
+00:03:58,765 --> 00:04:03,705
+Compared with 2019, their hiring of new
+graduates is down about 65%.
+
+95
+00:04:04,514 --> 00:04:06,974
+At young startups, it's down about 76%.
+
+96
+00:04:07,770 --> 00:04:11,500
+But those same companies kept hiring
+people with a few years behind them.
+
+97
+00:04:11,540 --> 00:04:12,834
+Their logic is simple.
+
+98
+00:04:12,940 --> 00:04:16,409
+Why train a junior when a senior with AI
+does the junior's work?
+
+99
+00:04:16,449 --> 00:04:18,214
+Leo finally gets an interview.
+
+100
+00:04:18,549 --> 00:04:20,431
+The manager is kind, and honest.
+
+101
+00:04:20,768 --> 00:04:22,121
+We loved you, she says.
+
+102
+00:04:22,368 --> 00:04:25,084
+But we went with someone who already knew
+the job.
+
+103
+00:04:25,124 --> 00:04:26,889
+Leo asks the obvious question.
+
+104
+00:04:26,984 --> 00:04:30,396
+How do I get experience, if nobody gives
+me the first job?
+
+105
+00:04:30,631 --> 00:04:31,991
+She doesn't have an answer.
+
+106
+00:04:32,031 --> 00:04:33,031
+Nobody does.
+
+107
+00:04:33,854 --> 00:04:35,678
+It makes sense for one company.
+
+108
+00:04:36,434 --> 00:04:38,993
+Now imagine every company thinks it at
+once.
+
+109
+00:04:39,033 --> 00:04:40,793
+Because where do seniors come from?
+
+110
+00:04:40,833 --> 00:04:41,892
+They were juniors.
+
+111
+00:04:41,933 --> 00:04:42,933
+Five years ago.
+
+112
+00:04:43,274 --> 00:04:47,101
+Cut the bottom of the ladder, and in five
+years, there's no middle.
+
+113
+00:04:47,141 --> 00:04:48,612
+So how is Gen Z reacting?
+
+114
+00:04:49,461 --> 00:04:51,932
+This is the number that answers the title.
+
+115
+00:04:52,540 --> 00:04:54,900
+They do exactly what everyone tells them.
+
+116
+00:04:54,940 --> 00:04:55,940
+They try harder.
+
+117
+00:04:56,439 --> 00:05:01,145
+Handshake, the biggest job site for
+American students, counts every application.
+
+118
+00:05:01,434 --> 00:05:05,414
+The class of 2024 sent about 64% more
+applications per job.
+
+119
+00:05:06,186 --> 00:05:08,766
+The class after them, another 24% on top.
+
+120
+00:05:09,584 --> 00:05:11,231
+In two years, almost double.
+
+121
+00:05:11,424 --> 00:05:12,953
+Lazy people don't do that.
+
+122
+00:05:13,756 --> 00:05:16,580
+Lazy people don't send 100 letters into
+silence.
+
+123
+00:05:17,046 --> 00:05:19,693
+Meanwhile, the job posts on that site
+shrank.
+
+124
+00:05:20,046 --> 00:05:22,164
+In one year, one in six disappeared.
+
+125
+00:05:22,629 --> 00:05:24,041
+More hands, fewer doors.
+
+126
+00:05:24,289 --> 00:05:27,371
+No wonder most of this class say they feel
+pessimistic.
+
+127
+00:05:27,411 --> 00:05:29,176
+And the ones who do get hired?
+
+128
+00:05:29,631 --> 00:05:32,228
+Many end up somewhere their degree wasn't
+needed.
+
+129
+00:05:32,268 --> 00:05:33,974
+The New York Fed counts them.
+
+130
+00:05:34,148 --> 00:05:36,442
+More than four in ten recent graduates.
+
+131
+00:05:36,698 --> 00:05:39,522
+Working jobs that don't require a degree
+at all.
+
+132
+00:05:39,658 --> 00:05:41,246
+The barista with a diploma.
+
+133
+00:05:41,637 --> 00:05:42,990
+Zoe knows that barista.
+
+134
+00:05:43,437 --> 00:05:44,437
+It's her.
+
+135
+00:05:44,537 --> 00:05:47,125
+Mornings at the café, applications at
+night.
+
+136
+00:05:47,403 --> 00:05:51,082
+Her parents found their first jobs with
+one letter and a handshake.
+
+137
+00:05:51,122 --> 00:05:54,475
+She's sent 112, and she's still being told
+to try harder.
+
+138
+00:05:56,045 --> 00:05:57,785
+Now, the other half I promised.
+
+139
+00:05:57,825 --> 00:06:00,060
+AI isn't the only thing that did this.
+
+140
+00:06:00,140 --> 00:06:04,457
+Even the Stanford team says their numbers
+show a pattern, not proof of cause.
+
+141
+00:06:04,497 --> 00:06:06,673
+The whole job market has been frozen.
+
+142
+00:06:06,917 --> 00:06:09,152
+Economists call it low hire, low fire.
+
+143
+00:06:09,670 --> 00:06:14,199
+Companies stopped hiring almost everyone,
+and stopped firing almost everyone.
+
+144
+00:06:14,403 --> 00:06:16,523
+If you already have a seat, you keep it.
+
+145
+00:06:16,563 --> 00:06:18,387
+If you don't, you wait outside.
+
+146
+00:06:18,557 --> 00:06:20,557
+And who's usually waiting outside?
+
+147
+00:06:20,857 --> 00:06:23,622
+The young, trying to get in for the first
+time.
+
+148
+00:06:23,755 --> 00:06:25,520
+Remote work shut another door.
+
+149
+00:06:26,055 --> 00:06:28,833
+It's hard to learn by watching someone
+through a screen.
+
+150
+00:06:28,873 --> 00:06:31,402
+So junior jobs were already harder to
+give.
+
+151
+00:06:31,533 --> 00:06:34,180
+Then AI arrived and made them easier to
+skip.
+
+152
+00:06:34,411 --> 00:06:35,882
+It's like musical chairs.
+
+153
+00:06:36,031 --> 00:06:37,678
+The music stopped years ago.
+
+154
+00:06:37,851 --> 00:06:39,969
+AI just took away a few more chairs.
+
+155
+00:06:40,561 --> 00:06:44,523
+And to be fair, there's some good news, as
+of the date this video was made.
+
+156
+00:06:44,563 --> 00:06:48,739
+Employers told a national survey they plan
+to hire 5.6% more graduates.
+
+157
+00:06:49,313 --> 00:06:50,960
+That's after two weak years.
+
+158
+00:06:51,153 --> 00:06:54,329
+And unemployment for new graduates has
+dipped to 5.2%.
+
+159
+00:06:54,928 --> 00:06:58,693
+Most employers even say they aren't
+replacing beginners with AI.
+
+160
+00:06:58,788 --> 00:06:59,788
+Yet.
+
+161
+00:07:00,133 --> 00:07:01,604
+So the ladder isn't gone.
+
+162
+00:07:01,653 --> 00:07:05,124
+It's narrower and steeper, and the first
+rung is very high.
+
+163
+00:07:05,697 --> 00:07:07,521
+Which raises the real question.
+
+164
+00:07:08,057 --> 00:07:10,469
+If the first rung moved, where did it go?
+
+165
+00:07:11,574 --> 00:07:13,103
+The data gives some hints.
+
+166
+00:07:13,314 --> 00:07:14,294
+Not a recipe.
+
+167
+00:07:14,334 --> 00:07:15,293
+Hints.
+
+168
+00:07:15,333 --> 00:07:19,392
+Employers now ask for AI skills in about a
+third of entry-level jobs.
+
+169
+00:07:19,441 --> 00:07:21,147
+Not as a replacement for you.
+
+170
+00:07:21,241 --> 00:07:23,712
+As a tool they expect you to already hold.
+
+171
+00:07:23,963 --> 00:07:26,963
+The skills humans keep are the ones AI is
+worst at.
+
+172
+00:07:28,163 --> 00:07:28,903
+Judgment.
+
+173
+00:07:28,923 --> 00:07:29,103
+Trust.
+
+174
+00:07:29,123 --> 00:07:29,808
+Showing up.
+
+175
+00:07:29,828 --> 00:07:31,946
+A machine can write a perfect email.
+
+176
+00:07:32,068 --> 00:07:35,303
+It can't sit with an angry customer and
+calm them down.
+
+177
+00:07:35,477 --> 00:07:38,777
+It can't be trusted with a decision when
+something goes wrong.
+
+178
+00:07:38,817 --> 00:07:39,817
+People still can.
+
+179
+00:07:40,563 --> 00:07:43,482
+And some graduates stopped waiting for the
+door at all.
+
+180
+00:07:43,522 --> 00:07:47,747
+Students from top engineering schools are
+now twice as likely to start a company.
+
+181
+00:07:47,787 --> 00:07:49,081
+Not because it's easy.
+
+182
+00:07:49,147 --> 00:07:51,810
+Because it's the only door that's always
+open.
+
+183
+00:07:51,850 --> 00:07:54,556
+Hard, risky, and nobody's permission
+required.
+
+184
+00:07:55,679 --> 00:07:57,979
+11:42 at night, a few weeks later.
+
+185
+00:07:58,739 --> 00:08:01,327
+Zoe is about to send application number
+130.
+
+186
+00:08:01,998 --> 00:08:03,174
+This time she stops.
+
+187
+00:08:03,538 --> 00:08:06,606
+She looks up the name of the person who'd
+actually be her boss.
+
+188
+00:08:06,646 --> 00:08:08,117
+She writes him two lines.
+
+189
+00:08:08,446 --> 00:08:09,505
+Not to the filter.
+
+190
+00:08:09,726 --> 00:08:10,726
+To a person.
+
+191
+00:08:11,291 --> 00:08:12,991
+He writes back the next morning.
+
+192
+00:08:13,031 --> 00:08:14,011
+Not a job.
+
+193
+00:08:14,051 --> 00:08:15,051
+Just a coffee.
+
+194
+00:08:15,602 --> 00:08:17,662
+That's the first step on the ladder now.
+
+195
+00:08:17,702 --> 00:08:18,702
+Not a door.
+
+196
+00:08:18,782 --> 00:08:19,782
+A person.
+
+197
+00:08:20,719 --> 00:08:24,760
+So the next time someone tells you Gen Z
+is lazy, show them the numbers.
+
+198
+00:08:24,800 --> 00:08:26,565
+They're not refusing to climb.
+
+199
+00:08:26,880 --> 00:08:29,409
+Someone sawed off the bottom of the
+ladder.
+
+200
+00:08:29,536 --> 00:08:31,771
+And everyone is still climbing anyway.
